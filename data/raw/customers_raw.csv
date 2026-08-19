@@ -1,0 +1,2501 @@
+customer_id,signup_date,acquisition_channel,region,plan_tier,acquisition_cost
+CUST-10000,2025-10-18,Email Referral,North America,Standard,27.15
+CUST-10001,2026-07-12,Email Referral,Europe,Plus,31.5
+CUST-10002,2026-04-12,Google Ads,Asia Pacific,Standard,49.67
+CUST-10003,2026-02-10,Direct / Word-of-Mouth,North America,Standard,30.91
+CUST-10004,2025-06-04,Organic Search,Asia Pacific,Standard,58.35
+CUST-10005,2025-06-04,Organic Search,North America,Enterprise,44.15
+CUST-10006,2025-03-22,Email Referral,Asia Pacific,Standard,46.03
+CUST-10007,2026-06-08,Paid Social,Asia Pacific,Standard,41.66
+CUST-10008,2026-02-11,Email Referral,North America,Standard,54.27
+CUST-10009,2026-04-01,Email Referral,North America,Enterprise,54.4
+CUST-10010,2025-02-19,Organic Search,North America,Plus,49.02
+CUST-10011,2026-07-20,Email Referral,Asia Pacific,Enterprise,51.78
+CUST-10012,2026-05-25,Paid Social,Europe,Standard,42.45
+CUST-10013,2025-07-12,Paid Social,Europe,Standard,51.51
+CUST-10014,2025-06-22,Google Ads,North America,Standard,40.95
+CUST-10015,2025-06-23,Direct / Word-of-Mouth,North America,Plus,45.03
+CUST-10016,2025-09-07,Organic Search,North America,Standard,41.7
+CUST-10017,2026-01-05,Paid Social,North America,Standard,39.51
+CUST-10018,2025-11-18,Google Ads,Europe,Plus,36.73
+CUST-10019,2025-08-30,Google Ads,Asia Pacific,Standard,50.61
+CUST-10020,2026-02-16,Google Ads,Europe,Standard,60.73
+CUST-10021,2025-05-23,Organic Search,North America,Standard,59.05
+CUST-10022,2025-08-31,Organic Search,Middle East,Standard,29.92
+CUST-10023,2025-10-13,Paid Social,Asia Pacific,Plus,60.47
+CUST-10024,2025-12-01,Email Referral,Latin America,Standard,41.18
+CUST-10025,2026-05-05,Organic Search,Europe,Standard,52.21
+CUST-10026,2025-07-04,Organic Search,North America,Standard,34.13
+CUST-10027,2025-12-30,Direct / Word-of-Mouth,North America,Standard,46.7
+CUST-10028,2026-02-07,Organic Search,Asia Pacific,Standard,48.76
+CUST-10029,2025-03-13,Direct / Word-of-Mouth,North America,Standard,27.18
+CUST-10030,2026-02-14,Google Ads,North America,Standard,52.3
+CUST-10031,2025-06-14,Email Referral,Europe,Standard,61.15
+CUST-10032,2025-03-28,Organic Search,Europe,Standard,42.9
+CUST-10033,2026-07-11,Organic Search,Europe,Standard,61.32
+CUST-10034,2026-07-18,Google Ads,North America,Plus,42.72
+CUST-10035,2026-05-15,Email Referral,North America,Plus,55.2
+CUST-10036,2025-09-07,Google Ads,Europe,Plus,18.38
+CUST-10037,2025-04-22,Organic Search,Middle East,Standard,74.03
+CUST-10038,2026-03-21,Email Referral,Asia Pacific,Standard,62.95
+CUST-10039,2025-11-22,Email Referral,Latin America,Standard,41.58
+CUST-10040,2025-05-11,Google Ads,Asia Pacific,Standard,21.33
+CUST-10041,2025-12-21,Email Referral,Europe,Standard,48.46
+CUST-10042,2025-03-03,Email Referral,North America,Standard,27.67
+CUST-10043,2026-06-25,Google Ads,Europe,Enterprise,50.34
+CUST-10044,2025-08-11,Organic Search,Europe,Standard,49.94
+CUST-10045,2026-03-11,Paid Social,Europe,Standard,33.7
+CUST-10046,2025-09-12,Organic Search,Europe,Plus,58.45
+CUST-10047,2026-01-02,Paid Social,Europe,Standard,54.67
+CUST-10048,2026-01-15,Paid Social,North America,Plus,56.71
+CUST-10049,2025-06-24,Organic Search,Europe,Plus,45.11
+CUST-10050,2026-07-20,Paid Social,North America,Enterprise,28.01
+CUST-10051,2026-04-30,Organic Search,Asia Pacific,Standard,56.73
+CUST-10052,2026-07-08,Email Referral,North America,Standard,41.76
+CUST-10053,2026-06-20,Direct / Word-of-Mouth,North America,Standard,28.32
+CUST-10054,2026-02-09,Organic Search,North America,Standard,61.22
+CUST-10055,2026-07-01,Direct / Word-of-Mouth,Europe,Standard,70.19
+CUST-10056,2025-04-15,Paid Social,North America,Standard,44.51
+CUST-10057,2025-07-01,Organic Search,North America,Standard,70.91
+CUST-10058,2025-03-12,Organic Search,Europe,Standard,46.1
+CUST-10059,2025-09-20,Paid Social,North America,Plus,40.43
+CUST-10060,2025-10-25,Email Referral,Latin America,Plus,37.43
+CUST-10061,2025-08-18,Google Ads,Latin America,Standard,64.64
+CUST-10062,2026-05-23,Organic Search,Europe,Standard,35.64
+CUST-10063,2025-10-08,Organic Search,North America,Plus,53.82
+CUST-10064,2025-08-24,Paid Social,Asia Pacific,Standard,38.29
+CUST-10065,2026-01-13,Organic Search,North America,Plus,39.48
+CUST-10066,2025-05-24,Organic Search,Europe,Plus,57.36
+CUST-10067,2026-05-12,Organic Search,North America,Standard,40.44
+CUST-10068,2025-04-05,Email Referral,Latin America,Plus,40.14
+CUST-10069,2026-07-26,Direct / Word-of-Mouth,North America,Standard,58.59
+CUST-10070,2026-04-29,Paid Social,Europe,Standard,64.17
+CUST-10071,2025-07-03,Direct / Word-of-Mouth,Asia Pacific,Standard,52.74
+CUST-10072,2025-02-06,Paid Social,Europe,Standard,37.14
+CUST-10073,2026-05-18,Paid Social,North America,Plus,38.87
+CUST-10074,2026-03-31,Organic Search,Middle East,Standard,45.96
+CUST-10075,2026-04-10,Google Ads,Europe,Standard,48.85
+CUST-10076,2026-04-29,Direct / Word-of-Mouth,Europe,Standard,33.15
+CUST-10077,2025-04-04,Google Ads,North America,Plus,53.68
+CUST-10078,2025-10-09,Paid Social,Europe,Plus,46.03
+CUST-10079,2025-05-06,Google Ads,North America,Plus,24.41
+CUST-10080,2026-06-07,Organic Search,North America,Standard,33.85
+CUST-10081,2026-02-21,Email Referral,North America,Standard,38.95
+CUST-10082,2025-09-23,Paid Social,Asia Pacific,Standard,44.13
+CUST-10083,2025-03-27,Paid Social,North America,Standard,67.67
+CUST-10084,2025-09-11,Google Ads,North America,Standard,47.86
+CUST-10085,2025-09-19,Google Ads,Europe,Standard,34.91
+CUST-10086,2026-04-11,Organic Search,Asia Pacific,Standard,47.65
+CUST-10087,2026-02-28,Google Ads,North America,Plus,40.77
+CUST-10088,2026-06-16,Organic Search,Europe,Standard,48.9
+CUST-10089,2025-12-09,Google Ads,North America,Standard,51.97
+CUST-10090,2025-05-09,Email Referral,North America,Standard,59.51
+CUST-10091,2026-04-03,Email Referral,North America,Plus,44.71
+CUST-10092,2026-04-24,Google Ads,Asia Pacific,Plus,64.67
+CUST-10093,2026-01-23,Paid Social,North America,Plus,55.9
+CUST-10094,2026-04-29,Organic Search,North America,Standard,36.51
+CUST-10095,2025-12-20,Email Referral,North America,Enterprise,71.52
+CUST-10096,2026-01-04,Organic Search,Asia Pacific,Standard,48.92
+CUST-10097,2025-11-15,Paid Social,North America,Standard,34.98
+CUST-10098,2025-02-23,Organic Search,North America,Enterprise,64.83
+CUST-10099,2025-04-30,Organic Search,North America,Standard,69.93
+CUST-10100,2025-02-28,Google Ads,North America,Standard,44.6
+CUST-10101,2026-02-27,Organic Search,Europe,Standard,38.96
+CUST-10102,2025-09-13,Google Ads,Europe,Standard,42.93
+CUST-10103,2025-12-27,Paid Social,North America,Plus,53.58
+CUST-10104,2026-06-25,Organic Search,North America,Standard,60.33
+CUST-10105,2025-08-05,Paid Social,North America,Standard,51.85
+CUST-10106,2025-11-06,Organic Search,North America,Standard,46.22
+CUST-10107,2026-04-22,Organic Search,North America,Standard,62.98
+CUST-10108,2025-07-23,Google Ads,Asia Pacific,Standard,41.25
+CUST-10109,2025-04-06,Organic Search,Middle East,Standard,57.37
+CUST-10110,2025-08-29,Email Referral,Middle East,Standard,41.54
+CUST-10111,2025-06-08,Organic Search,Asia Pacific,Standard,50.17
+CUST-10112,2026-07-04,Organic Search,Europe,Plus,43.64
+CUST-10113,2026-05-15,Google Ads,Asia Pacific,Standard,44.33
+CUST-10114,2026-02-26,Paid Social,North America,Standard,40.47
+CUST-10115,2026-06-10,Organic Search,Europe,Standard,61.14
+CUST-10116,2026-05-13,Paid Social,Europe,Standard,36.2
+CUST-10117,2025-06-25,Organic Search,Europe,Plus,36.12
+CUST-10118,2026-06-19,Email Referral,Asia Pacific,Enterprise,70.45
+CUST-10119,2026-01-12,Paid Social,North America,Standard,56.73
+CUST-10120,2026-05-14,Email Referral,North America,Plus,16.38
+CUST-10121,2026-06-20,Email Referral,Latin America,Standard,38.22
+CUST-10122,2025-09-15,Paid Social,North America,Standard,23.26
+CUST-10123,2025-05-02,Direct / Word-of-Mouth,Europe,Standard,33.59
+CUST-10124,2025-07-22,Paid Social,Latin America,Standard,15.0
+CUST-10125,2025-11-15,Direct / Word-of-Mouth,Europe,Standard,43.36
+CUST-10126,2026-05-19,Organic Search,Europe,Plus,31.3
+CUST-10127,2026-06-06,Google Ads,North America,Standard,45.72
+CUST-10128,2025-02-07,Paid Social,North America,Plus,25.5
+CUST-10129,2025-12-29,Paid Social,Asia Pacific,Plus,45.99
+CUST-10130,2025-11-10,Google Ads,Europe,Standard,40.02
+CUST-10131,2025-07-18,Google Ads,Europe,Standard,63.02
+CUST-10132,2025-05-09,Organic Search,North America,Standard,61.94
+CUST-10133,2025-09-27,Organic Search,North America,Enterprise,54.42
+CUST-10134,2026-07-09,Google Ads,Middle East,Standard,41.08
+CUST-10135,2025-09-18,Google Ads,North America,Standard,68.82
+CUST-10136,2026-01-02,Direct / Word-of-Mouth,Europe,Standard,26.36
+CUST-10137,2026-03-30,Email Referral,North America,Standard,28.16
+CUST-10138,2025-10-11,Direct / Word-of-Mouth,Europe,Standard,43.99
+CUST-10139,2026-07-20,Google Ads,Latin America,Standard,72.05
+CUST-10140,2026-07-17,Organic Search,Europe,Standard,42.57
+CUST-10141,2025-08-06,Organic Search,North America,Standard,42.8
+CUST-10142,2025-12-22,Email Referral,Europe,Standard,27.7
+CUST-10143,2025-09-05,Google Ads,Asia Pacific,Standard,56.35
+CUST-10144,2025-08-27,Organic Search,North America,Standard,56.44
+CUST-10145,2025-03-05,Paid Social,Asia Pacific,Standard,54.47
+CUST-10146,2026-02-15,Direct / Word-of-Mouth,Europe,Standard,37.45
+CUST-10147,2025-12-25,Paid Social,Latin America,Standard,36.52
+CUST-10148,2025-03-17,Paid Social,Europe,Standard,29.48
+CUST-10149,2025-08-23,Paid Social,North America,Standard,46.01
+CUST-10150,2026-06-25,Organic Search,North America,Standard,32.04
+CUST-10151,2025-07-30,Paid Social,North America,Standard,30.87
+CUST-10152,2025-05-27,Paid Social,Latin America,Standard,39.92
+CUST-10153,2025-12-18,Organic Search,Asia Pacific,Plus,39.13
+CUST-10154,2026-07-26,Email Referral,Europe,Plus,38.54
+CUST-10155,2025-07-31,Paid Social,North America,Plus,50.6
+CUST-10156,2026-03-16,Email Referral,North America,Plus,45.95
+CUST-10157,2026-04-25,Email Referral,Asia Pacific,Standard,41.54
+CUST-10158,2025-07-28,Organic Search,Europe,Standard,47.2
+CUST-10159,2026-04-10,Google Ads,North America,Standard,33.1
+CUST-10160,2025-10-14,Paid Social,Europe,Standard,46.26
+CUST-10161,2026-02-25,Email Referral,North America,Standard,46.81
+CUST-10162,2026-02-26,Organic Search,North America,Plus,26.96
+CUST-10163,2026-01-10,Google Ads,Europe,Standard,56.95
+CUST-10164,2025-04-17,Google Ads,North America,Standard,34.42
+CUST-10165,2026-05-26,Organic Search,Middle East,Standard,46.08
+CUST-10166,2025-09-17,Organic Search,North America,Standard,58.97
+CUST-10167,2025-06-25,Google Ads,North America,Standard,56.11
+CUST-10168,2025-03-08,Google Ads,North America,Plus,45.41
+CUST-10169,2026-02-06,Paid Social,Asia Pacific,Standard,40.65
+CUST-10170,2026-03-18,Google Ads,North America,Plus,56.37
+CUST-10171,2025-02-15,Paid Social,Europe,Standard,53.1
+CUST-10172,2025-12-29,Google Ads,North America,Plus,37.58
+CUST-10173,2025-07-21,Organic Search,North America,Standard,35.46
+CUST-10174,2026-03-03,Email Referral,North America,Standard,20.13
+CUST-10175,2025-06-17,Organic Search,Asia Pacific,Standard,46.85
+CUST-10176,2026-03-24,Paid Social,Latin America,Plus,44.01
+CUST-10177,2025-10-24,Organic Search,North America,Enterprise,58.63
+CUST-10178,2026-07-07,Organic Search,Europe,Standard,49.31
+CUST-10179,2025-05-22,Paid Social,Latin America,Standard,61.01
+CUST-10180,2025-09-29,Organic Search,North America,Enterprise,36.63
+CUST-10181,2025-05-04,Email Referral,Asia Pacific,Standard,58.66
+CUST-10182,2026-07-02,Organic Search,North America,Standard,38.65
+CUST-10183,2026-06-12,Paid Social,Latin America,Standard,54.33
+CUST-10184,2025-08-10,Paid Social,Asia Pacific,Standard,27.49
+CUST-10185,2026-03-10,Organic Search,Latin America,Plus,47.82
+CUST-10186,2026-05-18,Organic Search,Europe,Plus,21.18
+CUST-10187,2026-01-20,Paid Social,North America,Standard,41.79
+CUST-10188,2026-01-07,Paid Social,Latin America,Standard,50.28
+CUST-10189,2025-07-31,Paid Social,North America,Plus,38.75
+CUST-10190,2025-04-19,Paid Social,North America,Standard,32.39
+CUST-10191,2026-06-21,Google Ads,Asia Pacific,Plus,55.15
+CUST-10192,2026-06-22,Organic Search,Asia Pacific,Standard,43.76
+CUST-10193,2026-02-26,Paid Social,Latin America,Standard,39.13
+CUST-10194,2025-09-27,Direct / Word-of-Mouth,North America,Enterprise,45.5
+CUST-10195,2025-10-03,Paid Social,Asia Pacific,Standard,76.64
+CUST-10196,2026-04-09,Google Ads,Asia Pacific,Standard,58.84
+CUST-10197,2026-06-21,Paid Social,North America,Standard,58.95
+CUST-10198,2026-06-16,Email Referral,North America,Standard,50.23
+CUST-10199,2026-05-02,Email Referral,North America,Standard,47.0
+CUST-10200,2026-03-02,Paid Social,North America,Enterprise,16.25
+CUST-10201,2025-04-12,Direct / Word-of-Mouth,Middle East,Plus,36.85
+CUST-10202,2025-06-08,Organic Search,Europe,Standard,39.23
+CUST-10203,2026-06-21,Organic Search,Asia Pacific,Standard,22.5
+CUST-10204,2026-02-13,Email Referral,Middle East,Standard,31.11
+CUST-10205,2025-02-09,Email Referral,North America,Standard,21.23
+CUST-10206,2025-04-25,Organic Search,Asia Pacific,Standard,44.54
+CUST-10207,2026-03-12,Organic Search,North America,Plus,54.83
+CUST-10208,2025-02-05,Organic Search,Asia Pacific,Standard,58.28
+CUST-10209,2025-06-07,Organic Search,North America,Plus,49.98
+CUST-10210,2026-01-16,Email Referral,Latin America,Standard,33.44
+CUST-10211,2026-03-25,Paid Social,North America,Standard,21.82
+CUST-10212,2026-03-07,Paid Social,North America,Standard,23.92
+CUST-10213,2025-07-20,Paid Social,Asia Pacific,Standard,29.77
+CUST-10214,2026-04-03,Organic Search,North America,Standard,34.33
+CUST-10215,2025-07-28,Organic Search,Europe,Enterprise,43.08
+CUST-10216,2025-09-20,Google Ads,North America,Standard,32.83
+CUST-10217,2026-04-18,Direct / Word-of-Mouth,Asia Pacific,Enterprise,49.07
+CUST-10218,2026-03-05,Email Referral,North America,Standard,42.21
+CUST-10219,2026-06-01,Organic Search,North America,Enterprise,45.13
+CUST-10220,2026-03-09,Email Referral,North America,Standard,58.68
+CUST-10221,2026-01-26,Email Referral,Europe,Enterprise,30.84
+CUST-10222,2025-04-19,Email Referral,North America,Standard,50.02
+CUST-10223,2025-10-14,Paid Social,North America,Plus,44.83
+CUST-10224,2025-08-15,Paid Social,North America,Plus,41.0
+CUST-10225,2025-08-01,Paid Social,North America,Standard,55.62
+CUST-10226,2026-07-21,Organic Search,Europe,Standard,55.55
+CUST-10227,2025-10-28,Organic Search,Latin America,Standard,33.64
+CUST-10228,2026-06-18,Organic Search,North America,Enterprise,42.81
+CUST-10229,2026-02-25,Paid Social,Europe,Standard,48.37
+CUST-10230,2026-05-09,Google Ads,Europe,Standard,41.72
+CUST-10231,2025-12-24,Paid Social,North America,Standard,52.02
+CUST-10232,2026-01-30,Organic Search,Asia Pacific,Standard,48.37
+CUST-10233,2025-12-19,Direct / Word-of-Mouth,North America,Plus,66.99
+CUST-10234,2025-07-01,Direct / Word-of-Mouth,Europe,Standard,26.64
+CUST-10235,2026-04-07,Email Referral,North America,Standard,43.53
+CUST-10236,2025-08-24,Direct / Word-of-Mouth,Europe,Plus,34.1
+CUST-10237,2025-02-22,Paid Social,Europe,Standard,52.25
+CUST-10238,2026-03-04,Direct / Word-of-Mouth,North America,Standard,25.59
+CUST-10239,2025-06-19,Organic Search,North America,Standard,49.16
+CUST-10240,2026-07-08,Paid Social,Middle East,Standard,37.44
+CUST-10241,2026-07-13,Organic Search,North America,Standard,36.19
+CUST-10242,2026-06-28,Organic Search,Europe,Plus,27.64
+CUST-10243,2025-10-15,Organic Search,Latin America,Standard,39.42
+CUST-10244,2025-02-14,Google Ads,Asia Pacific,Standard,58.01
+CUST-10245,2026-07-03,Email Referral,Europe,Standard,44.7
+CUST-10246,2025-11-16,Google Ads,Asia Pacific,Standard,52.53
+CUST-10247,2026-07-18,Organic Search,Asia Pacific,Plus,64.98
+CUST-10248,2026-07-17,Email Referral,Europe,Standard,48.17
+CUST-10249,2026-06-02,Google Ads,Europe,Standard,38.29
+CUST-10250,2025-09-01,Paid Social,North America,Standard,50.61
+CUST-10251,2025-10-23,Google Ads,Middle East,Standard,38.47
+CUST-10252,2026-06-02,Organic Search,Europe,Standard,38.95
+CUST-10253,2025-09-15,Paid Social,North America,Standard,26.76
+CUST-10254,2025-06-13,Direct / Word-of-Mouth,Asia Pacific,Standard,56.12
+CUST-10255,2026-01-20,Organic Search,Europe,Plus,40.37
+CUST-10256,2026-07-06,Paid Social,North America,Standard,47.19
+CUST-10257,2026-03-27,Email Referral,Europe,Plus,32.57
+CUST-10258,2026-01-27,Google Ads,North America,Plus,50.23
+CUST-10259,2025-04-22,Organic Search,Asia Pacific,Standard,35.86
+CUST-10260,2026-02-17,Organic Search,North America,Standard,43.3
+CUST-10261,2026-07-28,Organic Search,Asia Pacific,Standard,55.53
+CUST-10262,2025-05-24,Google Ads,Europe,Standard,54.49
+CUST-10263,2026-01-01,Paid Social,North America,Plus,44.74
+CUST-10264,2026-06-12,Organic Search,Middle East,Standard,23.78
+CUST-10265,2026-04-15,Direct / Word-of-Mouth,Europe,Standard,80.91
+CUST-10266,2026-03-27,Paid Social,North America,Standard,65.95
+CUST-10267,2026-03-29,Organic Search,Europe,Standard,53.67
+CUST-10268,2025-10-09,Paid Social,Asia Pacific,Standard,35.96
+CUST-10269,2025-09-01,Google Ads,North America,Plus,43.64
+CUST-10270,2026-05-15,Organic Search,North America,Standard,38.48
+CUST-10271,2026-05-15,Organic Search,North America,Plus,60.17
+CUST-10272,2026-06-08,Email Referral,North America,Standard,48.15
+CUST-10273,2026-06-27,Paid Social,Asia Pacific,Standard,35.59
+CUST-10274,2025-12-29,Paid Social,Europe,Standard,39.35
+CUST-10275,2025-12-24,Paid Social,North America,Standard,58.45
+CUST-10276,2026-05-10,Organic Search,North America,Standard,64.2
+CUST-10277,2026-03-06,Organic Search,North America,Plus,63.34
+CUST-10278,2026-03-29,Paid Social,Latin America,Plus,54.08
+CUST-10279,2026-05-09,Organic Search,North America,Standard,41.97
+CUST-10280,2026-06-18,Organic Search,Middle East,Standard,15.0
+CUST-10281,2025-09-27,Email Referral,Europe,Standard,48.57
+CUST-10282,2025-10-18,Direct / Word-of-Mouth,North America,Plus,44.98
+CUST-10283,2025-04-20,Email Referral,Latin America,Standard,46.68
+CUST-10284,2026-01-31,Email Referral,Europe,Enterprise,45.65
+CUST-10285,2025-03-04,Organic Search,Asia Pacific,Standard,29.08
+CUST-10286,2025-12-06,Direct / Word-of-Mouth,Middle East,Standard,51.69
+CUST-10287,2026-01-13,Organic Search,North America,Enterprise,52.59
+CUST-10288,2025-08-28,Direct / Word-of-Mouth,North America,Standard,53.19
+CUST-10289,2026-02-06,Direct / Word-of-Mouth,Asia Pacific,Standard,56.36
+CUST-10290,2025-02-27,Google Ads,North America,Standard,52.25
+CUST-10291,2025-03-05,Direct / Word-of-Mouth,North America,Standard,40.08
+CUST-10292,2026-05-21,Google Ads,North America,Standard,44.15
+CUST-10293,2025-10-10,Organic Search,North America,Standard,46.09
+CUST-10294,2025-05-14,Paid Social,Asia Pacific,Plus,46.29
+CUST-10295,2026-01-03,Google Ads,North America,Standard,56.98
+CUST-10296,2026-04-28,Organic Search,Europe,Enterprise,52.72
+CUST-10297,2025-07-14,Google Ads,Europe,Standard,69.93
+CUST-10298,2026-02-21,Direct / Word-of-Mouth,North America,Standard,71.48
+CUST-10299,2025-04-13,Organic Search,North America,Standard,45.96
+CUST-10300,2025-03-17,Email Referral,Asia Pacific,Standard,15.0
+CUST-10301,2026-01-08,Direct / Word-of-Mouth,North America,Standard,59.84
+CUST-10302,2026-01-12,Direct / Word-of-Mouth,Asia Pacific,Enterprise,38.52
+CUST-10303,2026-02-28,Direct / Word-of-Mouth,Latin America,Standard,35.38
+CUST-10304,2026-04-09,Paid Social,North America,Standard,40.22
+CUST-10305,2026-07-22,Direct / Word-of-Mouth,Europe,Standard,39.64
+CUST-10306,2025-12-31,Email Referral,Europe,Plus,52.35
+CUST-10307,2025-09-18,Organic Search,North America,Plus,26.29
+CUST-10308,2026-05-09,Paid Social,Latin America,Standard,32.07
+CUST-10309,2025-08-18,Google Ads,Latin America,Standard,49.12
+CUST-10310,2025-11-22,Organic Search,North America,Standard,52.48
+CUST-10311,2025-04-08,Google Ads,Europe,Standard,52.7
+CUST-10312,2025-02-23,Google Ads,Latin America,Standard,35.56
+CUST-10313,2026-07-17,Organic Search,Middle East,Standard,33.26
+CUST-10314,2026-05-26,Google Ads,Europe,Standard,38.92
+CUST-10315,2026-03-27,Email Referral,Europe,Standard,47.88
+CUST-10316,2025-11-05,Paid Social,North America,Standard,62.83
+CUST-10317,2025-06-16,Organic Search,Middle East,Enterprise,20.43
+CUST-10318,2025-06-04,Organic Search,North America,Plus,42.35
+CUST-10319,2025-08-05,Paid Social,Europe,Standard,29.01
+CUST-10320,2026-01-17,Direct / Word-of-Mouth,North America,Standard,25.17
+CUST-10321,2026-04-04,Organic Search,North America,Standard,56.6
+CUST-10322,2026-03-10,Google Ads,North America,Standard,51.54
+CUST-10323,2025-08-24,Organic Search,Middle East,Plus,50.39
+CUST-10324,2026-07-14,Paid Social,North America,Standard,56.05
+CUST-10325,2026-04-14,Email Referral,Europe,Plus,39.24
+CUST-10326,2026-01-19,Google Ads,North America,Enterprise,39.81
+CUST-10327,2026-02-16,Organic Search,North America,Standard,71.23
+CUST-10328,2025-11-11,Paid Social,North America,Standard,42.04
+CUST-10329,2025-08-04,Organic Search,Europe,Standard,53.82
+CUST-10330,2025-10-07,Paid Social,North America,Standard,45.08
+CUST-10331,2026-04-23,Google Ads,North America,Standard,22.82
+CUST-10332,2025-02-13,Organic Search,North America,Standard,20.46
+CUST-10333,2025-05-06,Organic Search,North America,Plus,38.05
+CUST-10334,2025-03-12,Paid Social,Middle East,Standard,57.67
+CUST-10335,2025-03-08,Direct / Word-of-Mouth,Latin America,Standard,54.46
+CUST-10336,2026-06-03,Direct / Word-of-Mouth,North America,Standard,55.97
+CUST-10337,2026-03-30,Organic Search,Europe,Standard,33.16
+CUST-10338,2025-12-10,Email Referral,Latin America,Standard,64.39
+CUST-10339,2025-04-23,Paid Social,North America,Plus,33.42
+CUST-10340,2025-12-19,Paid Social,Asia Pacific,Standard,47.55
+CUST-10341,2025-12-10,Email Referral,Latin America,Standard,44.88
+CUST-10342,2025-06-16,Direct / Word-of-Mouth,North America,Standard,42.91
+CUST-10343,2025-11-19,Direct / Word-of-Mouth,North America,Standard,61.06
+CUST-10344,2025-10-31,Google Ads,Middle East,Plus,36.54
+CUST-10345,2026-02-18,Paid Social,Europe,Standard,28.8
+CUST-10346,2026-02-27,Email Referral,North America,Plus,45.24
+CUST-10347,2025-03-12,Organic Search,North America,Standard,40.2
+CUST-10348,2025-10-18,Google Ads,North America,Standard,85.53
+CUST-10349,2026-02-22,Paid Social,Europe,Standard,53.12
+CUST-10350,2025-12-25,Google Ads,Asia Pacific,Standard,40.09
+CUST-10351,2026-06-04,Organic Search,Middle East,Standard,32.33
+CUST-10352,2026-03-10,Organic Search,North America,Plus,22.44
+CUST-10353,2025-06-09,Direct / Word-of-Mouth,Europe,Standard,32.7
+CUST-10354,2025-04-01,Organic Search,Europe,Standard,46.38
+CUST-10355,2026-03-02,Paid Social,North America,Standard,62.13
+CUST-10356,2025-02-24,Organic Search,North America,Standard,58.46
+CUST-10357,2026-02-03,Organic Search,Middle East,Standard,47.75
+CUST-10358,2026-07-08,Organic Search,Asia Pacific,Standard,41.12
+CUST-10359,2026-01-29,Organic Search,Europe,Standard,48.23
+CUST-10360,2025-10-25,Email Referral,Europe,Standard,38.78
+CUST-10361,2026-03-03,Organic Search,North America,Standard,65.62
+CUST-10362,2025-12-02,Direct / Word-of-Mouth,Europe,Standard,42.73
+CUST-10363,2026-01-15,Google Ads,Europe,Standard,43.96
+CUST-10364,2026-07-08,Paid Social,Europe,Standard,18.41
+CUST-10365,2025-10-24,Google Ads,Middle East,Enterprise,42.65
+CUST-10366,2026-07-16,Paid Social,Europe,Standard,55.04
+CUST-10367,2026-06-24,Email Referral,North America,Standard,32.19
+CUST-10368,2025-07-01,Organic Search,Asia Pacific,Standard,35.99
+CUST-10369,2025-03-31,Paid Social,North America,Standard,54.51
+CUST-10370,2025-04-25,Email Referral,North America,Plus,27.28
+CUST-10371,2025-02-17,Direct / Word-of-Mouth,North America,Standard,57.69
+CUST-10372,2025-04-20,Email Referral,North America,Enterprise,38.61
+CUST-10373,2026-03-21,Paid Social,Asia Pacific,Plus,40.34
+CUST-10374,2025-04-02,Email Referral,Europe,Standard,31.51
+CUST-10375,2025-09-16,Paid Social,Asia Pacific,Standard,49.54
+CUST-10376,2026-05-30,Paid Social,Europe,Standard,74.52
+CUST-10377,2025-02-21,Organic Search,North America,Standard,54.38
+CUST-10378,2026-05-17,Google Ads,Asia Pacific,Standard,34.63
+CUST-10379,2025-08-25,Organic Search,North America,Standard,58.63
+CUST-10380,2025-05-08,Paid Social,North America,Standard,41.2
+CUST-10381,2026-03-27,Email Referral,Europe,Standard,61.49
+CUST-10382,2026-02-24,Organic Search,North America,Standard,54.68
+CUST-10383,2026-06-12,Organic Search,North America,Plus,15.0
+CUST-10384,2026-04-13,Organic Search,Europe,Standard,32.95
+CUST-10385,2026-05-13,Direct / Word-of-Mouth,Europe,Plus,56.33
+CUST-10386,2025-08-25,Paid Social,North America,Standard,46.82
+CUST-10387,2025-06-19,Paid Social,Middle East,Standard,32.71
+CUST-10388,2026-04-20,Email Referral,Europe,Standard,37.4
+CUST-10389,2026-05-14,Email Referral,Asia Pacific,Standard,22.13
+CUST-10390,2026-07-28,Paid Social,North America,Standard,43.94
+CUST-10391,2025-11-07,Google Ads,Europe,Standard,71.53
+CUST-10392,2025-10-16,Email Referral,Asia Pacific,Plus,54.66
+CUST-10393,2026-05-01,Google Ads,Europe,Standard,71.29
+CUST-10394,2025-09-28,Organic Search,Asia Pacific,Standard,55.59
+CUST-10395,2026-07-04,Email Referral,North America,Plus,57.33
+CUST-10396,2026-06-05,Paid Social,North America,Plus,68.69
+CUST-10397,2025-11-16,Organic Search,Europe,Standard,49.53
+CUST-10398,2026-04-20,Paid Social,North America,Standard,42.75
+CUST-10399,2026-04-21,Organic Search,Asia Pacific,Plus,57.39
+CUST-10400,2025-04-27,Organic Search,North America,Standard,62.45
+CUST-10401,2026-06-23,Email Referral,Middle East,Standard,39.24
+CUST-10402,2025-12-26,Organic Search,Middle East,Standard,36.34
+CUST-10403,2026-05-22,Paid Social,North America,Plus,46.67
+CUST-10404,2025-09-16,Paid Social,North America,Standard,54.98
+CUST-10405,2026-06-20,Organic Search,Latin America,Enterprise,54.58
+CUST-10406,2025-10-26,Direct / Word-of-Mouth,Middle East,Standard,27.91
+CUST-10407,2025-02-10,Organic Search,North America,Plus,67.94
+CUST-10408,2026-06-24,Paid Social,North America,Standard,37.31
+CUST-10409,2025-04-18,Paid Social,Europe,Standard,41.82
+CUST-10410,2025-09-16,Organic Search,Europe,Plus,34.17
+CUST-10411,2026-07-12,Organic Search,North America,Standard,77.38
+CUST-10412,2026-07-12,Google Ads,Asia Pacific,Standard,47.9
+CUST-10413,2026-01-28,Direct / Word-of-Mouth,North America,Standard,34.79
+CUST-10414,2026-02-25,Organic Search,North America,Standard,55.37
+CUST-10415,2025-11-27,Google Ads,North America,Standard,54.23
+CUST-10416,2025-09-01,Google Ads,North America,Standard,42.75
+CUST-10417,2025-09-21,Email Referral,North America,Standard,55.09
+CUST-10418,2026-03-16,Paid Social,Europe,Standard,35.1
+CUST-10419,2026-04-21,Paid Social,North America,Standard,39.08
+CUST-10420,2026-05-07,Paid Social,North America,Standard,20.88
+CUST-10421,2026-05-07,Google Ads,North America,Plus,29.11
+CUST-10422,2025-04-18,Email Referral,Middle East,Standard,66.69
+CUST-10423,2025-12-20,Organic Search,North America,Standard,64.7
+CUST-10424,2025-03-22,Paid Social,North America,Enterprise,45.79
+CUST-10425,2026-01-17,Direct / Word-of-Mouth,Europe,Standard,64.96
+CUST-10426,2025-11-23,Email Referral,Middle East,Plus,43.08
+CUST-10427,2026-06-17,Direct / Word-of-Mouth,North America,Plus,42.08
+CUST-10428,2025-10-04,Email Referral,Europe,Plus,45.68
+CUST-10429,2025-05-07,Paid Social,Asia Pacific,Standard,43.5
+CUST-10430,2025-05-26,Google Ads,Europe,Plus,42.42
+CUST-10431,2026-04-25,Google Ads,North America,Plus,58.72
+CUST-10432,2026-02-19,Organic Search,Europe,Standard,46.8
+CUST-10433,2025-04-25,Paid Social,North America,Standard,53.55
+CUST-10434,2025-04-12,Google Ads,Europe,Standard,57.38
+CUST-10435,2026-03-29,Organic Search,Asia Pacific,Standard,49.66
+CUST-10436,2025-04-03,Email Referral,North America,Standard,33.36
+CUST-10437,2026-05-20,Google Ads,Asia Pacific,Standard,28.77
+CUST-10438,2026-03-31,Direct / Word-of-Mouth,North America,Standard,46.79
+CUST-10439,2025-04-10,Organic Search,Asia Pacific,Standard,42.94
+CUST-10440,2025-04-13,Organic Search,Europe,Standard,46.05
+CUST-10441,2026-07-26,Google Ads,North America,Standard,44.81
+CUST-10442,2025-10-17,Organic Search,North America,Plus,76.0
+CUST-10443,2025-10-15,Google Ads,Middle East,Standard,29.04
+CUST-10444,2026-05-17,Email Referral,North America,Standard,21.12
+CUST-10445,2026-07-11,Organic Search,North America,Standard,48.99
+CUST-10446,2026-07-26,Paid Social,North America,Standard,40.48
+CUST-10447,2026-04-21,Paid Social,Europe,Plus,48.79
+CUST-10448,2025-10-19,Paid Social,Europe,Enterprise,52.01
+CUST-10449,2025-04-12,Direct / Word-of-Mouth,North America,Standard,60.41
+CUST-10450,2026-05-01,Email Referral,North America,Enterprise,26.91
+CUST-10451,2026-01-21,Google Ads,North America,Standard,38.32
+CUST-10452,2025-11-14,Google Ads,North America,Standard,50.15
+CUST-10453,2026-06-24,Paid Social,North America,Standard,54.25
+CUST-10454,2025-05-03,Direct / Word-of-Mouth,Asia Pacific,Plus,71.32
+CUST-10455,2025-12-19,Google Ads,North America,Standard,56.47
+CUST-10456,2025-02-11,Google Ads,North America,Standard,44.32
+CUST-10457,2025-12-07,Email Referral,North America,Plus,34.31
+CUST-10458,2025-03-21,Organic Search,Middle East,Standard,38.23
+CUST-10459,2025-05-08,Email Referral,Middle East,Standard,37.89
+CUST-10460,2025-05-07,Organic Search,Asia Pacific,Plus,52.86
+CUST-10461,2026-03-05,Paid Social,North America,Standard,48.08
+CUST-10462,2026-04-18,Paid Social,North America,Standard,29.12
+CUST-10463,2026-02-02,Direct / Word-of-Mouth,North America,Standard,39.77
+CUST-10464,2026-07-17,Email Referral,North America,Standard,55.53
+CUST-10465,2025-10-18,Google Ads,Europe,Standard,49.22
+CUST-10466,2025-08-27,Google Ads,Asia Pacific,Standard,51.82
+CUST-10467,2026-06-09,Google Ads,Asia Pacific,Standard,49.6
+CUST-10468,2025-07-19,Direct / Word-of-Mouth,Asia Pacific,Standard,64.52
+CUST-10469,2026-07-17,Paid Social,North America,Plus,47.83
+CUST-10470,2025-02-11,Paid Social,Europe,Enterprise,40.37
+CUST-10471,2026-07-20,Organic Search,North America,Standard,34.01
+CUST-10472,2025-03-10,Email Referral,North America,Standard,48.0
+CUST-10473,2026-06-18,Google Ads,Asia Pacific,Plus,15.71
+CUST-10474,2026-01-06,Paid Social,North America,Standard,42.79
+CUST-10475,2026-07-29,Organic Search,North America,Standard,42.53
+CUST-10476,2025-04-04,Email Referral,North America,Enterprise,28.63
+CUST-10477,2026-01-19,Organic Search,Europe,Plus,33.86
+CUST-10478,2026-07-19,Google Ads,Asia Pacific,Plus,54.72
+CUST-10479,2026-01-04,Direct / Word-of-Mouth,North America,Plus,47.77
+CUST-10480,2026-02-24,Paid Social,Asia Pacific,Standard,46.22
+CUST-10481,2026-03-26,Organic Search,North America,Standard,48.68
+CUST-10482,2025-11-30,Google Ads,North America,Standard,46.11
+CUST-10483,2026-02-23,Email Referral,Asia Pacific,Standard,59.91
+CUST-10484,2026-02-03,Paid Social,Europe,Standard,46.48
+CUST-10485,2026-06-22,Direct / Word-of-Mouth,Middle East,Plus,27.5
+CUST-10486,2025-03-12,Organic Search,North America,Plus,64.56
+CUST-10487,2025-08-24,Paid Social,Europe,Standard,49.44
+CUST-10488,2026-07-12,Google Ads,Europe,Plus,37.93
+CUST-10489,2026-06-18,Email Referral,Latin America,Plus,29.96
+CUST-10490,2025-11-30,Organic Search,North America,Standard,49.75
+CUST-10491,2026-02-20,Email Referral,Asia Pacific,Standard,43.59
+CUST-10492,2025-08-22,Google Ads,Europe,Standard,63.89
+CUST-10493,2025-06-26,Paid Social,North America,Standard,40.85
+CUST-10494,2025-12-05,Organic Search,Europe,Standard,34.95
+CUST-10495,2025-10-06,Email Referral,North America,Standard,55.75
+CUST-10496,2026-02-02,Organic Search,Europe,Standard,56.1
+CUST-10497,2025-04-07,Paid Social,Latin America,Standard,47.02
+CUST-10498,2026-07-21,Organic Search,Europe,Plus,53.12
+CUST-10499,2026-07-26,Email Referral,Europe,Standard,44.55
+CUST-10500,2026-03-28,Google Ads,Europe,Plus,47.81
+CUST-10501,2026-01-10,Email Referral,North America,Standard,58.98
+CUST-10502,2025-09-10,Organic Search,North America,Standard,52.5
+CUST-10503,2026-05-17,Google Ads,Europe,Enterprise,42.97
+CUST-10504,2026-03-21,Google Ads,North America,Standard,61.23
+CUST-10505,2025-06-09,Email Referral,North America,Standard,16.62
+CUST-10506,2026-06-26,Direct / Word-of-Mouth,Europe,Plus,69.62
+CUST-10507,2026-05-21,Organic Search,North America,Standard,24.53
+CUST-10508,2026-07-12,Google Ads,North America,Standard,37.47
+CUST-10509,2026-04-09,Organic Search,Europe,Standard,44.51
+CUST-10510,2026-02-17,Paid Social,North America,Plus,43.24
+CUST-10511,2025-11-10,Organic Search,Latin America,Standard,57.08
+CUST-10512,2026-07-05,Paid Social,Asia Pacific,Standard,32.31
+CUST-10513,2026-06-08,Paid Social,Asia Pacific,Standard,48.13
+CUST-10514,2025-03-12,Google Ads,North America,Standard,38.06
+CUST-10515,2025-02-24,Paid Social,Asia Pacific,Plus,48.54
+CUST-10516,2025-10-19,Google Ads,Asia Pacific,Standard,44.22
+CUST-10517,2026-05-16,Paid Social,Asia Pacific,Standard,46.12
+CUST-10518,2026-07-27,Organic Search,North America,Standard,38.4
+CUST-10519,2025-05-31,Email Referral,Europe,Plus,38.88
+CUST-10520,2026-02-07,Organic Search,Asia Pacific,Standard,48.45
+CUST-10521,2025-10-21,Paid Social,Europe,Plus,56.32
+CUST-10522,2026-07-20,Google Ads,Europe,Plus,37.82
+CUST-10523,2026-05-29,Paid Social,Europe,Standard,34.57
+CUST-10524,2026-05-27,Organic Search,Europe,Standard,52.36
+CUST-10525,2025-12-07,Paid Social,North America,Standard,44.61
+CUST-10526,2025-11-09,Direct / Word-of-Mouth,Europe,Plus,54.97
+CUST-10527,2025-08-20,Google Ads,North America,Standard,34.13
+CUST-10528,2025-03-21,Google Ads,North America,Standard,23.65
+CUST-10529,2026-06-07,Google Ads,North America,Plus,38.6
+CUST-10530,2026-05-17,Organic Search,Europe,Standard,35.8
+CUST-10531,2026-07-31,Paid Social,North America,Standard,44.05
+CUST-10532,2026-07-30,Email Referral,Europe,Standard,37.36
+CUST-10533,2026-01-20,Organic Search,Asia Pacific,Standard,53.89
+CUST-10534,2026-04-28,Organic Search,North America,Plus,41.54
+CUST-10535,2026-07-10,Organic Search,North America,Standard,46.81
+CUST-10536,2026-06-01,Paid Social,North America,Standard,46.89
+CUST-10537,2025-08-03,Direct / Word-of-Mouth,Asia Pacific,Plus,47.34
+CUST-10538,2025-11-28,Organic Search,Europe,Standard,44.71
+CUST-10539,2025-05-16,Paid Social,Europe,Enterprise,51.13
+CUST-10540,2026-07-13,Organic Search,North America,Enterprise,35.45
+CUST-10541,2026-02-13,Direct / Word-of-Mouth,Europe,Standard,61.79
+CUST-10542,2025-07-23,Organic Search,Asia Pacific,Standard,42.16
+CUST-10543,2026-03-16,Paid Social,Asia Pacific,Plus,29.26
+CUST-10544,2026-02-19,Google Ads,Europe,Standard,47.26
+CUST-10545,2025-10-08,Google Ads,North America,Standard,34.79
+CUST-10546,2025-05-04,Paid Social,North America,Plus,52.98
+CUST-10547,2026-03-16,Paid Social,North America,Standard,71.52
+CUST-10548,2026-01-02,Paid Social,North America,Plus,35.56
+CUST-10549,2026-04-29,Organic Search,North America,Standard,48.99
+CUST-10550,2026-01-02,Organic Search,North America,Standard,23.93
+CUST-10551,2026-06-02,Paid Social,North America,Standard,50.45
+CUST-10552,2026-01-18,Organic Search,Latin America,Enterprise,34.37
+CUST-10553,2026-01-22,Organic Search,Europe,Standard,37.5
+CUST-10554,2026-06-12,Google Ads,Asia Pacific,Plus,31.78
+CUST-10555,2025-11-02,Direct / Word-of-Mouth,Asia Pacific,Standard,53.79
+CUST-10556,2025-05-19,Google Ads,North America,Standard,57.09
+CUST-10557,2025-02-26,Organic Search,Asia Pacific,Standard,45.28
+CUST-10558,2026-04-22,Organic Search,North America,Standard,34.63
+CUST-10559,2026-02-20,Direct / Word-of-Mouth,Europe,Standard,64.07
+CUST-10560,2026-03-30,Organic Search,North America,Standard,36.0
+CUST-10561,2025-07-12,Organic Search,Middle East,Standard,19.06
+CUST-10562,2025-05-21,Google Ads,North America,Enterprise,50.5
+CUST-10563,2025-02-14,Google Ads,North America,Standard,31.74
+CUST-10564,2025-10-04,Google Ads,Latin America,Enterprise,56.86
+CUST-10565,2026-02-05,Organic Search,North America,Standard,40.43
+CUST-10566,2025-10-27,Organic Search,Europe,Standard,52.24
+CUST-10567,2025-11-21,Direct / Word-of-Mouth,Asia Pacific,Standard,61.82
+CUST-10568,2026-06-23,Organic Search,Asia Pacific,Standard,30.49
+CUST-10569,2025-10-03,Google Ads,Middle East,Standard,38.21
+CUST-10570,2025-12-30,Google Ads,Middle East,Standard,44.09
+CUST-10571,2026-05-04,Google Ads,North America,Standard,63.45
+CUST-10572,2025-10-30,Paid Social,Asia Pacific,Plus,37.1
+CUST-10573,2026-02-21,Organic Search,Europe,Standard,37.87
+CUST-10574,2026-06-06,Google Ads,Europe,Plus,50.74
+CUST-10575,2026-07-12,Email Referral,North America,Standard,38.07
+CUST-10576,2025-05-29,Direct / Word-of-Mouth,Europe,Standard,46.83
+CUST-10577,2026-07-02,Organic Search,Middle East,Standard,26.38
+CUST-10578,2025-12-19,Organic Search,Latin America,Standard,71.57
+CUST-10579,2025-08-10,Direct / Word-of-Mouth,North America,Standard,28.83
+CUST-10580,2025-12-02,Google Ads,North America,Standard,41.14
+CUST-10581,2026-07-24,Email Referral,North America,Standard,44.61
+CUST-10582,2025-12-19,Organic Search,Asia Pacific,Standard,67.95
+CUST-10583,2025-09-22,Google Ads,Asia Pacific,Standard,29.1
+CUST-10584,2026-02-26,Google Ads,Europe,Standard,68.8
+CUST-10585,2025-07-30,Google Ads,North America,Standard,54.09
+CUST-10586,2025-04-06,Paid Social,North America,Enterprise,50.01
+CUST-10587,2025-05-16,Organic Search,Europe,Plus,33.18
+CUST-10588,2025-05-15,Google Ads,Latin America,Standard,51.85
+CUST-10589,2025-06-01,Organic Search,Europe,Plus,36.32
+CUST-10590,2025-05-23,Paid Social,North America,Plus,60.2
+CUST-10591,2026-03-01,Direct / Word-of-Mouth,Europe,Standard,33.35
+CUST-10592,2025-06-22,Paid Social,North America,Standard,43.64
+CUST-10593,2025-10-01,Email Referral,Middle East,Enterprise,38.34
+CUST-10594,2026-06-20,Organic Search,North America,Standard,33.15
+CUST-10595,2025-12-10,Google Ads,Europe,Plus,53.9
+CUST-10596,2026-03-14,Direct / Word-of-Mouth,North America,Standard,51.43
+CUST-10597,2025-06-15,Organic Search,Europe,Standard,59.51
+CUST-10598,2025-06-29,Organic Search,Europe,Standard,23.64
+CUST-10599,2025-03-08,Paid Social,Asia Pacific,Standard,57.77
+CUST-10600,2025-06-13,Organic Search,North America,Plus,75.07
+CUST-10601,2025-08-23,Google Ads,North America,Enterprise,39.58
+CUST-10602,2025-06-18,Direct / Word-of-Mouth,North America,Standard,67.74
+CUST-10603,2025-04-16,Paid Social,Europe,Standard,41.84
+CUST-10604,2025-05-10,Organic Search,North America,Plus,28.53
+CUST-10605,2025-12-03,Paid Social,Europe,Standard,41.33
+CUST-10606,2025-07-08,Google Ads,Asia Pacific,Standard,57.58
+CUST-10607,2025-10-12,Organic Search,Latin America,Standard,34.94
+CUST-10608,2025-12-25,Google Ads,North America,Plus,37.8
+CUST-10609,2026-03-24,Google Ads,Europe,Plus,52.12
+CUST-10610,2025-03-07,Google Ads,North America,Standard,45.04
+CUST-10611,2026-05-11,Organic Search,Europe,Standard,52.02
+CUST-10612,2026-02-23,Google Ads,Asia Pacific,Enterprise,47.85
+CUST-10613,2025-04-10,Organic Search,North America,Standard,50.76
+CUST-10614,2026-06-11,Organic Search,North America,Standard,39.81
+CUST-10615,2026-06-30,Email Referral,Asia Pacific,Standard,47.78
+CUST-10616,2025-03-25,Google Ads,Asia Pacific,Plus,33.87
+CUST-10617,2025-08-22,Organic Search,North America,Standard,60.46
+CUST-10618,2026-05-14,Organic Search,Europe,Standard,37.39
+CUST-10619,2026-04-19,Organic Search,North America,Standard,58.55
+CUST-10620,2025-06-24,Organic Search,North America,Standard,42.2
+CUST-10621,2025-07-10,Organic Search,Latin America,Standard,47.42
+CUST-10622,2025-10-15,Organic Search,Asia Pacific,Standard,39.06
+CUST-10623,2025-12-15,Paid Social,Asia Pacific,Standard,32.81
+CUST-10624,2026-02-19,Google Ads,North America,Standard,24.06
+CUST-10625,2025-10-14,Google Ads,Asia Pacific,Standard,32.34
+CUST-10626,2025-12-04,Google Ads,North America,Standard,41.11
+CUST-10627,2026-04-18,Organic Search,North America,Enterprise,47.54
+CUST-10628,2025-03-05,Direct / Word-of-Mouth,Europe,Plus,57.12
+CUST-10629,2025-08-07,Email Referral,North America,Standard,39.65
+CUST-10630,2026-04-03,Email Referral,Asia Pacific,Plus,34.42
+CUST-10631,2026-06-20,Email Referral,Europe,Standard,27.69
+CUST-10632,2025-12-29,Direct / Word-of-Mouth,North America,Enterprise,50.76
+CUST-10633,2026-01-08,Paid Social,North America,Standard,61.6
+CUST-10634,2025-04-30,Organic Search,North America,Standard,60.2
+CUST-10635,2025-11-26,Google Ads,North America,Standard,53.52
+CUST-10636,2026-01-09,Google Ads,Europe,Standard,52.66
+CUST-10637,2025-07-31,Google Ads,Asia Pacific,Enterprise,65.37
+CUST-10638,2025-08-17,Paid Social,North America,Standard,48.98
+CUST-10639,2025-10-19,Organic Search,North America,Standard,52.75
+CUST-10640,2025-02-18,Paid Social,Europe,Standard,41.15
+CUST-10641,2025-09-18,Direct / Word-of-Mouth,Asia Pacific,Plus,28.66
+CUST-10642,2025-07-11,Google Ads,North America,Standard,36.79
+CUST-10643,2025-09-21,Paid Social,North America,Standard,44.89
+CUST-10644,2025-05-09,Organic Search,Europe,Enterprise,45.73
+CUST-10645,2026-06-18,Paid Social,North America,Standard,68.12
+CUST-10646,2026-02-07,Email Referral,North America,Standard,45.98
+CUST-10647,2026-03-19,Google Ads,Asia Pacific,Enterprise,59.15
+CUST-10648,2026-05-06,Email Referral,Europe,Standard,39.78
+CUST-10649,2025-12-22,Paid Social,Europe,Standard,41.26
+CUST-10650,2025-04-14,Google Ads,Asia Pacific,Standard,29.05
+CUST-10651,2026-01-11,Organic Search,Europe,Plus,36.09
+CUST-10652,2026-02-04,Google Ads,North America,Standard,51.32
+CUST-10653,2026-04-17,Paid Social,North America,Enterprise,45.09
+CUST-10654,2025-11-18,Paid Social,North America,Plus,56.32
+CUST-10655,2025-05-15,Google Ads,North America,Standard,47.18
+CUST-10656,2025-08-26,Direct / Word-of-Mouth,Europe,Plus,40.77
+CUST-10657,2025-10-11,Organic Search,Asia Pacific,Standard,70.78
+CUST-10658,2026-03-04,Email Referral,Middle East,Standard,43.87
+CUST-10659,2026-01-27,Organic Search,Europe,Plus,58.96
+CUST-10660,2025-10-07,Paid Social,North America,Enterprise,40.19
+CUST-10661,2026-07-26,Organic Search,North America,Standard,53.52
+CUST-10662,2026-02-13,Paid Social,Asia Pacific,Standard,56.14
+CUST-10663,2025-07-28,Paid Social,Europe,Standard,47.5
+CUST-10664,2025-04-26,Organic Search,Europe,Standard,16.75
+CUST-10665,2025-06-02,Paid Social,Asia Pacific,Standard,45.22
+CUST-10666,2025-08-03,Direct / Word-of-Mouth,Asia Pacific,Standard,59.77
+CUST-10667,2025-06-07,Organic Search,Asia Pacific,Standard,51.33
+CUST-10668,2025-06-25,Email Referral,North America,Standard,50.35
+CUST-10669,2025-08-27,Paid Social,Asia Pacific,Standard,24.33
+CUST-10670,2025-06-16,Google Ads,Asia Pacific,Plus,36.35
+CUST-10671,2026-06-20,Organic Search,North America,Plus,49.94
+CUST-10672,2025-04-09,Organic Search,Europe,Standard,49.92
+CUST-10673,2026-01-04,Organic Search,North America,Standard,59.58
+CUST-10674,2025-11-06,Organic Search,Middle East,Standard,43.26
+CUST-10675,2026-07-25,Organic Search,North America,Standard,49.87
+CUST-10676,2025-05-03,Google Ads,Europe,Standard,45.2
+CUST-10677,2025-10-30,Email Referral,North America,Plus,33.16
+CUST-10678,2026-07-20,Email Referral,Asia Pacific,Standard,17.93
+CUST-10679,2026-06-08,Google Ads,North America,Standard,50.17
+CUST-10680,2026-05-18,Organic Search,North America,Standard,47.09
+CUST-10681,2025-08-10,Organic Search,Europe,Standard,37.58
+CUST-10682,2025-06-14,Paid Social,Latin America,Standard,25.57
+CUST-10683,2026-03-14,Organic Search,North America,Enterprise,52.56
+CUST-10684,2026-07-04,Paid Social,North America,Standard,41.81
+CUST-10685,2026-01-20,Paid Social,Asia Pacific,Standard,51.68
+CUST-10686,2026-01-28,Paid Social,Europe,Standard,67.37
+CUST-10687,2025-08-24,Paid Social,Latin America,Enterprise,19.3
+CUST-10688,2026-04-28,Email Referral,North America,Standard,36.6
+CUST-10689,2025-06-25,Email Referral,Europe,Standard,42.49
+CUST-10690,2025-09-19,Paid Social,North America,Plus,62.46
+CUST-10691,2025-11-14,Direct / Word-of-Mouth,North America,Standard,25.36
+CUST-10692,2025-12-27,Direct / Word-of-Mouth,Europe,Standard,68.23
+CUST-10693,2025-07-31,Paid Social,Europe,Standard,46.63
+CUST-10694,2025-05-05,Paid Social,Asia Pacific,Standard,43.85
+CUST-10695,2026-02-15,Paid Social,North America,Standard,42.62
+CUST-10696,2025-08-29,Direct / Word-of-Mouth,North America,Standard,39.76
+CUST-10697,2026-02-01,Email Referral,North America,Standard,57.58
+CUST-10698,2025-06-03,Organic Search,Middle East,Standard,32.18
+CUST-10699,2025-12-14,Paid Social,North America,Standard,49.14
+CUST-10700,2026-01-08,Google Ads,North America,Standard,40.39
+CUST-10701,2025-03-17,Paid Social,North America,Standard,35.85
+CUST-10702,2025-09-26,Organic Search,Europe,Enterprise,76.03
+CUST-10703,2025-05-20,Email Referral,North America,Standard,50.03
+CUST-10704,2025-03-27,Google Ads,Latin America,Standard,52.36
+CUST-10705,2026-07-28,Email Referral,North America,Standard,58.65
+CUST-10706,2025-09-18,Email Referral,Latin America,Standard,27.94
+CUST-10707,2026-05-15,Google Ads,North America,Standard,66.03
+CUST-10708,2025-08-08,Paid Social,Europe,Standard,15.0
+CUST-10709,2026-03-20,Google Ads,Latin America,Standard,35.77
+CUST-10710,2026-04-24,Organic Search,North America,Standard,39.49
+CUST-10711,2026-02-08,Google Ads,Middle East,Plus,51.98
+CUST-10712,2025-12-09,Organic Search,Europe,Standard,47.62
+CUST-10713,2025-11-07,Google Ads,Latin America,Standard,43.0
+CUST-10714,2025-10-03,Organic Search,Europe,Standard,44.86
+CUST-10715,2026-07-04,Organic Search,North America,Standard,33.26
+CUST-10716,2026-05-24,Organic Search,North America,Standard,27.03
+CUST-10717,2026-07-18,Organic Search,North America,Standard,53.72
+CUST-10718,2025-05-12,Google Ads,North America,Standard,53.32
+CUST-10719,2026-04-11,Google Ads,North America,Plus,64.01
+CUST-10720,2026-07-07,Paid Social,North America,Plus,35.52
+CUST-10721,2025-06-21,Organic Search,North America,Standard,53.31
+CUST-10722,2025-03-29,Organic Search,Asia Pacific,Standard,41.6
+CUST-10723,2026-04-16,Organic Search,North America,Plus,59.29
+CUST-10724,2026-01-29,Organic Search,North America,Standard,57.26
+CUST-10725,2026-05-29,Email Referral,Europe,Standard,47.53
+CUST-10726,2025-05-23,Organic Search,North America,Standard,40.93
+CUST-10727,2026-05-09,Paid Social,North America,Standard,56.53
+CUST-10728,2025-07-05,Organic Search,North America,Standard,52.76
+CUST-10729,2025-06-09,Organic Search,Latin America,Standard,36.79
+CUST-10730,2025-06-10,Paid Social,Asia Pacific,Standard,29.07
+CUST-10731,2026-05-17,Google Ads,North America,Standard,41.54
+CUST-10732,2026-03-13,Organic Search,Europe,Plus,63.18
+CUST-10733,2026-01-04,Organic Search,Europe,Standard,58.76
+CUST-10734,2025-10-09,Paid Social,Europe,Standard,31.65
+CUST-10735,2026-06-12,Organic Search,Europe,Standard,30.99
+CUST-10736,2025-10-27,Organic Search,Europe,Plus,60.3
+CUST-10737,2026-05-18,Direct / Word-of-Mouth,North America,Plus,31.37
+CUST-10738,2025-11-22,Google Ads,North America,Standard,51.11
+CUST-10739,2025-10-19,Google Ads,Europe,Standard,37.61
+CUST-10740,2025-12-04,Paid Social,Latin America,Plus,64.4
+CUST-10741,2025-09-05,Paid Social,Europe,Standard,35.75
+CUST-10742,2026-04-18,Paid Social,Asia Pacific,Standard,58.72
+CUST-10743,2025-12-25,Google Ads,Middle East,Standard,47.22
+CUST-10744,2025-07-25,Google Ads,North America,Standard,48.03
+CUST-10745,2026-06-22,Organic Search,Europe,Standard,21.36
+CUST-10746,2025-10-23,Paid Social,Europe,Standard,18.57
+CUST-10747,2026-01-14,Paid Social,Middle East,Standard,42.35
+CUST-10748,2026-06-24,Email Referral,Middle East,Plus,47.96
+CUST-10749,2026-02-22,Google Ads,Europe,Plus,31.5
+CUST-10750,2025-05-07,Paid Social,North America,Enterprise,31.94
+CUST-10751,2026-07-08,Organic Search,Asia Pacific,Enterprise,51.74
+CUST-10752,2026-02-23,Google Ads,North America,Standard,51.75
+CUST-10753,2025-09-25,Organic Search,Asia Pacific,Standard,43.35
+CUST-10754,2025-05-23,Paid Social,Latin America,Standard,54.36
+CUST-10755,2026-05-09,Organic Search,North America,Plus,30.91
+CUST-10756,2026-02-20,Google Ads,Europe,Standard,40.73
+CUST-10757,2026-01-09,Organic Search,North America,Enterprise,64.77
+CUST-10758,2026-06-19,Paid Social,North America,Standard,45.82
+CUST-10759,2026-05-06,Email Referral,North America,Plus,46.52
+CUST-10760,2025-06-01,Organic Search,Asia Pacific,Standard,72.67
+CUST-10761,2025-09-12,Paid Social,Latin America,Standard,28.21
+CUST-10762,2025-08-04,Paid Social,Latin America,Plus,54.56
+CUST-10763,2026-04-17,Organic Search,North America,Standard,64.97
+CUST-10764,2025-03-02,Email Referral,Asia Pacific,Plus,41.1
+CUST-10765,2026-01-27,Organic Search,Asia Pacific,Standard,55.32
+CUST-10766,2026-04-25,Paid Social,North America,Standard,33.22
+CUST-10767,2026-06-12,Google Ads,North America,Standard,36.76
+CUST-10768,2025-09-29,Google Ads,North America,Standard,49.62
+CUST-10769,2026-05-20,Google Ads,Latin America,Standard,54.58
+CUST-10770,2025-05-02,Organic Search,Europe,Standard,58.45
+CUST-10771,2026-05-31,Organic Search,Asia Pacific,Standard,63.84
+CUST-10772,2025-05-15,Google Ads,North America,Standard,44.19
+CUST-10773,2025-10-30,Paid Social,Asia Pacific,Standard,59.32
+CUST-10774,2026-05-10,Email Referral,North America,Standard,40.89
+CUST-10775,2025-05-31,Email Referral,North America,Plus,55.83
+CUST-10776,2025-07-23,Email Referral,Europe,Standard,47.49
+CUST-10777,2026-04-07,Paid Social,North America,Standard,50.35
+CUST-10778,2026-04-06,Paid Social,Asia Pacific,Standard,50.08
+CUST-10779,2026-03-02,Email Referral,North America,Standard,25.74
+CUST-10780,2026-03-26,Paid Social,Europe,Standard,31.51
+CUST-10781,2026-01-14,Organic Search,North America,Enterprise,46.23
+CUST-10782,2025-08-06,Email Referral,Europe,Plus,24.75
+CUST-10783,2025-10-01,Email Referral,North America,Standard,54.97
+CUST-10784,2025-06-22,Paid Social,North America,Standard,55.46
+CUST-10785,2026-06-25,Organic Search,Latin America,Plus,48.93
+CUST-10786,2026-02-02,Paid Social,North America,Standard,31.55
+CUST-10787,2025-11-01,Email Referral,Asia Pacific,Standard,61.56
+CUST-10788,2025-12-04,Direct / Word-of-Mouth,Middle East,Standard,69.45
+CUST-10789,2026-07-11,Organic Search,North America,Standard,46.76
+CUST-10790,2025-06-02,Organic Search,North America,Enterprise,51.13
+CUST-10791,2026-02-04,Email Referral,Europe,Standard,47.42
+CUST-10792,2025-12-26,Paid Social,Middle East,Standard,51.36
+CUST-10793,2026-02-16,Paid Social,Latin America,Standard,43.57
+CUST-10794,2025-02-17,Direct / Word-of-Mouth,Europe,Plus,44.59
+CUST-10795,2026-06-10,Organic Search,Asia Pacific,Plus,55.87
+CUST-10796,2026-07-05,Google Ads,North America,Standard,73.15
+CUST-10797,2026-01-24,Organic Search,Middle East,Standard,28.2
+CUST-10798,2026-03-27,Paid Social,Middle East,Standard,43.75
+CUST-10799,2026-07-01,Email Referral,North America,Plus,30.83
+CUST-10800,2026-04-01,Paid Social,North America,Plus,64.1
+CUST-10801,2025-06-02,Direct / Word-of-Mouth,North America,Standard,37.95
+CUST-10802,2026-01-30,Google Ads,North America,Plus,27.68
+CUST-10803,2026-02-13,Paid Social,Asia Pacific,Standard,52.66
+CUST-10804,2025-11-14,Organic Search,North America,Standard,65.93
+CUST-10805,2026-04-14,Paid Social,North America,Standard,52.96
+CUST-10806,2026-07-06,Paid Social,North America,Standard,47.46
+CUST-10807,2026-07-02,Organic Search,Middle East,Standard,49.91
+CUST-10808,2025-11-28,Paid Social,Europe,Standard,61.98
+CUST-10809,2025-05-04,Paid Social,North America,Standard,34.51
+CUST-10810,2026-07-26,Google Ads,North America,Standard,43.66
+CUST-10811,2026-05-27,Google Ads,Middle East,Standard,39.57
+CUST-10812,2025-05-13,Google Ads,Asia Pacific,Standard,30.99
+CUST-10813,2026-06-30,Organic Search,North America,Standard,41.06
+CUST-10814,2026-06-09,Organic Search,North America,Standard,58.29
+CUST-10815,2026-01-02,Google Ads,North America,Standard,51.8
+CUST-10816,2026-02-06,Paid Social,North America,Plus,52.73
+CUST-10817,2025-10-31,Organic Search,Europe,Plus,46.76
+CUST-10818,2025-03-20,Email Referral,Latin America,Plus,51.28
+CUST-10819,2025-09-25,Email Referral,Europe,Standard,35.39
+CUST-10820,2026-05-12,Paid Social,Asia Pacific,Standard,41.29
+CUST-10821,2025-02-05,Organic Search,North America,Standard,47.3
+CUST-10822,2025-09-24,Email Referral,Asia Pacific,Standard,48.33
+CUST-10823,2025-10-31,Google Ads,Asia Pacific,Standard,48.84
+CUST-10824,2026-01-11,Email Referral,North America,Standard,43.34
+CUST-10825,2026-06-30,Email Referral,North America,Plus,40.47
+CUST-10826,2025-10-02,Email Referral,Europe,Standard,82.89
+CUST-10827,2025-10-02,Paid Social,North America,Plus,55.88
+CUST-10828,2026-04-14,Organic Search,North America,Plus,49.96
+CUST-10829,2025-11-29,Google Ads,Europe,Standard,42.2
+CUST-10830,2025-07-20,Google Ads,Middle East,Plus,39.59
+CUST-10831,2025-11-29,Google Ads,Europe,Standard,43.43
+CUST-10832,2025-05-24,Organic Search,Asia Pacific,Plus,48.51
+CUST-10833,2025-06-18,Organic Search,North America,Standard,22.43
+CUST-10834,2025-12-22,Email Referral,Asia Pacific,Plus,26.17
+CUST-10835,2025-11-11,Google Ads,Europe,Standard,37.36
+CUST-10836,2026-06-28,Direct / Word-of-Mouth,Latin America,Enterprise,47.49
+CUST-10837,2025-10-11,Email Referral,North America,Standard,42.13
+CUST-10838,2026-02-01,Google Ads,Europe,Standard,62.74
+CUST-10839,2026-02-25,Google Ads,Europe,Plus,27.21
+CUST-10840,2025-02-12,Email Referral,North America,Plus,35.98
+CUST-10841,2026-03-12,Google Ads,North America,Standard,63.24
+CUST-10842,2025-06-19,Google Ads,North America,Standard,46.57
+CUST-10843,2026-07-16,Organic Search,North America,Standard,55.62
+CUST-10844,2025-05-30,Paid Social,Asia Pacific,Enterprise,69.61
+CUST-10845,2025-11-09,Google Ads,North America,Plus,36.67
+CUST-10846,2025-04-13,Organic Search,North America,Plus,43.81
+CUST-10847,2026-07-30,Organic Search,Asia Pacific,Standard,41.73
+CUST-10848,2025-12-24,Paid Social,North America,Standard,21.54
+CUST-10849,2026-02-08,Organic Search,Europe,Standard,41.28
+CUST-10850,2025-03-30,Organic Search,North America,Plus,55.57
+CUST-10851,2026-04-19,Paid Social,Middle East,Standard,51.49
+CUST-10852,2025-07-10,Direct / Word-of-Mouth,Asia Pacific,Plus,52.43
+CUST-10853,2026-06-21,Paid Social,Asia Pacific,Standard,40.49
+CUST-10854,2025-07-07,Organic Search,North America,Standard,37.13
+CUST-10855,2025-06-28,Organic Search,Asia Pacific,Standard,60.23
+CUST-10856,2025-03-05,Google Ads,North America,Standard,39.03
+CUST-10857,2025-12-09,Paid Social,North America,Standard,48.53
+CUST-10858,2026-01-24,Email Referral,North America,Standard,46.96
+CUST-10859,2025-03-29,Google Ads,Europe,Standard,62.54
+CUST-10860,2026-05-01,Email Referral,Europe,Plus,56.66
+CUST-10861,2025-11-29,Organic Search,Europe,Standard,29.46
+CUST-10862,2026-01-04,Google Ads,North America,Standard,30.75
+CUST-10863,2025-11-23,Organic Search,North America,Standard,51.95
+CUST-10864,2025-11-01,Direct / Word-of-Mouth,Asia Pacific,Standard,44.23
+CUST-10865,2026-01-22,Google Ads,North America,Plus,39.54
+CUST-10866,2025-06-03,Paid Social,Asia Pacific,Standard,57.19
+CUST-10867,2025-06-22,Organic Search,North America,Plus,47.25
+CUST-10868,2026-06-06,Organic Search,Asia Pacific,Standard,45.63
+CUST-10869,2026-07-10,Google Ads,Europe,Standard,54.36
+CUST-10870,2025-10-17,Organic Search,North America,Standard,40.5
+CUST-10871,2025-08-18,Google Ads,North America,Standard,63.82
+CUST-10872,2026-03-03,Organic Search,Europe,Standard,35.54
+CUST-10873,2025-11-05,Google Ads,Asia Pacific,Plus,52.88
+CUST-10874,2025-02-23,Email Referral,North America,Standard,62.21
+CUST-10875,2025-06-04,Email Referral,North America,Standard,28.47
+CUST-10876,2026-04-04,Email Referral,Asia Pacific,Standard,40.88
+CUST-10877,2026-03-10,Organic Search,Europe,Standard,58.71
+CUST-10878,2025-02-24,Organic Search,North America,Standard,58.89
+CUST-10879,2025-07-18,Google Ads,Europe,Standard,42.94
+CUST-10880,2025-07-24,Paid Social,North America,Standard,36.18
+CUST-10881,2026-03-16,Paid Social,Europe,Standard,56.47
+CUST-10882,2025-02-18,Organic Search,North America,Standard,59.2
+CUST-10883,2025-04-27,Organic Search,Middle East,Plus,31.02
+CUST-10884,2026-05-11,Organic Search,Europe,Standard,30.55
+CUST-10885,2025-06-20,Email Referral,Europe,Standard,47.7
+CUST-10886,2026-03-07,Organic Search,Europe,Enterprise,52.55
+CUST-10887,2025-07-29,Google Ads,Latin America,Standard,41.41
+CUST-10888,2025-04-24,Organic Search,Asia Pacific,Standard,53.15
+CUST-10889,2025-08-01,Google Ads,Europe,Standard,36.48
+CUST-10890,2026-04-07,Paid Social,Asia Pacific,Standard,19.62
+CUST-10891,2026-06-03,Email Referral,Europe,Standard,39.91
+CUST-10892,2026-05-24,Email Referral,Europe,Enterprise,45.76
+CUST-10893,2025-10-30,Paid Social,North America,Plus,41.69
+CUST-10894,2026-03-14,Direct / Word-of-Mouth,Europe,Plus,31.1
+CUST-10895,2025-07-07,Direct / Word-of-Mouth,North America,Plus,23.21
+CUST-10896,2025-09-01,Email Referral,Latin America,Standard,38.83
+CUST-10897,2026-06-20,Email Referral,North America,Standard,55.77
+CUST-10898,2025-02-12,Organic Search,Middle East,Plus,60.07
+CUST-10899,2025-04-13,Google Ads,Europe,Enterprise,59.25
+CUST-10900,2025-07-09,Organic Search,Europe,Standard,35.21
+CUST-10901,2025-02-24,Organic Search,Europe,Enterprise,31.16
+CUST-10902,2025-06-21,Direct / Word-of-Mouth,North America,Standard,50.96
+CUST-10903,2026-02-02,Paid Social,North America,Standard,52.62
+CUST-10904,2025-11-12,Google Ads,North America,Standard,49.8
+CUST-10905,2026-06-19,Email Referral,Europe,Standard,20.83
+CUST-10906,2026-05-18,Email Referral,North America,Standard,34.6
+CUST-10907,2025-09-29,Direct / Word-of-Mouth,Asia Pacific,Standard,44.64
+CUST-10908,2025-08-11,Organic Search,North America,Standard,50.85
+CUST-10909,2025-10-20,Organic Search,North America,Standard,54.21
+CUST-10910,2026-02-06,Paid Social,North America,Standard,46.73
+CUST-10911,2025-08-16,Organic Search,Latin America,Enterprise,48.97
+CUST-10912,2026-02-22,Organic Search,Asia Pacific,Standard,46.02
+CUST-10913,2025-11-06,Paid Social,North America,Standard,53.23
+CUST-10914,2026-01-18,Email Referral,Europe,Standard,48.75
+CUST-10915,2025-11-20,Google Ads,North America,Standard,45.79
+CUST-10916,2025-09-01,Paid Social,Middle East,Plus,41.78
+CUST-10917,2026-07-11,Google Ads,Europe,Standard,45.98
+CUST-10918,2026-04-25,Organic Search,North America,Plus,50.82
+CUST-10919,2025-05-24,Organic Search,Europe,Standard,48.21
+CUST-10920,2026-06-09,Email Referral,North America,Standard,49.57
+CUST-10921,2025-12-17,Google Ads,Middle East,Standard,61.11
+CUST-10922,2026-06-19,Email Referral,North America,Standard,48.18
+CUST-10923,2026-05-11,Organic Search,Europe,Standard,37.21
+CUST-10924,2025-11-14,Email Referral,North America,Standard,55.6
+CUST-10925,2025-02-20,Google Ads,Asia Pacific,Standard,28.61
+CUST-10926,2025-08-17,Google Ads,Asia Pacific,Standard,32.02
+CUST-10927,2026-01-13,Google Ads,Europe,Enterprise,49.03
+CUST-10928,2026-02-26,Email Referral,Europe,Standard,51.2
+CUST-10929,2025-08-10,Google Ads,Latin America,Standard,30.06
+CUST-10930,2025-05-23,Google Ads,North America,Standard,40.41
+CUST-10931,2026-05-26,Direct / Word-of-Mouth,North America,Standard,37.73
+CUST-10932,2026-07-25,Email Referral,North America,Standard,39.16
+CUST-10933,2026-01-05,Paid Social,Middle East,Plus,56.32
+CUST-10934,2025-06-15,Google Ads,North America,Enterprise,53.48
+CUST-10935,2025-08-19,Paid Social,Asia Pacific,Standard,44.77
+CUST-10936,2025-02-17,Organic Search,Europe,Standard,38.45
+CUST-10937,2026-06-27,Google Ads,North America,Standard,28.8
+CUST-10938,2025-05-07,Direct / Word-of-Mouth,North America,Standard,62.04
+CUST-10939,2026-01-30,Direct / Word-of-Mouth,North America,Standard,52.11
+CUST-10940,2025-08-20,Paid Social,North America,Standard,36.52
+CUST-10941,2026-01-19,Paid Social,North America,Standard,53.64
+CUST-10942,2026-03-06,Organic Search,North America,Standard,44.16
+CUST-10943,2026-05-24,Direct / Word-of-Mouth,Asia Pacific,Standard,41.55
+CUST-10944,2025-07-08,Direct / Word-of-Mouth,Middle East,Standard,50.22
+CUST-10945,2025-02-10,Google Ads,North America,Standard,36.1
+CUST-10946,2025-05-21,Email Referral,North America,Standard,40.87
+CUST-10947,2026-06-22,Google Ads,North America,Plus,46.46
+CUST-10948,2026-06-11,Google Ads,Europe,Standard,39.01
+CUST-10949,2026-02-09,Organic Search,Asia Pacific,Plus,53.03
+CUST-10950,2026-02-10,Paid Social,North America,Standard,67.43
+CUST-10951,2026-03-13,Google Ads,North America,Standard,35.95
+CUST-10952,2025-06-17,Google Ads,Asia Pacific,Standard,25.02
+CUST-10953,2026-06-28,Paid Social,Europe,Standard,20.98
+CUST-10954,2025-11-11,Direct / Word-of-Mouth,North America,Enterprise,43.19
+CUST-10955,2025-10-22,Organic Search,Europe,Standard,37.04
+CUST-10956,2026-01-02,Paid Social,North America,Standard,47.49
+CUST-10957,2025-03-13,Google Ads,North America,Standard,46.59
+CUST-10958,2025-06-11,Google Ads,Asia Pacific,Enterprise,25.76
+CUST-10959,2026-04-14,Google Ads,Asia Pacific,Standard,23.22
+CUST-10960,2025-04-11,Organic Search,North America,Enterprise,48.55
+CUST-10961,2026-02-12,Organic Search,Latin America,Plus,46.63
+CUST-10962,2025-08-02,Google Ads,North America,Standard,39.89
+CUST-10963,2025-10-26,Google Ads,Asia Pacific,Plus,25.11
+CUST-10964,2025-08-29,Organic Search,Europe,Enterprise,50.66
+CUST-10965,2025-10-07,Google Ads,Latin America,Standard,60.26
+CUST-10966,2026-04-06,Paid Social,Latin America,Standard,48.34
+CUST-10967,2025-09-03,Google Ads,North America,Standard,34.83
+CUST-10968,2026-01-25,Email Referral,Latin America,Standard,45.53
+CUST-10969,2025-12-11,Organic Search,Asia Pacific,Standard,28.61
+CUST-10970,2026-03-12,Organic Search,Asia Pacific,Standard,57.7
+CUST-10971,2026-07-07,Email Referral,North America,Standard,45.98
+CUST-10972,2026-04-12,Google Ads,Asia Pacific,Standard,23.78
+CUST-10973,2025-07-14,Google Ads,Asia Pacific,Standard,41.39
+CUST-10974,2025-02-28,Email Referral,North America,Plus,50.56
+CUST-10975,2025-08-13,Email Referral,Middle East,Plus,41.0
+CUST-10976,2026-02-08,Direct / Word-of-Mouth,North America,Standard,41.69
+CUST-10977,2025-03-17,Paid Social,North America,Standard,30.31
+CUST-10978,2025-12-21,Paid Social,Europe,Standard,51.8
+CUST-10979,2026-02-09,Paid Social,Europe,Enterprise,37.22
+CUST-10980,2025-09-25,Organic Search,Europe,Standard,19.12
+CUST-10981,2026-04-29,Google Ads,North America,Standard,40.54
+CUST-10982,2025-04-29,Organic Search,Middle East,Enterprise,56.77
+CUST-10983,2025-04-05,Direct / Word-of-Mouth,North America,Enterprise,40.36
+CUST-10984,2026-04-10,Google Ads,North America,Plus,65.86
+CUST-10985,2025-12-21,Google Ads,North America,Plus,50.15
+CUST-10986,2026-03-23,Paid Social,Europe,Standard,49.07
+CUST-10987,2025-11-19,Organic Search,Latin America,Standard,43.46
+CUST-10988,2025-08-03,Organic Search,Europe,Standard,44.18
+CUST-10989,2026-05-19,Paid Social,Asia Pacific,Standard,41.84
+CUST-10990,2026-05-11,Organic Search,North America,Plus,41.37
+CUST-10991,2026-03-26,Google Ads,Europe,Standard,51.37
+CUST-10992,2025-08-19,Email Referral,Europe,Standard,33.77
+CUST-10993,2026-02-06,Email Referral,Europe,Enterprise,32.09
+CUST-10994,2025-10-10,Google Ads,North America,Standard,31.52
+CUST-10995,2025-04-18,Organic Search,Europe,Enterprise,69.55
+CUST-10996,2026-06-29,Email Referral,Europe,Enterprise,51.36
+CUST-10997,2025-05-21,Email Referral,Asia Pacific,Standard,48.65
+CUST-10998,2026-07-12,Organic Search,Europe,Standard,32.31
+CUST-10999,2025-11-25,Google Ads,North America,Standard,52.48
+CUST-11000,2025-06-24,Organic Search,Europe,Standard,43.6
+CUST-11001,2026-01-13,Email Referral,North America,Standard,47.57
+CUST-11002,2026-06-11,Direct / Word-of-Mouth,Asia Pacific,Standard,33.28
+CUST-11003,2026-04-12,Organic Search,Europe,Enterprise,46.92
+CUST-11004,2026-05-14,Email Referral,North America,Standard,39.91
+CUST-11005,2026-03-10,Google Ads,Middle East,Plus,35.81
+CUST-11006,2026-03-25,Direct / Word-of-Mouth,Europe,Standard,53.81
+CUST-11007,2026-06-01,Paid Social,North America,Standard,26.55
+CUST-11008,2025-08-05,Email Referral,Europe,Plus,51.78
+CUST-11009,2025-12-18,Organic Search,North America,Standard,53.21
+CUST-11010,2025-07-18,Paid Social,Asia Pacific,Standard,34.44
+CUST-11011,2026-07-27,Organic Search,Asia Pacific,Standard,35.16
+CUST-11012,2026-07-09,Direct / Word-of-Mouth,Middle East,Plus,42.32
+CUST-11013,2025-03-07,Email Referral,Europe,Standard,48.38
+CUST-11014,2026-03-31,Email Referral,Europe,Standard,43.17
+CUST-11015,2026-07-02,Direct / Word-of-Mouth,Asia Pacific,Standard,50.2
+CUST-11016,2025-06-21,Organic Search,North America,Enterprise,66.16
+CUST-11017,2026-01-26,Paid Social,Europe,Enterprise,38.91
+CUST-11018,2026-06-28,Organic Search,Europe,Standard,24.42
+CUST-11019,2025-03-02,Organic Search,North America,Plus,54.91
+CUST-11020,2026-03-27,Organic Search,North America,Standard,65.2
+CUST-11021,2025-09-03,Paid Social,Asia Pacific,Standard,49.71
+CUST-11022,2026-07-02,Organic Search,Asia Pacific,Standard,31.95
+CUST-11023,2026-07-20,Organic Search,North America,Standard,43.51
+CUST-11024,2026-07-10,Organic Search,North America,Standard,31.58
+CUST-11025,2025-12-10,Organic Search,North America,Standard,52.71
+CUST-11026,2026-06-06,Direct / Word-of-Mouth,Asia Pacific,Standard,28.78
+CUST-11027,2026-05-30,Email Referral,North America,Plus,41.4
+CUST-11028,2025-09-16,Direct / Word-of-Mouth,Asia Pacific,Standard,32.95
+CUST-11029,2026-05-23,Paid Social,North America,Standard,46.52
+CUST-11030,2025-03-05,Organic Search,Europe,Plus,40.6
+CUST-11031,2026-02-08,Email Referral,North America,Standard,47.12
+CUST-11032,2025-07-23,Paid Social,Asia Pacific,Standard,45.27
+CUST-11033,2025-05-10,Organic Search,North America,Plus,33.16
+CUST-11034,2025-04-06,Organic Search,Europe,Standard,52.52
+CUST-11035,2026-03-27,Organic Search,North America,Standard,44.41
+CUST-11036,2025-09-28,Organic Search,Asia Pacific,Standard,33.14
+CUST-11037,2026-04-08,Paid Social,Asia Pacific,Plus,71.89
+CUST-11038,2025-03-28,Google Ads,North America,Standard,50.72
+CUST-11039,2025-09-14,Organic Search,Asia Pacific,Plus,43.16
+CUST-11040,2026-01-12,Organic Search,Europe,Standard,61.98
+CUST-11041,2026-05-07,Email Referral,North America,Standard,67.1
+CUST-11042,2025-09-16,Organic Search,North America,Plus,43.26
+CUST-11043,2026-02-22,Paid Social,North America,Standard,49.17
+CUST-11044,2026-06-16,Email Referral,Asia Pacific,Standard,33.14
+CUST-11045,2026-02-18,Organic Search,Asia Pacific,Standard,43.23
+CUST-11046,2025-07-25,Organic Search,North America,Plus,42.61
+CUST-11047,2025-02-22,Paid Social,Europe,Standard,47.22
+CUST-11048,2026-06-09,Paid Social,Asia Pacific,Standard,48.99
+CUST-11049,2025-02-19,Google Ads,Latin America,Standard,51.72
+CUST-11050,2026-06-11,Email Referral,Europe,Plus,47.85
+CUST-11051,2026-01-07,Organic Search,Middle East,Standard,30.47
+CUST-11052,2026-07-07,Google Ads,Europe,Standard,33.74
+CUST-11053,2026-05-11,Paid Social,North America,Standard,38.44
+CUST-11054,2026-07-31,Organic Search,Asia Pacific,Standard,41.61
+CUST-11055,2025-10-04,Google Ads,Europe,Standard,57.61
+CUST-11056,2026-04-27,Organic Search,Europe,Standard,31.04
+CUST-11057,2025-11-02,Paid Social,Europe,Standard,40.71
+CUST-11058,2025-12-13,Organic Search,Asia Pacific,Plus,56.44
+CUST-11059,2026-02-23,Paid Social,Asia Pacific,Plus,41.4
+CUST-11060,2026-06-11,Paid Social,North America,Standard,50.52
+CUST-11061,2026-07-25,Email Referral,North America,Plus,43.33
+CUST-11062,2026-04-27,Organic Search,Europe,Standard,48.08
+CUST-11063,2025-11-10,Paid Social,Europe,Plus,42.26
+CUST-11064,2025-11-12,Paid Social,North America,Standard,53.0
+CUST-11065,2026-04-14,Google Ads,Asia Pacific,Standard,26.46
+CUST-11066,2025-07-29,Google Ads,Europe,Plus,40.64
+CUST-11067,2025-05-02,Google Ads,North America,Plus,48.56
+CUST-11068,2025-10-06,Email Referral,North America,Standard,51.4
+CUST-11069,2025-08-28,Email Referral,North America,Standard,62.92
+CUST-11070,2025-09-02,Paid Social,Latin America,Standard,40.31
+CUST-11071,2025-07-26,Paid Social,North America,Standard,62.75
+CUST-11072,2025-03-09,Email Referral,North America,Standard,37.09
+CUST-11073,2025-02-16,Direct / Word-of-Mouth,Europe,Standard,60.94
+CUST-11074,2026-07-27,Email Referral,North America,Plus,54.81
+CUST-11075,2025-11-16,Paid Social,North America,Standard,34.04
+CUST-11076,2025-10-23,Organic Search,North America,Standard,48.68
+CUST-11077,2026-03-19,Paid Social,Europe,Standard,44.39
+CUST-11078,2025-07-16,Google Ads,Europe,Standard,52.51
+CUST-11079,2026-07-12,Paid Social,North America,Standard,42.32
+CUST-11080,2026-05-05,Paid Social,North America,Standard,41.31
+CUST-11081,2025-04-16,Email Referral,Middle East,Plus,61.43
+CUST-11082,2025-11-10,Paid Social,North America,Plus,43.82
+CUST-11083,2026-06-13,Email Referral,North America,Standard,54.92
+CUST-11084,2026-07-10,Paid Social,North America,Standard,42.3
+CUST-11085,2025-12-06,Paid Social,Europe,Standard,65.0
+CUST-11086,2026-02-17,Paid Social,Asia Pacific,Plus,36.86
+CUST-11087,2025-06-12,Email Referral,North America,Plus,37.63
+CUST-11088,2026-07-28,Organic Search,Asia Pacific,Standard,63.29
+CUST-11089,2025-07-24,Organic Search,North America,Standard,39.66
+CUST-11090,2026-07-09,Direct / Word-of-Mouth,North America,Plus,64.21
+CUST-11091,2026-03-05,Organic Search,Asia Pacific,Standard,55.7
+CUST-11092,2026-02-14,Google Ads,North America,Standard,43.14
+CUST-11093,2025-12-30,Google Ads,Europe,Plus,23.24
+CUST-11094,2025-07-24,Paid Social,North America,Plus,44.77
+CUST-11095,2025-06-18,Google Ads,Asia Pacific,Standard,46.22
+CUST-11096,2025-07-17,Organic Search,North America,Standard,59.01
+CUST-11097,2025-06-25,Google Ads,Asia Pacific,Standard,64.06
+CUST-11098,2026-05-02,Paid Social,North America,Standard,36.78
+CUST-11099,2025-10-04,Google Ads,Asia Pacific,Standard,54.61
+CUST-11100,2025-03-22,Organic Search,North America,Standard,54.18
+CUST-11101,2026-07-19,Google Ads,Asia Pacific,Plus,57.88
+CUST-11102,2026-06-15,Organic Search,North America,Plus,50.98
+CUST-11103,2026-07-03,Organic Search,Latin America,Standard,21.69
+CUST-11104,2026-07-30,Organic Search,North America,Standard,43.13
+CUST-11105,2025-06-16,Organic Search,North America,Standard,31.13
+CUST-11106,2025-10-30,Email Referral,Europe,Standard,42.57
+CUST-11107,2026-04-23,Organic Search,North America,Standard,56.76
+CUST-11108,2026-03-27,Direct / Word-of-Mouth,North America,Standard,48.66
+CUST-11109,2025-06-02,Direct / Word-of-Mouth,Latin America,Plus,58.78
+CUST-11110,2026-05-18,Google Ads,Middle East,Standard,49.1
+CUST-11111,2025-07-20,Organic Search,North America,Plus,29.42
+CUST-11112,2025-07-19,Paid Social,Latin America,Enterprise,15.0
+CUST-11113,2026-01-11,Email Referral,Europe,Standard,46.79
+CUST-11114,2026-02-07,Paid Social,North America,Standard,42.43
+CUST-11115,2026-02-01,Organic Search,Asia Pacific,Enterprise,33.28
+CUST-11116,2025-04-18,Google Ads,Europe,Enterprise,24.59
+CUST-11117,2026-06-12,Email Referral,Middle East,Standard,36.18
+CUST-11118,2025-08-15,Email Referral,North America,Standard,42.67
+CUST-11119,2025-05-16,Organic Search,Europe,Standard,52.99
+CUST-11120,2026-06-17,Google Ads,North America,Enterprise,47.26
+CUST-11121,2026-07-14,Organic Search,North America,Standard,64.3
+CUST-11122,2026-06-06,Organic Search,North America,Standard,32.57
+CUST-11123,2026-05-15,Email Referral,Middle East,Plus,55.57
+CUST-11124,2026-03-08,Organic Search,Asia Pacific,Standard,45.57
+CUST-11125,2026-01-18,Organic Search,Asia Pacific,Standard,53.34
+CUST-11126,2025-04-14,Organic Search,Europe,Standard,39.76
+CUST-11127,2025-11-05,Email Referral,North America,Plus,57.86
+CUST-11128,2025-10-17,Email Referral,North America,Standard,48.54
+CUST-11129,2025-08-11,Google Ads,North America,Standard,36.85
+CUST-11130,2026-04-08,Email Referral,North America,Standard,44.86
+CUST-11131,2025-12-21,Organic Search,Asia Pacific,Standard,42.13
+CUST-11132,2025-04-10,Paid Social,Europe,Standard,50.87
+CUST-11133,2025-07-17,Paid Social,North America,Standard,30.84
+CUST-11134,2026-03-21,Organic Search,North America,Standard,44.65
+CUST-11135,2025-04-06,Paid Social,North America,Plus,49.74
+CUST-11136,2026-06-02,Direct / Word-of-Mouth,North America,Plus,45.4
+CUST-11137,2025-12-21,Organic Search,Latin America,Standard,61.16
+CUST-11138,2025-12-13,Organic Search,Europe,Standard,54.29
+CUST-11139,2026-02-07,Organic Search,Asia Pacific,Standard,44.91
+CUST-11140,2026-05-22,Organic Search,Europe,Plus,47.6
+CUST-11141,2025-10-02,Direct / Word-of-Mouth,North America,Standard,48.55
+CUST-11142,2026-03-18,Paid Social,North America,Standard,49.84
+CUST-11143,2026-01-25,Paid Social,Asia Pacific,Standard,23.09
+CUST-11144,2025-08-16,Email Referral,Asia Pacific,Standard,41.38
+CUST-11145,2026-06-13,Organic Search,North America,Standard,27.19
+CUST-11146,2026-05-10,Paid Social,Europe,Standard,60.34
+CUST-11147,2026-03-10,Paid Social,Europe,Standard,44.27
+CUST-11148,2026-06-01,Google Ads,Europe,Plus,42.68
+CUST-11149,2026-06-08,Direct / Word-of-Mouth,Latin America,Standard,55.76
+CUST-11150,2026-04-01,Email Referral,Europe,Standard,50.07
+CUST-11151,2026-05-27,Paid Social,Europe,Standard,31.46
+CUST-11152,2026-03-27,Email Referral,North America,Standard,44.15
+CUST-11153,2026-03-19,Organic Search,North America,Standard,40.98
+CUST-11154,2026-02-19,Organic Search,North America,Standard,24.07
+CUST-11155,2026-04-21,Organic Search,North America,Standard,36.72
+CUST-11156,2025-06-06,Paid Social,Asia Pacific,Standard,42.8
+CUST-11157,2026-06-14,Paid Social,Asia Pacific,Standard,43.62
+CUST-11158,2026-06-10,Google Ads,North America,Standard,27.21
+CUST-11159,2025-02-26,Direct / Word-of-Mouth,Asia Pacific,Plus,58.82
+CUST-11160,2026-05-22,Paid Social,North America,Standard,43.77
+CUST-11161,2025-05-16,Paid Social,North America,Standard,45.45
+CUST-11162,2025-09-25,Organic Search,North America,Standard,49.81
+CUST-11163,2026-04-17,Organic Search,North America,Standard,35.54
+CUST-11164,2025-06-07,Google Ads,North America,Standard,50.48
+CUST-11165,2026-05-19,Paid Social,Europe,Standard,40.6
+CUST-11166,2026-05-25,Email Referral,North America,Plus,34.24
+CUST-11167,2025-12-27,Organic Search,Middle East,Standard,51.88
+CUST-11168,2025-02-06,Organic Search,North America,Standard,62.9
+CUST-11169,2025-08-28,Paid Social,North America,Plus,53.7
+CUST-11170,2026-02-18,Organic Search,North America,Enterprise,56.08
+CUST-11171,2026-07-24,Organic Search,Europe,Standard,38.75
+CUST-11172,2026-02-25,Google Ads,North America,Standard,25.83
+CUST-11173,2025-08-11,Organic Search,Asia Pacific,Standard,62.88
+CUST-11174,2026-02-26,Google Ads,Europe,Standard,69.65
+CUST-11175,2026-01-12,Organic Search,Europe,Standard,63.51
+CUST-11176,2026-05-02,Organic Search,Europe,Standard,40.97
+CUST-11177,2025-04-29,Paid Social,North America,Plus,31.14
+CUST-11178,2026-04-24,Email Referral,North America,Standard,32.21
+CUST-11179,2026-01-13,Paid Social,North America,Standard,24.8
+CUST-11180,2026-07-17,Email Referral,Europe,Standard,43.71
+CUST-11181,2025-09-29,Organic Search,North America,Plus,64.27
+CUST-11182,2026-02-26,Email Referral,North America,Standard,43.3
+CUST-11183,2026-07-05,Organic Search,Middle East,Standard,48.63
+CUST-11184,2025-04-26,Google Ads,North America,Standard,61.51
+CUST-11185,2026-07-07,Google Ads,Asia Pacific,Standard,40.15
+CUST-11186,2026-03-23,Direct / Word-of-Mouth,Asia Pacific,Standard,69.43
+CUST-11187,2025-03-30,Paid Social,North America,Standard,68.91
+CUST-11188,2025-09-05,Organic Search,North America,Standard,43.43
+CUST-11189,2026-04-01,Organic Search,North America,Standard,38.07
+CUST-11190,2025-03-30,Email Referral,Europe,Standard,53.37
+CUST-11191,2026-02-02,Paid Social,Europe,Standard,40.83
+CUST-11192,2025-10-01,Email Referral,Asia Pacific,Standard,31.12
+CUST-11193,2026-02-20,Organic Search,Latin America,Standard,60.37
+CUST-11194,2025-03-12,Paid Social,Europe,Standard,59.6
+CUST-11195,2026-06-10,Organic Search,North America,Standard,46.87
+CUST-11196,2026-07-21,Direct / Word-of-Mouth,North America,Enterprise,29.85
+CUST-11197,2026-07-19,Google Ads,Asia Pacific,Standard,30.25
+CUST-11198,2026-04-19,Direct / Word-of-Mouth,North America,Standard,46.29
+CUST-11199,2025-05-17,Organic Search,North America,Standard,39.0
+CUST-11200,2026-04-23,Google Ads,Asia Pacific,Enterprise,40.91
+CUST-11201,2025-02-22,Google Ads,North America,Plus,57.26
+CUST-11202,2025-02-20,Paid Social,Latin America,Standard,53.8
+CUST-11203,2025-09-19,Email Referral,Europe,Standard,61.54
+CUST-11204,2025-12-17,Direct / Word-of-Mouth,North America,Standard,33.11
+CUST-11205,2026-04-28,Email Referral,Latin America,Standard,40.88
+CUST-11206,2026-03-21,Google Ads,North America,Plus,54.11
+CUST-11207,2025-11-25,Organic Search,North America,Standard,50.38
+CUST-11208,2025-08-20,Organic Search,North America,Standard,63.39
+CUST-11209,2026-07-30,Direct / Word-of-Mouth,North America,Plus,50.05
+CUST-11210,2025-11-15,Organic Search,Europe,Plus,67.18
+CUST-11211,2025-11-28,Google Ads,North America,Standard,51.48
+CUST-11212,2025-06-09,Google Ads,North America,Standard,57.75
+CUST-11213,2026-05-09,Google Ads,North America,Standard,41.12
+CUST-11214,2026-03-26,Direct / Word-of-Mouth,Asia Pacific,Plus,45.17
+CUST-11215,2025-07-17,Paid Social,Asia Pacific,Plus,55.93
+CUST-11216,2025-04-11,Paid Social,North America,Standard,64.36
+CUST-11217,2026-03-20,Organic Search,North America,Standard,53.75
+CUST-11218,2026-03-08,Paid Social,North America,Plus,44.0
+CUST-11219,2025-08-19,Organic Search,North America,Standard,61.53
+CUST-11220,2026-07-12,Paid Social,Asia Pacific,Standard,18.7
+CUST-11221,2025-05-31,Email Referral,Asia Pacific,Plus,27.93
+CUST-11222,2025-11-18,Direct / Word-of-Mouth,North America,Standard,53.18
+CUST-11223,2026-07-09,Organic Search,North America,Standard,45.17
+CUST-11224,2025-11-11,Paid Social,North America,Plus,52.27
+CUST-11225,2026-02-28,Direct / Word-of-Mouth,Europe,Plus,45.77
+CUST-11226,2025-10-30,Organic Search,North America,Standard,51.85
+CUST-11227,2025-08-20,Organic Search,Middle East,Standard,35.23
+CUST-11228,2026-07-25,Organic Search,Asia Pacific,Standard,51.85
+CUST-11229,2025-11-06,Google Ads,North America,Standard,56.93
+CUST-11230,2026-06-19,Organic Search,Europe,Standard,59.65
+CUST-11231,2025-07-23,Direct / Word-of-Mouth,Latin America,Plus,69.16
+CUST-11232,2025-07-13,Paid Social,Europe,Standard,47.93
+CUST-11233,2025-02-28,Paid Social,North America,Standard,48.29
+CUST-11234,2026-03-06,Organic Search,North America,Standard,26.72
+CUST-11235,2025-10-14,Paid Social,Asia Pacific,Enterprise,38.62
+CUST-11236,2026-06-07,Google Ads,Europe,Standard,42.68
+CUST-11237,2025-12-09,Email Referral,Europe,Standard,57.6
+CUST-11238,2026-07-19,Email Referral,Asia Pacific,Standard,37.67
+CUST-11239,2025-06-24,Google Ads,Latin America,Standard,54.56
+CUST-11240,2026-06-09,Direct / Word-of-Mouth,Latin America,Standard,44.98
+CUST-11241,2026-05-01,Email Referral,North America,Standard,42.87
+CUST-11242,2026-04-29,Email Referral,Europe,Standard,47.99
+CUST-11243,2026-05-30,Organic Search,Asia Pacific,Standard,40.31
+CUST-11244,2026-04-24,Organic Search,Asia Pacific,Standard,39.85
+CUST-11245,2026-02-23,Organic Search,Europe,Standard,24.54
+CUST-11246,2025-05-17,Google Ads,North America,Standard,42.02
+CUST-11247,2025-03-01,Paid Social,Asia Pacific,Standard,39.24
+CUST-11248,2026-06-30,Paid Social,Asia Pacific,Standard,38.81
+CUST-11249,2026-02-18,Email Referral,North America,Standard,50.0
+CUST-11250,2026-05-10,Email Referral,Europe,Standard,52.9
+CUST-11251,2025-12-14,Direct / Word-of-Mouth,North America,Standard,47.79
+CUST-11252,2025-05-07,Paid Social,North America,Standard,56.94
+CUST-11253,2025-05-13,Google Ads,North America,Standard,51.91
+CUST-11254,2026-03-22,Organic Search,North America,Enterprise,41.46
+CUST-11255,2025-11-17,Organic Search,Europe,Plus,39.45
+CUST-11256,2025-07-04,Organic Search,Europe,Standard,48.75
+CUST-11257,2025-12-19,Paid Social,Europe,Standard,51.89
+CUST-11258,2025-03-27,Paid Social,Asia Pacific,Standard,61.77
+CUST-11259,2026-02-02,Email Referral,North America,Standard,59.29
+CUST-11260,2025-08-17,Organic Search,North America,Standard,38.5
+CUST-11261,2026-05-10,Google Ads,Asia Pacific,Standard,43.78
+CUST-11262,2025-09-11,Paid Social,North America,Standard,53.05
+CUST-11263,2025-11-30,Organic Search,Middle East,Plus,57.82
+CUST-11264,2025-02-11,Paid Social,Asia Pacific,Standard,56.27
+CUST-11265,2025-04-03,Organic Search,Europe,Plus,44.23
+CUST-11266,2025-10-27,Google Ads,Middle East,Plus,29.95
+CUST-11267,2025-12-13,Paid Social,North America,Standard,33.01
+CUST-11268,2026-02-10,Organic Search,North America,Standard,48.27
+CUST-11269,2025-08-31,Organic Search,Europe,Standard,49.11
+CUST-11270,2026-03-26,Paid Social,North America,Standard,31.82
+CUST-11271,2026-06-05,Direct / Word-of-Mouth,Latin America,Standard,45.53
+CUST-11272,2026-05-02,Paid Social,North America,Standard,52.57
+CUST-11273,2025-03-07,Google Ads,Europe,Standard,31.19
+CUST-11274,2025-12-13,Google Ads,Europe,Enterprise,58.26
+CUST-11275,2025-04-28,Direct / Word-of-Mouth,Europe,Standard,40.47
+CUST-11276,2025-07-31,Email Referral,North America,Enterprise,60.09
+CUST-11277,2026-07-26,Google Ads,North America,Standard,38.6
+CUST-11278,2025-05-25,Google Ads,Asia Pacific,Plus,32.68
+CUST-11279,2025-12-23,Email Referral,North America,Standard,39.5
+CUST-11280,2026-02-19,Paid Social,Asia Pacific,Standard,43.86
+CUST-11281,2026-03-29,Paid Social,Europe,Plus,40.34
+CUST-11282,2026-01-22,Organic Search,Asia Pacific,Standard,42.41
+CUST-11283,2025-02-09,Email Referral,Asia Pacific,Standard,49.01
+CUST-11284,2025-09-20,Email Referral,North America,Standard,42.95
+CUST-11285,2026-01-01,Organic Search,Europe,Standard,44.21
+CUST-11286,2025-04-15,Google Ads,Asia Pacific,Standard,24.49
+CUST-11287,2025-10-04,Paid Social,North America,Plus,49.7
+CUST-11288,2025-03-02,Organic Search,Middle East,Standard,43.93
+CUST-11289,2025-04-08,Direct / Word-of-Mouth,Europe,Standard,64.32
+CUST-11290,2025-10-30,Organic Search,North America,Plus,33.73
+CUST-11291,2025-05-18,Organic Search,North America,Standard,23.3
+CUST-11292,2026-01-26,Google Ads,Middle East,Standard,52.42
+CUST-11293,2026-03-24,Google Ads,North America,Plus,49.16
+CUST-11294,2026-05-11,Organic Search,Asia Pacific,Standard,32.9
+CUST-11295,2025-07-04,Google Ads,Latin America,Standard,26.64
+CUST-11296,2025-06-12,Paid Social,North America,Standard,63.45
+CUST-11297,2025-04-28,Organic Search,North America,Standard,61.97
+CUST-11298,2026-02-27,Organic Search,Asia Pacific,Standard,15.15
+CUST-11299,2026-03-31,Google Ads,North America,Standard,39.5
+CUST-11300,2025-02-28,Organic Search,Asia Pacific,Plus,64.97
+CUST-11301,2026-07-06,Direct / Word-of-Mouth,North America,Standard,39.29
+CUST-11302,2025-03-17,Email Referral,Europe,Standard,39.11
+CUST-11303,2026-01-13,Direct / Word-of-Mouth,Asia Pacific,Enterprise,41.61
+CUST-11304,2026-04-01,Organic Search,North America,Standard,31.55
+CUST-11305,2026-06-10,Direct / Word-of-Mouth,North America,Plus,24.54
+CUST-11306,2026-04-04,Paid Social,North America,Standard,57.63
+CUST-11307,2026-05-12,Paid Social,North America,Plus,22.88
+CUST-11308,2025-09-28,Organic Search,Europe,Standard,47.97
+CUST-11309,2026-05-17,Organic Search,Asia Pacific,Standard,55.64
+CUST-11310,2025-04-09,Google Ads,North America,Standard,27.59
+CUST-11311,2026-06-20,Paid Social,Europe,Standard,33.91
+CUST-11312,2026-01-16,Organic Search,Europe,Plus,59.56
+CUST-11313,2026-05-18,Google Ads,North America,Standard,51.39
+CUST-11314,2025-11-29,Organic Search,North America,Standard,37.59
+CUST-11315,2026-03-03,Google Ads,Latin America,Plus,59.43
+CUST-11316,2026-01-05,Paid Social,Asia Pacific,Standard,59.48
+CUST-11317,2026-04-11,Email Referral,Europe,Standard,48.23
+CUST-11318,2025-04-10,Email Referral,Europe,Standard,34.2
+CUST-11319,2025-03-24,Paid Social,North America,Standard,40.04
+CUST-11320,2025-08-03,Paid Social,Europe,Standard,48.44
+CUST-11321,2025-06-06,Paid Social,Europe,Enterprise,42.74
+CUST-11322,2026-06-10,Email Referral,Europe,Standard,56.27
+CUST-11323,2025-07-16,Paid Social,North America,Standard,26.64
+CUST-11324,2026-07-22,Organic Search,North America,Plus,27.07
+CUST-11325,2025-09-26,Organic Search,North America,Standard,47.17
+CUST-11326,2025-06-22,Paid Social,Middle East,Standard,39.1
+CUST-11327,2026-05-07,Paid Social,North America,Standard,37.48
+CUST-11328,2026-03-10,Email Referral,Europe,Standard,23.78
+CUST-11329,2025-12-22,Organic Search,North America,Standard,45.23
+CUST-11330,2026-01-20,Paid Social,North America,Standard,44.37
+CUST-11331,2026-04-06,Email Referral,Asia Pacific,Standard,52.84
+CUST-11332,2025-07-22,Email Referral,Europe,Plus,45.83
+CUST-11333,2026-07-30,Paid Social,Europe,Standard,43.41
+CUST-11334,2026-07-22,Paid Social,North America,Enterprise,59.12
+CUST-11335,2026-03-06,Paid Social,Asia Pacific,Standard,29.25
+CUST-11336,2025-07-04,Direct / Word-of-Mouth,North America,Standard,51.44
+CUST-11337,2026-03-19,Organic Search,North America,Standard,24.95
+CUST-11338,2025-04-03,Direct / Word-of-Mouth,Europe,Enterprise,34.94
+CUST-11339,2025-02-28,Google Ads,North America,Standard,30.45
+CUST-11340,2025-08-10,Paid Social,North America,Standard,54.38
+CUST-11341,2025-12-04,Organic Search,Europe,Plus,44.22
+CUST-11342,2026-06-09,Paid Social,Europe,Standard,44.84
+CUST-11343,2026-04-09,Paid Social,Asia Pacific,Plus,31.72
+CUST-11344,2026-04-16,Organic Search,North America,Standard,41.4
+CUST-11345,2025-11-14,Google Ads,North America,Plus,35.84
+CUST-11346,2025-10-01,Direct / Word-of-Mouth,North America,Enterprise,49.6
+CUST-11347,2025-10-16,Google Ads,Middle East,Standard,33.11
+CUST-11348,2026-07-27,Google Ads,Europe,Standard,60.96
+CUST-11349,2025-03-08,Organic Search,Asia Pacific,Standard,24.89
+CUST-11350,2026-06-08,Paid Social,North America,Enterprise,35.32
+CUST-11351,2026-01-31,Organic Search,Europe,Standard,65.13
+CUST-11352,2025-11-21,Google Ads,North America,Standard,39.78
+CUST-11353,2026-04-09,Direct / Word-of-Mouth,Europe,Standard,29.22
+CUST-11354,2025-12-16,Google Ads,Latin America,Standard,47.63
+CUST-11355,2026-06-11,Organic Search,Middle East,Standard,39.3
+CUST-11356,2026-06-22,Paid Social,Europe,Standard,34.97
+CUST-11357,2025-11-12,Google Ads,Europe,Standard,31.85
+CUST-11358,2025-08-22,Paid Social,Latin America,Standard,78.22
+CUST-11359,2026-02-07,Email Referral,Europe,Standard,41.98
+CUST-11360,2026-06-27,Email Referral,North America,Standard,21.89
+CUST-11361,2025-07-11,Google Ads,Europe,Plus,62.92
+CUST-11362,2026-02-21,Paid Social,North America,Plus,52.33
+CUST-11363,2026-02-25,Organic Search,Europe,Standard,35.8
+CUST-11364,2026-04-12,Organic Search,Europe,Standard,33.8
+CUST-11365,2025-05-18,Paid Social,Europe,Standard,53.08
+CUST-11366,2026-04-04,Paid Social,North America,Standard,42.04
+CUST-11367,2026-06-25,Google Ads,North America,Standard,21.89
+CUST-11368,2025-06-20,Google Ads,Europe,Standard,66.45
+CUST-11369,2025-07-28,Organic Search,Asia Pacific,Standard,39.79
+CUST-11370,2026-07-20,Paid Social,Europe,Plus,62.95
+CUST-11371,2025-06-21,Organic Search,North America,Standard,60.34
+CUST-11372,2026-06-03,Organic Search,Latin America,Standard,32.99
+CUST-11373,2025-12-19,Email Referral,Latin America,Standard,57.4
+CUST-11374,2025-08-03,Organic Search,North America,Enterprise,37.18
+CUST-11375,2026-06-10,Paid Social,North America,Standard,22.6
+CUST-11376,2025-11-25,Organic Search,Asia Pacific,Standard,39.9
+CUST-11377,2025-12-31,Email Referral,Asia Pacific,Standard,49.77
+CUST-11378,2025-10-09,Google Ads,Middle East,Standard,39.45
+CUST-11379,2026-02-07,Organic Search,Latin America,Standard,41.32
+CUST-11380,2025-06-09,Paid Social,Europe,Standard,58.72
+CUST-11381,2025-10-27,Google Ads,Europe,Standard,46.28
+CUST-11382,2026-07-20,Direct / Word-of-Mouth,North America,Standard,34.88
+CUST-11383,2025-08-10,Organic Search,North America,Standard,53.42
+CUST-11384,2026-03-09,Email Referral,Europe,Plus,47.37
+CUST-11385,2025-09-19,Direct / Word-of-Mouth,Europe,Standard,15.0
+CUST-11386,2026-04-30,Direct / Word-of-Mouth,Europe,Plus,50.14
+CUST-11387,2025-05-17,Google Ads,Asia Pacific,Standard,49.7
+CUST-11388,2026-07-20,Google Ads,North America,Standard,45.24
+CUST-11389,2025-11-29,Paid Social,Europe,Standard,55.7
+CUST-11390,2025-07-27,Email Referral,North America,Standard,36.93
+CUST-11391,2025-04-04,Paid Social,North America,Plus,49.04
+CUST-11392,2025-06-14,Google Ads,Asia Pacific,Enterprise,26.2
+CUST-11393,2026-01-02,Paid Social,Europe,Standard,49.89
+CUST-11394,2025-09-26,Google Ads,Middle East,Standard,68.44
+CUST-11395,2026-05-23,Email Referral,North America,Standard,33.06
+CUST-11396,2025-11-17,Organic Search,Europe,Standard,35.88
+CUST-11397,2025-08-04,Email Referral,North America,Standard,36.48
+CUST-11398,2026-02-18,Paid Social,North America,Standard,46.56
+CUST-11399,2026-03-31,Email Referral,Asia Pacific,Enterprise,32.24
+CUST-11400,2025-06-12,Paid Social,Europe,Standard,50.05
+CUST-11401,2025-06-12,Paid Social,Latin America,Plus,55.16
+CUST-11402,2025-03-05,Direct / Word-of-Mouth,North America,Plus,51.41
+CUST-11403,2026-04-14,Organic Search,Asia Pacific,Plus,23.78
+CUST-11404,2026-03-12,Email Referral,North America,Standard,56.94
+CUST-11405,2025-12-10,Paid Social,Latin America,Standard,56.25
+CUST-11406,2026-05-30,Paid Social,North America,Standard,54.96
+CUST-11407,2026-05-13,Paid Social,North America,Standard,49.47
+CUST-11408,2026-02-03,Google Ads,Europe,Standard,47.64
+CUST-11409,2026-06-09,Paid Social,Latin America,Enterprise,57.39
+CUST-11410,2025-07-08,Organic Search,North America,Plus,68.08
+CUST-11411,2025-05-03,Organic Search,North America,Plus,33.56
+CUST-11412,2025-08-17,Organic Search,Asia Pacific,Plus,57.94
+CUST-11413,2025-03-22,Direct / Word-of-Mouth,North America,Standard,43.97
+CUST-11414,2026-01-08,Direct / Word-of-Mouth,North America,Standard,43.44
+CUST-11415,2026-07-06,Paid Social,North America,Standard,26.56
+CUST-11416,2025-03-07,Google Ads,North America,Standard,41.58
+CUST-11417,2025-05-11,Paid Social,Latin America,Plus,33.03
+CUST-11418,2025-11-29,Google Ads,Asia Pacific,Standard,39.43
+CUST-11419,2026-07-05,Email Referral,Europe,Standard,31.82
+CUST-11420,2025-09-14,Direct / Word-of-Mouth,Middle East,Standard,39.61
+CUST-11421,2025-12-27,Paid Social,Europe,Standard,40.13
+CUST-11422,2025-03-09,Email Referral,North America,Standard,46.16
+CUST-11423,2025-05-30,Organic Search,North America,Plus,25.62
+CUST-11424,2026-07-26,Direct / Word-of-Mouth,North America,Standard,27.65
+CUST-11425,2026-07-18,Organic Search,North America,Standard,49.34
+CUST-11426,2025-02-05,Google Ads,Latin America,Standard,35.43
+CUST-11427,2026-07-13,Google Ads,Asia Pacific,Standard,57.89
+CUST-11428,2026-03-01,Google Ads,North America,Standard,47.7
+CUST-11429,2026-06-09,Organic Search,Europe,Enterprise,52.28
+CUST-11430,2025-11-30,Direct / Word-of-Mouth,Asia Pacific,Standard,61.93
+CUST-11431,2025-12-31,Organic Search,Latin America,Standard,41.28
+CUST-11432,2025-12-17,Google Ads,Latin America,Standard,38.11
+CUST-11433,2026-03-13,Organic Search,Europe,Standard,55.46
+CUST-11434,2025-05-23,Paid Social,Asia Pacific,Standard,51.11
+CUST-11435,2025-02-27,Paid Social,Europe,Standard,42.75
+CUST-11436,2025-09-09,Paid Social,Europe,Standard,61.7
+CUST-11437,2026-03-30,Organic Search,North America,Plus,42.45
+CUST-11438,2025-07-05,Organic Search,North America,Standard,45.39
+CUST-11439,2026-03-16,Paid Social,Europe,Standard,45.25
+CUST-11440,2026-07-20,Email Referral,North America,Standard,33.78
+CUST-11441,2025-04-20,Email Referral,North America,Standard,45.93
+CUST-11442,2026-03-16,Organic Search,Asia Pacific,Plus,61.76
+CUST-11443,2025-11-24,Paid Social,North America,Enterprise,50.34
+CUST-11444,2026-06-09,Organic Search,Europe,Standard,45.37
+CUST-11445,2025-06-19,Organic Search,Europe,Plus,43.06
+CUST-11446,2026-03-25,Google Ads,Middle East,Plus,48.97
+CUST-11447,2026-05-27,Google Ads,Europe,Enterprise,54.0
+CUST-11448,2026-07-10,Organic Search,North America,Standard,52.31
+CUST-11449,2026-03-21,Organic Search,Europe,Standard,41.02
+CUST-11450,2025-12-22,Organic Search,Asia Pacific,Standard,48.9
+CUST-11451,2026-02-19,Email Referral,Middle East,Plus,50.76
+CUST-11452,2026-06-09,Direct / Word-of-Mouth,North America,Standard,32.91
+CUST-11453,2026-01-27,Organic Search,North America,Standard,47.02
+CUST-11454,2025-02-27,Organic Search,Latin America,Standard,19.06
+CUST-11455,2026-07-04,Email Referral,North America,Standard,50.79
+CUST-11456,2026-03-24,Direct / Word-of-Mouth,Europe,Standard,52.92
+CUST-11457,2026-03-18,Paid Social,North America,Plus,53.97
+CUST-11458,2025-07-14,Organic Search,North America,Standard,40.26
+CUST-11459,2026-03-10,Organic Search,North America,Plus,48.71
+CUST-11460,2025-10-28,Google Ads,North America,Standard,62.09
+CUST-11461,2026-03-06,Paid Social,Europe,Standard,61.97
+CUST-11462,2025-04-29,Organic Search,Latin America,Standard,44.65
+CUST-11463,2026-03-09,Google Ads,North America,Standard,46.67
+CUST-11464,2026-07-31,Organic Search,Asia Pacific,Standard,58.33
+CUST-11465,2025-03-14,Email Referral,North America,Standard,26.99
+CUST-11466,2026-07-23,Paid Social,Europe,Standard,41.12
+CUST-11467,2025-11-04,Organic Search,North America,Plus,61.03
+CUST-11468,2026-06-10,Google Ads,Latin America,Standard,56.7
+CUST-11469,2026-05-04,Paid Social,Asia Pacific,Standard,49.43
+CUST-11470,2026-01-25,Direct / Word-of-Mouth,Europe,Standard,26.93
+CUST-11471,2026-04-14,Paid Social,Asia Pacific,Standard,44.4
+CUST-11472,2026-06-13,Organic Search,Europe,Standard,37.92
+CUST-11473,2025-11-03,Google Ads,Middle East,Standard,48.97
+CUST-11474,2025-09-21,Organic Search,Asia Pacific,Standard,35.29
+CUST-11475,2026-03-14,Direct / Word-of-Mouth,Latin America,Standard,32.69
+CUST-11476,2026-05-14,Paid Social,Europe,Standard,20.22
+CUST-11477,2026-04-25,Paid Social,North America,Plus,59.66
+CUST-11478,2026-05-10,Organic Search,Europe,Standard,40.2
+CUST-11479,2025-11-20,Paid Social,North America,Standard,46.89
+CUST-11480,2026-05-19,Email Referral,Europe,Plus,44.97
+CUST-11481,2025-05-09,Email Referral,Europe,Standard,32.19
+CUST-11482,2026-01-14,Organic Search,Europe,Standard,29.89
+CUST-11483,2025-02-06,Organic Search,North America,Standard,32.94
+CUST-11484,2025-09-19,Email Referral,North America,Standard,36.32
+CUST-11485,2025-10-13,Direct / Word-of-Mouth,Europe,Standard,49.4
+CUST-11486,2025-10-30,Organic Search,Middle East,Standard,35.45
+CUST-11487,2026-03-26,Paid Social,North America,Enterprise,65.96
+CUST-11488,2025-10-25,Paid Social,North America,Plus,57.33
+CUST-11489,2025-11-27,Email Referral,Asia Pacific,Standard,54.7
+CUST-11490,2025-07-28,Organic Search,Europe,Standard,43.56
+CUST-11491,2025-10-17,Organic Search,North America,Standard,63.17
+CUST-11492,2025-07-22,Email Referral,North America,Standard,42.38
+CUST-11493,2025-04-03,Organic Search,North America,Standard,44.62
+CUST-11494,2026-02-12,Paid Social,Middle East,Standard,47.04
+CUST-11495,2026-03-14,Paid Social,North America,Standard,53.42
+CUST-11496,2026-02-19,Paid Social,North America,Standard,52.64
+CUST-11497,2025-12-04,Paid Social,North America,Enterprise,39.3
+CUST-11498,2025-10-20,Paid Social,North America,Standard,38.6
+CUST-11499,2026-06-07,Organic Search,Asia Pacific,Enterprise,52.68
+CUST-11500,2026-01-02,Google Ads,North America,Plus,53.58
+CUST-11501,2025-12-13,Email Referral,North America,Standard,40.28
+CUST-11502,2025-02-23,Email Referral,Europe,Plus,25.95
+CUST-11503,2025-09-29,Organic Search,North America,Standard,42.51
+CUST-11504,2025-10-21,Organic Search,North America,Standard,52.48
+CUST-11505,2025-10-31,Organic Search,Asia Pacific,Standard,66.67
+CUST-11506,2026-02-01,Paid Social,Asia Pacific,Standard,30.62
+CUST-11507,2026-01-09,Paid Social,Latin America,Standard,39.88
+CUST-11508,2026-02-14,Google Ads,Asia Pacific,Standard,40.33
+CUST-11509,2026-04-26,Organic Search,Europe,Standard,61.27
+CUST-11510,2026-05-17,Organic Search,North America,Standard,44.58
+CUST-11511,2026-04-05,Paid Social,Asia Pacific,Standard,34.11
+CUST-11512,2026-07-14,Google Ads,Asia Pacific,Standard,51.7
+CUST-11513,2025-02-17,Organic Search,Asia Pacific,Standard,40.14
+CUST-11514,2025-07-01,Google Ads,Europe,Standard,30.31
+CUST-11515,2025-02-07,Organic Search,North America,Standard,34.29
+CUST-11516,2026-03-04,Email Referral,Asia Pacific,Standard,65.81
+CUST-11517,2026-06-21,Email Referral,Asia Pacific,Plus,49.61
+CUST-11518,2025-08-01,Organic Search,Middle East,Standard,46.29
+CUST-11519,2026-07-03,Organic Search,North America,Standard,42.0
+CUST-11520,2025-03-24,Paid Social,North America,Standard,48.51
+CUST-11521,2026-07-06,Organic Search,North America,Plus,48.36
+CUST-11522,2025-10-05,Google Ads,Asia Pacific,Standard,48.51
+CUST-11523,2025-04-25,Email Referral,North America,Standard,46.38
+CUST-11524,2025-12-16,Google Ads,North America,Standard,55.43
+CUST-11525,2025-08-09,Email Referral,Middle East,Standard,45.28
+CUST-11526,2025-08-27,Paid Social,North America,Standard,33.26
+CUST-11527,2025-09-09,Organic Search,Asia Pacific,Standard,37.65
+CUST-11528,2026-05-12,Google Ads,North America,Enterprise,21.25
+CUST-11529,2026-01-12,Paid Social,Asia Pacific,Standard,69.32
+CUST-11530,2025-09-11,Google Ads,Europe,Standard,55.35
+CUST-11531,2026-02-15,Organic Search,Latin America,Plus,35.04
+CUST-11532,2026-04-05,Organic Search,Latin America,Standard,41.62
+CUST-11533,2025-08-19,Direct / Word-of-Mouth,North America,Plus,37.36
+CUST-11534,2025-11-08,Organic Search,North America,Standard,63.51
+CUST-11535,2025-05-11,Direct / Word-of-Mouth,North America,Plus,27.96
+CUST-11536,2025-06-21,Direct / Word-of-Mouth,Europe,Standard,46.37
+CUST-11537,2026-03-20,Email Referral,Latin America,Plus,43.7
+CUST-11538,2025-06-21,Google Ads,Europe,Plus,54.92
+CUST-11539,2026-01-05,Google Ads,Europe,Standard,43.75
+CUST-11540,2026-04-01,Email Referral,North America,Standard,23.9
+CUST-11541,2025-04-29,Organic Search,Asia Pacific,Standard,41.99
+CUST-11542,2026-01-26,Paid Social,Middle East,Enterprise,33.33
+CUST-11543,2025-08-09,Google Ads,North America,Standard,45.95
+CUST-11544,2026-07-17,Paid Social,Europe,Standard,62.21
+CUST-11545,2025-12-15,Paid Social,North America,Standard,24.13
+CUST-11546,2026-05-14,Paid Social,Europe,Standard,35.4
+CUST-11547,2026-01-17,Google Ads,Europe,Standard,38.37
+CUST-11548,2025-03-10,Email Referral,North America,Enterprise,40.42
+CUST-11549,2026-02-26,Organic Search,North America,Standard,53.88
+CUST-11550,2026-07-12,Direct / Word-of-Mouth,North America,Plus,42.92
+CUST-11551,2026-02-11,Google Ads,Europe,Standard,49.99
+CUST-11552,2026-05-19,Email Referral,Europe,Standard,37.49
+CUST-11553,2026-06-15,Google Ads,North America,Standard,47.76
+CUST-11554,2025-07-22,Email Referral,Asia Pacific,Standard,54.33
+CUST-11555,2025-07-12,Organic Search,Asia Pacific,Enterprise,36.21
+CUST-11556,2026-02-15,Email Referral,North America,Plus,54.38
+CUST-11557,2025-11-07,Organic Search,North America,Standard,45.63
+CUST-11558,2026-05-28,Email Referral,Asia Pacific,Standard,57.55
+CUST-11559,2026-06-22,Direct / Word-of-Mouth,Middle East,Standard,42.58
+CUST-11560,2025-10-06,Organic Search,North America,Enterprise,49.57
+CUST-11561,2025-07-28,Organic Search,North America,Plus,44.51
+CUST-11562,2026-05-03,Email Referral,North America,Plus,43.85
+CUST-11563,2025-08-20,Organic Search,Europe,Standard,48.11
+CUST-11564,2026-05-21,Email Referral,North America,Standard,51.44
+CUST-11565,2025-11-13,Organic Search,North America,Standard,30.01
+CUST-11566,2026-03-14,Organic Search,Europe,Standard,62.2
+CUST-11567,2025-04-21,Direct / Word-of-Mouth,Europe,Standard,22.68
+CUST-11568,2026-02-21,Google Ads,North America,Standard,36.78
+CUST-11569,2025-11-28,Email Referral,North America,Standard,43.87
+CUST-11570,2026-02-04,Paid Social,Europe,Plus,49.95
+CUST-11571,2025-06-12,Google Ads,North America,Plus,63.91
+CUST-11572,2026-04-14,Google Ads,North America,Standard,22.7
+CUST-11573,2026-06-06,Google Ads,Latin America,Standard,38.91
+CUST-11574,2025-07-15,Google Ads,North America,Standard,19.48
+CUST-11575,2025-04-21,Google Ads,Asia Pacific,Plus,45.38
+CUST-11576,2025-02-21,Paid Social,Latin America,Plus,48.26
+CUST-11577,2026-03-02,Organic Search,North America,Plus,64.09
+CUST-11578,2026-02-14,Email Referral,North America,Plus,46.45
+CUST-11579,2026-01-15,Organic Search,Europe,Standard,57.53
+CUST-11580,2025-07-25,Google Ads,Latin America,Standard,52.01
+CUST-11581,2025-10-27,Organic Search,Latin America,Standard,39.78
+CUST-11582,2026-02-08,Google Ads,Asia Pacific,Standard,28.09
+CUST-11583,2025-12-22,Google Ads,North America,Plus,48.3
+CUST-11584,2026-07-27,Organic Search,Europe,Standard,27.09
+CUST-11585,2025-05-21,Organic Search,North America,Standard,60.54
+CUST-11586,2026-03-26,Organic Search,Europe,Standard,43.06
+CUST-11587,2025-11-03,Google Ads,North America,Enterprise,59.34
+CUST-11588,2025-11-16,Email Referral,North America,Standard,39.24
+CUST-11589,2026-04-05,Organic Search,Asia Pacific,Standard,48.23
+CUST-11590,2026-03-25,Google Ads,Europe,Standard,47.51
+CUST-11591,2026-07-28,Paid Social,North America,Standard,44.46
+CUST-11592,2025-05-15,Paid Social,North America,Standard,39.81
+CUST-11593,2025-04-27,Direct / Word-of-Mouth,Asia Pacific,Plus,49.71
+CUST-11594,2026-04-08,Paid Social,Asia Pacific,Standard,33.89
+CUST-11595,2026-01-31,Paid Social,North America,Plus,30.49
+CUST-11596,2025-08-20,Organic Search,North America,Standard,59.91
+CUST-11597,2025-04-08,Organic Search,North America,Standard,53.73
+CUST-11598,2025-04-13,Organic Search,Latin America,Enterprise,45.79
+CUST-11599,2026-06-19,Organic Search,Europe,Standard,64.98
+CUST-11600,2025-06-28,Google Ads,Europe,Standard,41.79
+CUST-11601,2025-09-18,Paid Social,Europe,Plus,60.87
+CUST-11602,2025-07-21,Paid Social,North America,Standard,47.11
+CUST-11603,2025-10-07,Organic Search,Asia Pacific,Plus,32.7
+CUST-11604,2025-03-31,Organic Search,Europe,Standard,67.18
+CUST-11605,2026-01-02,Google Ads,North America,Standard,56.89
+CUST-11606,2025-03-30,Direct / Word-of-Mouth,North America,Standard,43.55
+CUST-11607,2026-05-11,Organic Search,Europe,Plus,53.73
+CUST-11608,2025-07-26,Email Referral,Latin America,Standard,40.16
+CUST-11609,2026-01-12,Google Ads,North America,Plus,54.95
+CUST-11610,2026-06-14,Google Ads,Asia Pacific,Enterprise,16.31
+CUST-11611,2026-03-06,Paid Social,Asia Pacific,Standard,32.76
+CUST-11612,2026-01-09,Organic Search,North America,Standard,56.75
+CUST-11613,2025-09-19,Organic Search,North America,Standard,42.0
+CUST-11614,2025-09-24,Google Ads,North America,Standard,47.49
+CUST-11615,2026-03-15,Paid Social,Asia Pacific,Standard,28.84
+CUST-11616,2026-07-29,Direct / Word-of-Mouth,North America,Standard,67.17
+CUST-11617,2026-03-11,Paid Social,North America,Enterprise,59.29
+CUST-11618,2026-01-21,Organic Search,Europe,Enterprise,42.59
+CUST-11619,2026-04-11,Google Ads,Asia Pacific,Plus,40.14
+CUST-11620,2025-12-05,Organic Search,North America,Plus,57.36
+CUST-11621,2025-03-24,Paid Social,North America,Standard,68.79
+CUST-11622,2026-01-23,Google Ads,Europe,Standard,56.45
+CUST-11623,2026-07-15,Direct / Word-of-Mouth,Europe,Plus,71.06
+CUST-11624,2025-06-17,Email Referral,Asia Pacific,Standard,33.93
+CUST-11625,2026-03-24,Google Ads,North America,Enterprise,35.17
+CUST-11626,2025-07-05,Google Ads,Asia Pacific,Standard,30.73
+CUST-11627,2026-01-10,Direct / Word-of-Mouth,Europe,Standard,50.3
+CUST-11628,2025-04-22,Organic Search,Europe,Plus,47.11
+CUST-11629,2025-11-28,Organic Search,Europe,Enterprise,43.18
+CUST-11630,2026-04-22,Organic Search,North America,Standard,54.71
+CUST-11631,2025-10-02,Organic Search,North America,Plus,59.79
+CUST-11632,2026-03-12,Google Ads,Europe,Standard,26.69
+CUST-11633,2026-05-09,Google Ads,Europe,Standard,37.84
+CUST-11634,2026-07-03,Google Ads,Europe,Plus,54.84
+CUST-11635,2025-07-26,Organic Search,North America,Standard,39.39
+CUST-11636,2025-10-31,Google Ads,Latin America,Standard,35.42
+CUST-11637,2025-06-01,Paid Social,Europe,Standard,57.22
+CUST-11638,2026-07-29,Google Ads,North America,Standard,29.53
+CUST-11639,2026-07-03,Google Ads,North America,Standard,41.38
+CUST-11640,2026-01-12,Paid Social,Asia Pacific,Standard,48.94
+CUST-11641,2026-05-29,Organic Search,Asia Pacific,Standard,38.11
+CUST-11642,2026-01-03,Organic Search,Europe,Enterprise,54.4
+CUST-11643,2026-02-21,Email Referral,Latin America,Standard,38.17
+CUST-11644,2025-04-16,Direct / Word-of-Mouth,North America,Plus,61.9
+CUST-11645,2026-04-22,Google Ads,North America,Standard,43.49
+CUST-11646,2025-05-15,Organic Search,Latin America,Standard,53.06
+CUST-11647,2026-05-22,Paid Social,Latin America,Standard,53.95
+CUST-11648,2026-05-03,Google Ads,Europe,Standard,37.47
+CUST-11649,2026-04-01,Email Referral,Asia Pacific,Standard,20.36
+CUST-11650,2025-03-04,Organic Search,North America,Standard,49.33
+CUST-11651,2025-09-06,Organic Search,Asia Pacific,Standard,45.87
+CUST-11652,2025-08-13,Google Ads,North America,Standard,51.67
+CUST-11653,2025-10-09,Paid Social,North America,Standard,42.28
+CUST-11654,2025-04-15,Organic Search,North America,Standard,39.83
+CUST-11655,2026-07-07,Organic Search,North America,Standard,69.1
+CUST-11656,2026-01-19,Paid Social,North America,Enterprise,27.33
+CUST-11657,2025-09-08,Email Referral,North America,Standard,53.81
+CUST-11658,2025-10-30,Direct / Word-of-Mouth,North America,Standard,38.1
+CUST-11659,2025-11-26,Google Ads,North America,Standard,40.97
+CUST-11660,2026-02-10,Paid Social,Europe,Plus,41.19
+CUST-11661,2025-12-31,Organic Search,North America,Standard,35.36
+CUST-11662,2026-06-30,Paid Social,North America,Plus,51.85
+CUST-11663,2025-12-22,Paid Social,Asia Pacific,Standard,61.69
+CUST-11664,2026-07-28,Google Ads,Latin America,Enterprise,50.64
+CUST-11665,2026-06-02,Paid Social,Asia Pacific,Plus,46.24
+CUST-11666,2025-07-10,Organic Search,North America,Plus,33.16
+CUST-11667,2026-07-04,Organic Search,Asia Pacific,Standard,51.2
+CUST-11668,2025-05-06,Paid Social,North America,Standard,70.88
+CUST-11669,2026-05-18,Organic Search,North America,Standard,40.43
+CUST-11670,2025-10-21,Organic Search,North America,Standard,40.49
+CUST-11671,2026-06-13,Direct / Word-of-Mouth,Asia Pacific,Plus,38.27
+CUST-11672,2026-06-09,Paid Social,North America,Standard,39.13
+CUST-11673,2026-05-14,Paid Social,North America,Standard,15.0
+CUST-11674,2026-05-07,Email Referral,North America,Standard,49.86
+CUST-11675,2025-09-07,Direct / Word-of-Mouth,Asia Pacific,Standard,34.85
+CUST-11676,2025-04-10,Google Ads,Europe,Standard,25.68
+CUST-11677,2025-11-02,Email Referral,North America,Plus,54.04
+CUST-11678,2025-06-16,Paid Social,Europe,Standard,32.02
+CUST-11679,2026-03-26,Paid Social,Europe,Standard,40.94
+CUST-11680,2025-10-02,Paid Social,Europe,Standard,62.6
+CUST-11681,2026-07-22,Google Ads,North America,Standard,28.09
+CUST-11682,2026-03-01,Google Ads,Asia Pacific,Standard,26.61
+CUST-11683,2026-05-21,Paid Social,North America,Standard,48.23
+CUST-11684,2025-05-18,Organic Search,Europe,Plus,58.79
+CUST-11685,2026-06-06,Google Ads,North America,Plus,26.11
+CUST-11686,2026-07-01,Organic Search,North America,Plus,49.89
+CUST-11687,2025-12-17,Google Ads,North America,Standard,51.97
+CUST-11688,2026-02-13,Google Ads,Europe,Enterprise,20.29
+CUST-11689,2026-04-26,Google Ads,North America,Plus,54.58
+CUST-11690,2025-06-17,Email Referral,Asia Pacific,Plus,55.52
+CUST-11691,2025-12-24,Email Referral,North America,Standard,41.26
+CUST-11692,2025-10-31,Paid Social,Europe,Enterprise,60.03
+CUST-11693,2025-05-28,Google Ads,Asia Pacific,Plus,58.64
+CUST-11694,2025-10-14,Google Ads,Europe,Plus,46.24
+CUST-11695,2025-03-30,Organic Search,Asia Pacific,Standard,39.58
+CUST-11696,2025-02-23,Organic Search,Europe,Plus,33.33
+CUST-11697,2025-05-20,Organic Search,North America,Enterprise,44.55
+CUST-11698,2026-07-17,Paid Social,Asia Pacific,Standard,51.84
+CUST-11699,2026-01-17,Google Ads,North America,Standard,41.11
+CUST-11700,2026-07-18,Email Referral,Europe,Enterprise,18.63
+CUST-11701,2025-11-18,Organic Search,Asia Pacific,Standard,60.22
+CUST-11702,2025-09-12,Organic Search,North America,Standard,47.28
+CUST-11703,2025-12-26,Direct / Word-of-Mouth,North America,Standard,40.44
+CUST-11704,2025-11-22,Organic Search,Europe,Enterprise,55.29
+CUST-11705,2025-04-29,Paid Social,Asia Pacific,Standard,63.3
+CUST-11706,2026-03-01,Google Ads,Latin America,Standard,15.0
+CUST-11707,2025-07-14,Paid Social,Europe,Standard,50.21
+CUST-11708,2026-02-19,Organic Search,Europe,Plus,27.88
+CUST-11709,2026-03-06,Organic Search,Latin America,Standard,50.99
+CUST-11710,2025-06-01,Organic Search,North America,Plus,46.54
+CUST-11711,2025-03-25,Google Ads,North America,Enterprise,52.63
+CUST-11712,2026-05-03,Paid Social,Asia Pacific,Standard,39.01
+CUST-11713,2025-12-02,Organic Search,Asia Pacific,Standard,22.52
+CUST-11714,2025-03-22,Google Ads,Asia Pacific,Standard,39.6
+CUST-11715,2026-07-29,Email Referral,North America,Standard,49.88
+CUST-11716,2025-03-22,Organic Search,North America,Standard,57.18
+CUST-11717,2026-03-26,Paid Social,North America,Plus,30.94
+CUST-11718,2026-07-25,Google Ads,North America,Plus,57.32
+CUST-11719,2025-07-29,Organic Search,North America,Standard,37.23
+CUST-11720,2025-05-25,Paid Social,Asia Pacific,Standard,49.35
+CUST-11721,2025-05-10,Google Ads,North America,Standard,38.88
+CUST-11722,2025-09-07,Email Referral,Asia Pacific,Standard,47.19
+CUST-11723,2025-04-25,Email Referral,North America,Standard,55.7
+CUST-11724,2026-03-25,Google Ads,Europe,Plus,30.28
+CUST-11725,2025-03-26,Google Ads,North America,Enterprise,36.84
+CUST-11726,2025-12-28,Paid Social,North America,Standard,47.22
+CUST-11727,2026-07-30,Google Ads,North America,Plus,73.82
+CUST-11728,2026-05-17,Paid Social,Middle East,Standard,34.64
+CUST-11729,2026-02-17,Organic Search,Asia Pacific,Plus,69.48
+CUST-11730,2025-09-08,Google Ads,Europe,Standard,69.05
+CUST-11731,2026-02-21,Google Ads,North America,Standard,43.83
+CUST-11732,2026-01-06,Paid Social,Latin America,Enterprise,41.42
+CUST-11733,2025-11-15,Direct / Word-of-Mouth,North America,Standard,36.7
+CUST-11734,2025-05-17,Organic Search,North America,Plus,44.18
+CUST-11735,2026-06-16,Paid Social,Europe,Standard,28.12
+CUST-11736,2025-11-27,Organic Search,Latin America,Standard,44.09
+CUST-11737,2025-06-30,Email Referral,North America,Standard,62.96
+CUST-11738,2025-10-14,Google Ads,North America,Standard,37.67
+CUST-11739,2025-11-08,Paid Social,Latin America,Standard,42.11
+CUST-11740,2026-05-23,Google Ads,North America,Standard,24.59
+CUST-11741,2026-04-12,Paid Social,North America,Standard,49.49
+CUST-11742,2026-04-28,Email Referral,Europe,Standard,48.17
+CUST-11743,2025-02-10,Paid Social,Asia Pacific,Plus,45.76
+CUST-11744,2025-11-09,Paid Social,Europe,Standard,42.4
+CUST-11745,2025-12-14,Direct / Word-of-Mouth,Middle East,Plus,41.49
+CUST-11746,2025-02-18,Organic Search,Europe,Standard,51.02
+CUST-11747,2025-08-11,Organic Search,North America,Standard,44.65
+CUST-11748,2026-04-24,Google Ads,Middle East,Standard,48.78
+CUST-11749,2025-05-22,Direct / Word-of-Mouth,North America,Standard,47.58
+CUST-11750,2026-01-10,Paid Social,North America,Standard,58.48
+CUST-11751,2025-07-14,Organic Search,Europe,Standard,53.12
+CUST-11752,2025-02-11,Paid Social,North America,Standard,47.31
+CUST-11753,2025-07-31,Paid Social,North America,Standard,63.22
+CUST-11754,2026-07-22,Organic Search,North America,Plus,50.04
+CUST-11755,2026-05-12,Google Ads,North America,Standard,60.66
+CUST-11756,2026-07-16,Direct / Word-of-Mouth,Asia Pacific,Standard,52.28
+CUST-11757,2025-12-17,Paid Social,Europe,Standard,22.9
+CUST-11758,2025-05-02,Paid Social,Middle East,Plus,60.66
+CUST-11759,2026-01-16,Paid Social,North America,Standard,46.62
+CUST-11760,2025-11-30,Organic Search,North America,Standard,44.38
+CUST-11761,2026-05-30,Email Referral,North America,Standard,48.38
+CUST-11762,2025-04-23,Paid Social,North America,Standard,40.86
+CUST-11763,2025-12-17,Paid Social,North America,Standard,47.72
+CUST-11764,2025-05-31,Google Ads,Asia Pacific,Plus,37.9
+CUST-11765,2025-09-19,Paid Social,Latin America,Standard,60.29
+CUST-11766,2026-04-14,Google Ads,Middle East,Standard,43.64
+CUST-11767,2025-12-11,Organic Search,North America,Standard,40.41
+CUST-11768,2025-10-18,Email Referral,Latin America,Standard,33.9
+CUST-11769,2025-10-29,Direct / Word-of-Mouth,North America,Standard,48.23
+CUST-11770,2025-12-02,Google Ads,North America,Standard,47.25
+CUST-11771,2026-05-05,Direct / Word-of-Mouth,Asia Pacific,Standard,49.66
+CUST-11772,2026-06-18,Organic Search,Europe,Standard,32.67
+CUST-11773,2026-07-14,Paid Social,North America,Standard,25.79
+CUST-11774,2026-05-05,Google Ads,North America,Plus,52.51
+CUST-11775,2025-09-14,Google Ads,North America,Standard,62.82
+CUST-11776,2026-03-23,Paid Social,Asia Pacific,Standard,32.68
+CUST-11777,2025-11-21,Paid Social,Europe,Standard,64.07
+CUST-11778,2025-08-08,Organic Search,Middle East,Standard,48.41
+CUST-11779,2026-05-28,Paid Social,North America,Standard,44.92
+CUST-11780,2025-03-06,Organic Search,North America,Standard,40.23
+CUST-11781,2026-06-22,Google Ads,Europe,Enterprise,28.39
+CUST-11782,2025-12-03,Organic Search,Europe,Plus,56.85
+CUST-11783,2026-02-28,Organic Search,North America,Standard,35.69
+CUST-11784,2026-03-10,Google Ads,Asia Pacific,Plus,35.64
+CUST-11785,2026-06-20,Google Ads,Asia Pacific,Plus,56.9
+CUST-11786,2026-02-27,Email Referral,Latin America,Standard,22.4
+CUST-11787,2026-02-17,Google Ads,Asia Pacific,Plus,26.72
+CUST-11788,2025-03-29,Paid Social,Asia Pacific,Standard,44.78
+CUST-11789,2026-01-01,Email Referral,Europe,Standard,48.52
+CUST-11790,2025-05-31,Paid Social,Asia Pacific,Standard,50.82
+CUST-11791,2026-04-14,Organic Search,North America,Standard,41.38
+CUST-11792,2025-12-29,Google Ads,North America,Standard,75.36
+CUST-11793,2026-03-19,Direct / Word-of-Mouth,North America,Standard,42.27
+CUST-11794,2025-03-09,Paid Social,Europe,Enterprise,42.23
+CUST-11795,2025-04-13,Organic Search,North America,Plus,35.44
+CUST-11796,2026-04-05,Organic Search,Middle East,Plus,46.49
+CUST-11797,2025-04-03,Organic Search,North America,Plus,52.38
+CUST-11798,2025-04-02,Paid Social,North America,Enterprise,59.44
+CUST-11799,2025-02-11,Google Ads,Europe,Standard,27.13
+CUST-11800,2026-07-14,Organic Search,North America,Standard,42.05
+CUST-11801,2026-04-14,Direct / Word-of-Mouth,North America,Standard,50.36
+CUST-11802,2025-10-06,Email Referral,North America,Plus,52.04
+CUST-11803,2025-09-03,Google Ads,Europe,Standard,45.08
+CUST-11804,2025-10-04,Email Referral,North America,Plus,51.51
+CUST-11805,2026-04-30,Organic Search,Asia Pacific,Standard,35.29
+CUST-11806,2026-03-11,Paid Social,Asia Pacific,Standard,63.69
+CUST-11807,2025-06-24,Google Ads,North America,Plus,56.91
+CUST-11808,2025-06-16,Email Referral,North America,Standard,28.86
+CUST-11809,2025-04-23,Email Referral,North America,Standard,32.1
+CUST-11810,2026-03-10,Organic Search,Asia Pacific,Standard,32.44
+CUST-11811,2026-04-26,Direct / Word-of-Mouth,North America,Standard,53.14
+CUST-11812,2025-08-14,Organic Search,North America,Plus,29.58
+CUST-11813,2025-02-19,Email Referral,Asia Pacific,Standard,41.03
+CUST-11814,2025-04-11,Direct / Word-of-Mouth,Europe,Standard,50.46
+CUST-11815,2026-07-19,Organic Search,North America,Standard,44.21
+CUST-11816,2025-09-02,Google Ads,North America,Plus,48.11
+CUST-11817,2026-04-28,Organic Search,Latin America,Standard,32.21
+CUST-11818,2026-02-22,Paid Social,Asia Pacific,Standard,52.14
+CUST-11819,2025-10-22,Paid Social,Asia Pacific,Plus,37.64
+CUST-11820,2025-07-08,Google Ads,Europe,Standard,41.1
+CUST-11821,2025-05-10,Direct / Word-of-Mouth,Europe,Plus,47.85
+CUST-11822,2026-02-17,Google Ads,Middle East,Standard,46.24
+CUST-11823,2026-04-30,Paid Social,Middle East,Standard,45.29
+CUST-11824,2026-03-03,Email Referral,North America,Standard,35.99
+CUST-11825,2026-01-07,Direct / Word-of-Mouth,Asia Pacific,Enterprise,41.41
+CUST-11826,2025-03-09,Organic Search,North America,Plus,45.03
+CUST-11827,2026-07-19,Direct / Word-of-Mouth,North America,Standard,28.5
+CUST-11828,2026-05-11,Organic Search,Europe,Standard,39.45
+CUST-11829,2025-08-31,Email Referral,North America,Plus,49.65
+CUST-11830,2026-07-24,Organic Search,Latin America,Standard,29.67
+CUST-11831,2026-02-11,Organic Search,North America,Plus,58.88
+CUST-11832,2026-02-02,Paid Social,Europe,Standard,60.24
+CUST-11833,2026-04-19,Google Ads,Latin America,Plus,30.06
+CUST-11834,2026-05-16,Paid Social,Latin America,Standard,61.29
+CUST-11835,2026-03-09,Organic Search,North America,Standard,43.28
+CUST-11836,2025-05-15,Google Ads,North America,Standard,50.02
+CUST-11837,2025-09-27,Direct / Word-of-Mouth,Europe,Enterprise,39.04
+CUST-11838,2026-07-03,Paid Social,North America,Standard,56.08
+CUST-11839,2025-07-20,Organic Search,Middle East,Standard,49.87
+CUST-11840,2025-10-16,Paid Social,Latin America,Standard,35.23
+CUST-11841,2025-11-18,Organic Search,North America,Standard,31.02
+CUST-11842,2025-11-22,Email Referral,North America,Plus,27.48
+CUST-11843,2026-02-16,Email Referral,North America,Plus,47.26
+CUST-11844,2026-07-09,Google Ads,Latin America,Standard,51.87
+CUST-11845,2025-07-30,Paid Social,North America,Enterprise,52.81
+CUST-11846,2025-05-10,Email Referral,North America,Plus,43.58
+CUST-11847,2025-07-02,Google Ads,North America,Plus,31.12
+CUST-11848,2026-06-16,Email Referral,Europe,Standard,36.82
+CUST-11849,2026-03-04,Google Ads,North America,Plus,58.83
+CUST-11850,2025-08-27,Email Referral,North America,Standard,39.18
+CUST-11851,2026-05-18,Google Ads,Latin America,Standard,46.72
+CUST-11852,2026-06-06,Paid Social,Latin America,Plus,32.09
+CUST-11853,2026-05-31,Direct / Word-of-Mouth,Asia Pacific,Standard,49.04
+CUST-11854,2026-06-29,Paid Social,North America,Standard,39.51
+CUST-11855,2025-08-06,Google Ads,North America,Plus,57.56
+CUST-11856,2026-04-22,Organic Search,Europe,Plus,54.28
+CUST-11857,2025-12-03,Google Ads,North America,Standard,39.05
+CUST-11858,2026-05-29,Google Ads,Latin America,Plus,43.48
+CUST-11859,2026-04-10,Organic Search,Europe,Standard,38.39
+CUST-11860,2026-05-01,Organic Search,North America,Standard,27.97
+CUST-11861,2026-03-08,Google Ads,Latin America,Plus,34.71
+CUST-11862,2025-06-19,Email Referral,Middle East,Standard,47.38
+CUST-11863,2026-01-15,Paid Social,North America,Standard,48.9
+CUST-11864,2026-07-26,Organic Search,Europe,Standard,46.78
+CUST-11865,2026-07-07,Google Ads,North America,Standard,41.38
+CUST-11866,2025-03-10,Organic Search,North America,Standard,56.2
+CUST-11867,2025-06-10,Paid Social,North America,Plus,45.76
+CUST-11868,2025-05-18,Organic Search,Europe,Plus,53.44
+CUST-11869,2026-04-09,Organic Search,Middle East,Standard,23.71
+CUST-11870,2026-05-19,Organic Search,Europe,Plus,15.0
+CUST-11871,2025-07-13,Paid Social,North America,Standard,48.41
+CUST-11872,2025-12-26,Organic Search,Europe,Standard,27.9
+CUST-11873,2026-05-28,Paid Social,North America,Plus,42.45
+CUST-11874,2026-04-12,Paid Social,Asia Pacific,Standard,41.37
+CUST-11875,2026-01-13,Paid Social,North America,Standard,64.05
+CUST-11876,2026-02-06,Paid Social,North America,Standard,49.8
+CUST-11877,2025-12-27,Email Referral,North America,Standard,46.99
+CUST-11878,2025-09-03,Organic Search,Asia Pacific,Plus,55.04
+CUST-11879,2026-01-24,Paid Social,North America,Standard,49.42
+CUST-11880,2026-03-23,Organic Search,Asia Pacific,Standard,39.51
+CUST-11881,2026-06-11,Organic Search,North America,Standard,57.86
+CUST-11882,2026-02-27,Google Ads,North America,Standard,31.68
+CUST-11883,2026-04-24,Google Ads,Europe,Standard,48.88
+CUST-11884,2025-06-07,Email Referral,Latin America,Standard,26.43
+CUST-11885,2025-12-03,Google Ads,Latin America,Plus,47.45
+CUST-11886,2025-02-09,Direct / Word-of-Mouth,North America,Plus,47.32
+CUST-11887,2025-08-03,Organic Search,North America,Standard,65.12
+CUST-11888,2026-04-09,Organic Search,North America,Standard,26.22
+CUST-11889,2026-07-28,Organic Search,Europe,Standard,37.79
+CUST-11890,2025-04-24,Organic Search,Europe,Enterprise,54.87
+CUST-11891,2025-11-01,Paid Social,Latin America,Enterprise,49.02
+CUST-11892,2026-05-11,Google Ads,Latin America,Standard,47.16
+CUST-11893,2025-07-07,Organic Search,North America,Plus,33.53
+CUST-11894,2026-01-20,Direct / Word-of-Mouth,Europe,Standard,37.91
+CUST-11895,2026-04-12,Email Referral,Latin America,Standard,59.94
+CUST-11896,2026-02-18,Organic Search,Asia Pacific,Standard,44.38
+CUST-11897,2025-06-26,Organic Search,North America,Standard,49.5
+CUST-11898,2025-10-07,Organic Search,North America,Standard,43.62
+CUST-11899,2026-05-04,Organic Search,North America,Standard,30.8
+CUST-11900,2026-01-19,Organic Search,North America,Standard,56.21
+CUST-11901,2025-02-05,Paid Social,North America,Standard,51.04
+CUST-11902,2026-04-24,Organic Search,North America,Standard,72.67
+CUST-11903,2025-03-03,Paid Social,Europe,Standard,32.81
+CUST-11904,2026-04-18,Direct / Word-of-Mouth,North America,Standard,54.87
+CUST-11905,2025-07-06,Google Ads,North America,Standard,29.26
+CUST-11906,2026-07-15,Direct / Word-of-Mouth,North America,Standard,46.89
+CUST-11907,2025-10-14,Organic Search,Asia Pacific,Standard,56.72
+CUST-11908,2025-09-20,Paid Social,Asia Pacific,Standard,20.13
+CUST-11909,2025-05-30,Google Ads,Europe,Standard,42.54
+CUST-11910,2025-09-08,Organic Search,North America,Standard,38.24
+CUST-11911,2026-06-12,Organic Search,Middle East,Standard,36.58
+CUST-11912,2026-07-30,Google Ads,North America,Plus,49.62
+CUST-11913,2025-10-14,Google Ads,North America,Standard,58.45
+CUST-11914,2025-11-27,Paid Social,North America,Standard,43.4
+CUST-11915,2026-04-07,Paid Social,North America,Standard,47.47
+CUST-11916,2026-06-16,Paid Social,North America,Standard,46.37
+CUST-11917,2026-02-07,Organic Search,Latin America,Standard,45.02
+CUST-11918,2025-10-27,Paid Social,Europe,Standard,31.93
+CUST-11919,2025-11-07,Organic Search,North America,Standard,58.3
+CUST-11920,2026-03-26,Organic Search,Latin America,Enterprise,48.54
+CUST-11921,2025-02-03,Direct / Word-of-Mouth,North America,Standard,49.74
+CUST-11922,2026-02-19,Google Ads,North America,Standard,35.32
+CUST-11923,2025-10-07,Google Ads,Europe,Standard,39.49
+CUST-11924,2026-05-09,Paid Social,Europe,Enterprise,42.89
+CUST-11925,2025-04-19,Paid Social,North America,Plus,26.59
+CUST-11926,2026-02-05,Organic Search,North America,Standard,24.74
+CUST-11927,2025-12-13,Organic Search,Europe,Plus,37.79
+CUST-11928,2026-03-02,Organic Search,Europe,Standard,51.27
+CUST-11929,2025-03-28,Email Referral,Europe,Plus,37.16
+CUST-11930,2026-02-01,Google Ads,North America,Plus,32.77
+CUST-11931,2026-01-23,Paid Social,North America,Standard,35.22
+CUST-11932,2026-01-22,Paid Social,North America,Plus,39.54
+CUST-11933,2026-02-12,Direct / Word-of-Mouth,North America,Standard,40.75
+CUST-11934,2026-03-18,Organic Search,Latin America,Standard,70.99
+CUST-11935,2026-05-13,Organic Search,Europe,Standard,57.66
+CUST-11936,2025-08-17,Paid Social,North America,Plus,57.3
+CUST-11937,2026-05-22,Email Referral,Asia Pacific,Standard,59.02
+CUST-11938,2025-12-22,Direct / Word-of-Mouth,Europe,Standard,33.01
+CUST-11939,2025-04-07,Organic Search,North America,Plus,30.33
+CUST-11940,2025-03-23,Email Referral,Asia Pacific,Standard,31.72
+CUST-11941,2025-09-25,Email Referral,Asia Pacific,Standard,61.01
+CUST-11942,2026-05-05,Organic Search,Europe,Standard,38.43
+CUST-11943,2026-04-01,Paid Social,North America,Standard,29.98
+CUST-11944,2026-05-06,Paid Social,Europe,Standard,39.83
+CUST-11945,2026-01-01,Direct / Word-of-Mouth,Asia Pacific,Standard,42.14
+CUST-11946,2025-11-22,Organic Search,North America,Enterprise,48.22
+CUST-11947,2025-05-29,Email Referral,North America,Plus,48.01
+CUST-11948,2025-09-21,Paid Social,Latin America,Standard,35.06
+CUST-11949,2025-11-19,Google Ads,North America,Standard,53.23
+CUST-11950,2025-04-16,Paid Social,Asia Pacific,Standard,37.33
+CUST-11951,2025-07-17,Google Ads,Europe,Standard,43.12
+CUST-11952,2026-02-09,Email Referral,North America,Standard,53.24
+CUST-11953,2026-04-13,Email Referral,North America,Standard,37.3
+CUST-11954,2026-07-31,Email Referral,Asia Pacific,Plus,38.17
+CUST-11955,2026-07-05,Organic Search,North America,Standard,52.1
+CUST-11956,2026-03-02,Google Ads,Europe,Standard,34.71
+CUST-11957,2025-11-12,Organic Search,Europe,Plus,40.38
+CUST-11958,2026-02-27,Paid Social,Asia Pacific,Standard,51.67
+CUST-11959,2026-05-05,Paid Social,Middle East,Standard,69.65
+CUST-11960,2025-05-08,Paid Social,Europe,Standard,52.26
+CUST-11961,2025-11-06,Paid Social,North America,Standard,50.67
+CUST-11962,2026-05-28,Direct / Word-of-Mouth,Middle East,Plus,51.37
+CUST-11963,2025-10-23,Organic Search,Europe,Standard,32.12
+CUST-11964,2026-01-28,Google Ads,North America,Plus,46.39
+CUST-11965,2026-02-04,Paid Social,North America,Enterprise,44.64
+CUST-11966,2025-06-24,Organic Search,Asia Pacific,Enterprise,48.86
+CUST-11967,2025-10-11,Organic Search,North America,Plus,46.4
+CUST-11968,2025-09-25,Direct / Word-of-Mouth,Europe,Standard,49.56
+CUST-11969,2025-02-24,Email Referral,Europe,Standard,41.26
+CUST-11970,2025-02-22,Direct / Word-of-Mouth,North America,Standard,45.7
+CUST-11971,2026-05-24,Direct / Word-of-Mouth,Europe,Standard,30.27
+CUST-11972,2025-08-19,Organic Search,North America,Plus,41.16
+CUST-11973,2026-01-01,Paid Social,North America,Standard,61.69
+CUST-11974,2025-09-04,Google Ads,Europe,Plus,48.83
+CUST-11975,2026-07-08,Paid Social,North America,Plus,44.75
+CUST-11976,2025-08-11,Paid Social,Asia Pacific,Enterprise,67.75
+CUST-11977,2025-11-17,Paid Social,Asia Pacific,Plus,28.67
+CUST-11978,2026-06-11,Google Ads,Asia Pacific,Standard,31.69
+CUST-11979,2026-05-29,Google Ads,North America,Standard,65.55
+CUST-11980,2025-06-25,Organic Search,North America,Standard,45.55
+CUST-11981,2026-05-12,Paid Social,Europe,Standard,42.09
+CUST-11982,2025-12-02,Google Ads,Latin America,Standard,30.61
+CUST-11983,2025-12-14,Google Ads,Asia Pacific,Plus,50.37
+CUST-11984,2025-05-19,Organic Search,Asia Pacific,Plus,51.53
+CUST-11985,2025-04-09,Google Ads,North America,Standard,31.87
+CUST-11986,2026-04-10,Organic Search,North America,Standard,43.32
+CUST-11987,2025-12-21,Paid Social,Europe,Standard,40.97
+CUST-11988,2025-11-20,Email Referral,North America,Standard,48.07
+CUST-11989,2026-04-10,Google Ads,North America,Standard,31.57
+CUST-11990,2026-04-26,Organic Search,Latin America,Standard,60.02
+CUST-11991,2025-06-06,Google Ads,North America,Standard,55.99
+CUST-11992,2026-02-15,Google Ads,North America,Standard,40.64
+CUST-11993,2025-05-20,Email Referral,North America,Standard,42.4
+CUST-11994,2026-04-20,Google Ads,Latin America,Standard,43.36
+CUST-11995,2026-03-09,Google Ads,Europe,Standard,35.66
+CUST-11996,2026-07-14,Paid Social,Europe,Standard,39.68
+CUST-11997,2025-03-31,Organic Search,Latin America,Standard,41.76
+CUST-11998,2025-03-22,Organic Search,North America,Enterprise,64.35
+CUST-11999,2025-08-25,Paid Social,Europe,Standard,56.36
+CUST-12000,2025-08-12,Google Ads,North America,Standard,56.22
+CUST-12001,2025-08-03,Paid Social,North America,Plus,49.44
+CUST-12002,2026-06-24,Organic Search,Asia Pacific,Standard,31.59
+CUST-12003,2025-08-05,Organic Search,Asia Pacific,Enterprise,44.5
+CUST-12004,2025-08-19,Paid Social,North America,Standard,56.65
+CUST-12005,2026-04-24,Organic Search,North America,Standard,29.9
+CUST-12006,2025-11-27,Google Ads,Europe,Standard,52.64
+CUST-12007,2026-05-01,Organic Search,North America,Standard,72.87
+CUST-12008,2025-03-28,Google Ads,North America,Standard,57.74
+CUST-12009,2025-12-17,Direct / Word-of-Mouth,North America,Standard,61.97
+CUST-12010,2025-03-02,Organic Search,North America,Standard,47.62
+CUST-12011,2025-03-26,Paid Social,Asia Pacific,Standard,56.62
+CUST-12012,2026-06-24,Organic Search,North America,Standard,36.39
+CUST-12013,2025-05-23,Google Ads,North America,Standard,54.55
+CUST-12014,2026-01-08,Google Ads,Europe,Standard,52.85
+CUST-12015,2025-11-07,Paid Social,Asia Pacific,Standard,48.48
+CUST-12016,2025-10-02,Paid Social,North America,Standard,60.79
+CUST-12017,2026-06-22,Email Referral,North America,Plus,38.53
+CUST-12018,2025-02-20,Organic Search,North America,Standard,42.76
+CUST-12019,2026-03-12,Organic Search,Asia Pacific,Standard,46.15
+CUST-12020,2026-07-17,Email Referral,Europe,Standard,32.64
+CUST-12021,2026-01-22,Google Ads,Asia Pacific,Standard,47.72
+CUST-12022,2026-07-07,Email Referral,Middle East,Enterprise,24.37
+CUST-12023,2025-03-18,Google Ads,Asia Pacific,Standard,57.56
+CUST-12024,2025-11-11,Email Referral,Europe,Standard,45.56
+CUST-12025,2025-08-11,Paid Social,Europe,Standard,38.75
+CUST-12026,2026-04-11,Google Ads,North America,Plus,34.99
+CUST-12027,2026-07-24,Direct / Word-of-Mouth,Middle East,Standard,42.19
+CUST-12028,2025-08-09,Google Ads,North America,Enterprise,53.26
+CUST-12029,2026-03-08,Organic Search,North America,Enterprise,51.57
+CUST-12030,2025-07-03,Organic Search,Europe,Standard,36.53
+CUST-12031,2026-01-25,Organic Search,North America,Enterprise,34.85
+CUST-12032,2025-12-05,Organic Search,Europe,Standard,52.88
+CUST-12033,2026-07-21,Paid Social,Europe,Plus,36.33
+CUST-12034,2026-02-14,Google Ads,North America,Standard,45.72
+CUST-12035,2025-10-03,Google Ads,Asia Pacific,Standard,46.49
+CUST-12036,2025-05-05,Paid Social,North America,Standard,48.74
+CUST-12037,2025-06-01,Google Ads,North America,Plus,55.3
+CUST-12038,2025-07-20,Organic Search,Europe,Standard,29.84
+CUST-12039,2025-08-06,Organic Search,Europe,Standard,22.07
+CUST-12040,2026-06-01,Organic Search,Asia Pacific,Standard,38.19
+CUST-12041,2026-01-23,Paid Social,North America,Standard,66.62
+CUST-12042,2026-01-04,Organic Search,Europe,Standard,69.27
+CUST-12043,2025-05-05,Organic Search,North America,Standard,66.97
+CUST-12044,2026-06-05,Paid Social,Latin America,Standard,42.68
+CUST-12045,2026-04-08,Email Referral,North America,Standard,23.61
+CUST-12046,2025-03-30,Organic Search,Asia Pacific,Standard,16.88
+CUST-12047,2026-04-01,Google Ads,North America,Standard,37.63
+CUST-12048,2026-01-14,Google Ads,North America,Standard,42.62
+CUST-12049,2025-04-10,Email Referral,Europe,Enterprise,60.61
+CUST-12050,2025-12-02,Direct / Word-of-Mouth,Asia Pacific,Standard,55.41
+CUST-12051,2025-12-15,Organic Search,Europe,Enterprise,47.73
+CUST-12052,2025-06-11,Organic Search,Latin America,Plus,34.32
+CUST-12053,2026-07-10,Email Referral,Europe,Standard,33.47
+CUST-12054,2026-06-01,Paid Social,Europe,Standard,48.05
+CUST-12055,2026-03-14,Google Ads,North America,Plus,53.36
+CUST-12056,2025-12-04,Google Ads,Asia Pacific,Standard,49.7
+CUST-12057,2025-11-07,Google Ads,North America,Standard,32.58
+CUST-12058,2026-03-06,Direct / Word-of-Mouth,Latin America,Standard,52.81
+CUST-12059,2026-01-15,Direct / Word-of-Mouth,Latin America,Standard,50.11
+CUST-12060,2025-03-26,Google Ads,Latin America,Plus,32.15
+CUST-12061,2025-12-29,Organic Search,Europe,Standard,35.59
+CUST-12062,2026-05-14,Email Referral,Europe,Standard,53.26
+CUST-12063,2025-12-02,Organic Search,Asia Pacific,Standard,42.19
+CUST-12064,2025-03-17,Organic Search,North America,Standard,64.07
+CUST-12065,2026-05-05,Email Referral,Europe,Standard,51.01
+CUST-12066,2025-07-05,Organic Search,North America,Standard,39.16
+CUST-12067,2025-08-10,Organic Search,Europe,Plus,44.88
+CUST-12068,2025-06-10,Organic Search,North America,Standard,45.76
+CUST-12069,2025-09-22,Email Referral,North America,Plus,36.26
+CUST-12070,2026-04-22,Paid Social,North America,Standard,34.05
+CUST-12071,2026-01-02,Google Ads,North America,Standard,53.42
+CUST-12072,2025-07-07,Organic Search,Europe,Standard,55.14
+CUST-12073,2026-06-13,Email Referral,North America,Standard,52.25
+CUST-12074,2026-06-13,Email Referral,Europe,Standard,63.18
+CUST-12075,2026-06-10,Paid Social,North America,Standard,38.5
+CUST-12076,2025-07-29,Paid Social,Europe,Plus,65.09
+CUST-12077,2025-11-28,Organic Search,Europe,Plus,34.19
+CUST-12078,2026-07-26,Direct / Word-of-Mouth,Europe,Standard,32.85
+CUST-12079,2026-04-29,Google Ads,Asia Pacific,Standard,23.88
+CUST-12080,2025-02-25,Direct / Word-of-Mouth,North America,Standard,39.65
+CUST-12081,2025-03-28,Paid Social,Asia Pacific,Standard,38.96
+CUST-12082,2025-12-05,Email Referral,North America,Standard,51.31
+CUST-12083,2026-06-25,Email Referral,Europe,Standard,47.93
+CUST-12084,2026-01-12,Google Ads,Europe,Enterprise,30.68
+CUST-12085,2025-12-22,Direct / Word-of-Mouth,North America,Plus,40.29
+CUST-12086,2025-04-28,Paid Social,Europe,Standard,40.54
+CUST-12087,2026-03-09,Organic Search,Europe,Standard,23.69
+CUST-12088,2026-05-20,Google Ads,North America,Standard,33.23
+CUST-12089,2025-10-21,Google Ads,North America,Plus,35.75
+CUST-12090,2026-05-01,Google Ads,North America,Standard,62.2
+CUST-12091,2026-07-18,Organic Search,Latin America,Standard,47.3
+CUST-12092,2025-07-06,Paid Social,Europe,Plus,52.95
+CUST-12093,2026-01-04,Paid Social,North America,Standard,27.02
+CUST-12094,2025-08-28,Paid Social,North America,Standard,59.33
+CUST-12095,2026-05-08,Google Ads,Europe,Standard,60.61
+CUST-12096,2026-01-30,Google Ads,Asia Pacific,Standard,21.02
+CUST-12097,2026-02-26,Organic Search,North America,Standard,36.54
+CUST-12098,2026-05-10,Paid Social,North America,Standard,50.95
+CUST-12099,2025-10-29,Organic Search,Latin America,Standard,52.73
+CUST-12100,2026-06-28,Organic Search,North America,Standard,36.86
+CUST-12101,2026-01-09,Email Referral,North America,Plus,41.33
+CUST-12102,2025-06-05,Direct / Word-of-Mouth,Middle East,Standard,37.83
+CUST-12103,2026-03-27,Paid Social,Europe,Standard,46.33
+CUST-12104,2026-05-08,Email Referral,North America,Standard,59.37
+CUST-12105,2025-09-15,Email Referral,North America,Plus,35.75
+CUST-12106,2026-06-04,Email Referral,North America,Plus,57.01
+CUST-12107,2026-06-24,Organic Search,North America,Standard,35.62
+CUST-12108,2025-08-22,Direct / Word-of-Mouth,Latin America,Standard,34.83
+CUST-12109,2026-07-25,Paid Social,North America,Plus,54.82
+CUST-12110,2025-05-24,Paid Social,Asia Pacific,Standard,56.06
+CUST-12111,2025-07-05,Organic Search,Latin America,Standard,55.22
+CUST-12112,2025-06-23,Paid Social,North America,Plus,29.21
+CUST-12113,2026-06-19,Organic Search,North America,Standard,39.41
+CUST-12114,2026-03-08,Organic Search,Europe,Enterprise,54.88
+CUST-12115,2025-06-01,Paid Social,Latin America,Plus,45.5
+CUST-12116,2025-11-22,Email Referral,Asia Pacific,Standard,32.12
+CUST-12117,2026-02-17,Email Referral,North America,Enterprise,50.5
+CUST-12118,2025-04-12,Paid Social,Europe,Plus,36.42
+CUST-12119,2026-06-15,Email Referral,Europe,Standard,66.53
+CUST-12120,2026-05-13,Email Referral,Latin America,Standard,63.54
+CUST-12121,2025-12-26,Email Referral,North America,Standard,52.25
+CUST-12122,2026-07-19,Organic Search,Europe,Standard,61.33
+CUST-12123,2025-11-10,Google Ads,Asia Pacific,Plus,45.78
+CUST-12124,2026-07-25,Direct / Word-of-Mouth,North America,Standard,54.19
+CUST-12125,2026-03-14,Google Ads,Europe,Standard,62.73
+CUST-12126,2026-02-27,Paid Social,North America,Standard,47.95
+CUST-12127,2025-06-11,Paid Social,North America,Plus,41.94
+CUST-12128,2026-06-14,Google Ads,North America,Standard,24.54
+CUST-12129,2025-11-15,Paid Social,Latin America,Standard,44.0
+CUST-12130,2025-06-08,Organic Search,North America,Standard,54.88
+CUST-12131,2025-02-12,Paid Social,Europe,Standard,56.35
+CUST-12132,2026-01-22,Email Referral,Europe,Standard,51.05
+CUST-12133,2026-01-06,Email Referral,North America,Standard,38.5
+CUST-12134,2026-04-06,Organic Search,Europe,Standard,21.28
+CUST-12135,2026-06-18,Direct / Word-of-Mouth,Asia Pacific,Standard,39.06
+CUST-12136,2025-04-08,Paid Social,Asia Pacific,Enterprise,41.35
+CUST-12137,2026-04-11,Google Ads,Europe,Standard,41.24
+CUST-12138,2025-06-26,Email Referral,Europe,Standard,52.42
+CUST-12139,2026-06-05,Email Referral,North America,Standard,68.83
+CUST-12140,2026-05-19,Direct / Word-of-Mouth,Latin America,Standard,46.48
+CUST-12141,2026-01-13,Paid Social,North America,Standard,42.4
+CUST-12142,2026-04-02,Email Referral,Asia Pacific,Standard,41.89
+CUST-12143,2025-09-13,Organic Search,North America,Standard,46.49
+CUST-12144,2025-12-08,Google Ads,Latin America,Standard,35.06
+CUST-12145,2026-05-20,Google Ads,Asia Pacific,Standard,46.44
+CUST-12146,2025-12-02,Google Ads,Asia Pacific,Plus,50.41
+CUST-12147,2025-10-08,Organic Search,North America,Standard,47.52
+CUST-12148,2025-12-20,Email Referral,North America,Standard,50.49
+CUST-12149,2026-05-23,Organic Search,Europe,Standard,50.2
+CUST-12150,2025-09-25,Organic Search,Asia Pacific,Standard,23.74
+CUST-12151,2025-06-16,Google Ads,North America,Standard,52.64
+CUST-12152,2026-04-03,Paid Social,Middle East,Standard,36.95
+CUST-12153,2026-05-22,Email Referral,Latin America,Standard,31.85
+CUST-12154,2025-04-25,Paid Social,North America,Standard,31.75
+CUST-12155,2025-07-30,Organic Search,Asia Pacific,Standard,50.2
+CUST-12156,2025-05-25,Email Referral,Europe,Enterprise,42.33
+CUST-12157,2025-10-03,Paid Social,Europe,Standard,24.82
+CUST-12158,2025-11-28,Organic Search,North America,Standard,50.74
+CUST-12159,2026-04-19,Google Ads,Europe,Plus,27.72
+CUST-12160,2026-03-06,Paid Social,Asia Pacific,Standard,46.68
+CUST-12161,2026-02-20,Google Ads,North America,Standard,47.86
+CUST-12162,2025-10-05,Paid Social,Europe,Standard,55.63
+CUST-12163,2026-05-29,Email Referral,Europe,Standard,66.38
+CUST-12164,2025-12-08,Email Referral,Asia Pacific,Standard,28.62
+CUST-12165,2026-07-23,Google Ads,North America,Plus,44.37
+CUST-12166,2026-02-26,Organic Search,Asia Pacific,Standard,41.68
+CUST-12167,2025-05-14,Email Referral,Europe,Standard,50.2
+CUST-12168,2026-03-18,Google Ads,North America,Plus,47.59
+CUST-12169,2025-09-19,Google Ads,North America,Plus,40.77
+CUST-12170,2026-03-22,Paid Social,Europe,Standard,39.71
+CUST-12171,2025-04-01,Email Referral,Latin America,Standard,31.6
+CUST-12172,2025-06-17,Google Ads,North America,Standard,56.85
+CUST-12173,2026-06-04,Organic Search,Asia Pacific,Standard,50.51
+CUST-12174,2025-07-22,Paid Social,North America,Standard,56.01
+CUST-12175,2026-05-27,Email Referral,Europe,Standard,41.28
+CUST-12176,2025-08-23,Organic Search,Middle East,Enterprise,37.12
+CUST-12177,2026-03-02,Direct / Word-of-Mouth,Asia Pacific,Standard,32.06
+CUST-12178,2026-03-26,Google Ads,North America,Standard,49.31
+CUST-12179,2025-12-30,Google Ads,Europe,Standard,32.52
+CUST-12180,2025-09-08,Organic Search,North America,Standard,67.18
+CUST-12181,2025-07-12,Organic Search,North America,Standard,29.31
+CUST-12182,2025-03-02,Direct / Word-of-Mouth,Asia Pacific,Standard,48.28
+CUST-12183,2025-09-07,Organic Search,Asia Pacific,Plus,63.8
+CUST-12184,2026-03-07,Email Referral,North America,Standard,52.19
+CUST-12185,2026-07-07,Paid Social,Latin America,Standard,47.11
+CUST-12186,2026-06-10,Organic Search,Europe,Standard,33.38
+CUST-12187,2026-04-26,Organic Search,North America,Standard,28.42
+CUST-12188,2026-05-06,Paid Social,Europe,Standard,54.24
+CUST-12189,2026-03-12,Direct / Word-of-Mouth,Europe,Plus,63.07
+CUST-12190,2025-08-12,Paid Social,Europe,Enterprise,39.73
+CUST-12191,2026-06-25,Paid Social,Europe,Standard,31.33
+CUST-12192,2026-03-15,Paid Social,Europe,Standard,15.5
+CUST-12193,2026-01-22,Paid Social,North America,Plus,33.23
+CUST-12194,2025-05-02,Paid Social,Asia Pacific,Standard,43.64
+CUST-12195,2025-11-26,Email Referral,Europe,Standard,64.19
+CUST-12196,2025-12-03,Paid Social,North America,Standard,53.08
+CUST-12197,2026-06-07,Paid Social,Asia Pacific,Plus,48.66
+CUST-12198,2026-01-15,Organic Search,Latin America,Standard,40.2
+CUST-12199,2025-10-21,Direct / Word-of-Mouth,Latin America,Plus,38.0
+CUST-12200,2026-07-22,Organic Search,North America,Plus,61.87
+CUST-12201,2025-05-02,Organic Search,North America,Standard,47.41
+CUST-12202,2025-11-13,Google Ads,Europe,Plus,19.77
+CUST-12203,2025-03-09,Google Ads,North America,Plus,36.92
+CUST-12204,2026-04-15,Paid Social,Latin America,Standard,34.7
+CUST-12205,2026-06-29,Paid Social,North America,Standard,38.44
+CUST-12206,2025-08-24,Email Referral,North America,Standard,51.75
+CUST-12207,2026-06-05,Organic Search,North America,Standard,43.71
+CUST-12208,2025-08-31,Email Referral,North America,Standard,44.08
+CUST-12209,2026-06-26,Google Ads,Asia Pacific,Standard,60.76
+CUST-12210,2026-04-21,Paid Social,Europe,Standard,36.64
+CUST-12211,2026-05-13,Paid Social,North America,Plus,67.37
+CUST-12212,2025-02-17,Organic Search,North America,Standard,36.94
+CUST-12213,2026-07-17,Email Referral,Europe,Standard,46.07
+CUST-12214,2026-04-09,Paid Social,North America,Standard,41.63
+CUST-12215,2025-09-07,Paid Social,Europe,Standard,46.48
+CUST-12216,2026-05-24,Google Ads,Europe,Standard,50.34
+CUST-12217,2025-08-25,Direct / Word-of-Mouth,Asia Pacific,Standard,50.21
+CUST-12218,2026-06-11,Paid Social,Latin America,Standard,35.96
+CUST-12219,2025-05-04,Direct / Word-of-Mouth,Latin America,Plus,31.53
+CUST-12220,2026-03-30,Paid Social,Latin America,Plus,75.04
+CUST-12221,2026-01-13,Organic Search,North America,Standard,39.19
+CUST-12222,2025-04-22,Organic Search,North America,Plus,53.39
+CUST-12223,2025-07-31,Paid Social,North America,Plus,25.71
+CUST-12224,2025-02-12,Organic Search,Latin America,Standard,41.64
+CUST-12225,2025-12-07,Organic Search,Middle East,Enterprise,43.47
+CUST-12226,2025-09-05,Direct / Word-of-Mouth,Asia Pacific,Plus,50.67
+CUST-12227,2026-02-09,Email Referral,North America,Standard,15.0
+CUST-12228,2025-09-03,Google Ads,Latin America,Standard,46.99
+CUST-12229,2025-09-05,Organic Search,North America,Standard,31.2
+CUST-12230,2026-04-17,Organic Search,North America,Standard,48.89
+CUST-12231,2025-03-14,Organic Search,North America,Plus,32.56
+CUST-12232,2026-06-23,Google Ads,North America,Standard,34.73
+CUST-12233,2026-06-02,Direct / Word-of-Mouth,Europe,Plus,41.72
+CUST-12234,2026-03-14,Paid Social,North America,Plus,32.37
+CUST-12235,2026-02-07,Organic Search,Europe,Standard,39.29
+CUST-12236,2026-06-19,Paid Social,Europe,Standard,30.68
+CUST-12237,2025-06-24,Paid Social,Asia Pacific,Standard,23.0
+CUST-12238,2025-04-08,Paid Social,Europe,Standard,57.22
+CUST-12239,2025-07-29,Google Ads,North America,Standard,29.45
+CUST-12240,2026-05-09,Google Ads,Asia Pacific,Standard,42.86
+CUST-12241,2025-03-03,Organic Search,Latin America,Standard,54.03
+CUST-12242,2026-02-02,Organic Search,North America,Plus,37.62
+CUST-12243,2026-07-30,Direct / Word-of-Mouth,Europe,Standard,35.1
+CUST-12244,2026-06-03,Organic Search,North America,Standard,47.71
+CUST-12245,2026-01-03,Organic Search,North America,Standard,58.42
+CUST-12246,2025-03-27,Organic Search,Europe,Plus,30.97
+CUST-12247,2026-05-24,Organic Search,Asia Pacific,Standard,43.2
+CUST-12248,2026-02-10,Paid Social,North America,Standard,24.21
+CUST-12249,2025-05-05,Email Referral,Asia Pacific,Enterprise,40.28
+CUST-12250,2025-04-20,Paid Social,Asia Pacific,Standard,45.41
+CUST-12251,2026-06-26,Paid Social,Latin America,Standard,34.74
+CUST-12252,2026-03-14,Google Ads,North America,Standard,39.52
+CUST-12253,2026-05-23,Paid Social,Latin America,Plus,28.1
+CUST-12254,2026-06-13,Email Referral,North America,Standard,45.92
+CUST-12255,2026-01-28,Email Referral,Europe,Standard,57.67
+CUST-12256,2026-01-01,Organic Search,North America,Standard,31.83
+CUST-12257,2025-11-17,Email Referral,North America,Enterprise,37.53
+CUST-12258,2025-09-15,Paid Social,Asia Pacific,Standard,51.03
+CUST-12259,2025-11-19,Direct / Word-of-Mouth,North America,Standard,59.55
+CUST-12260,2026-04-30,Paid Social,North America,Enterprise,27.08
+CUST-12261,2026-02-11,Direct / Word-of-Mouth,North America,Standard,42.97
+CUST-12262,2026-06-19,Email Referral,Europe,Enterprise,48.4
+CUST-12263,2025-11-24,Organic Search,North America,Enterprise,43.78
+CUST-12264,2026-02-14,Paid Social,Asia Pacific,Plus,15.28
+CUST-12265,2026-02-25,Direct / Word-of-Mouth,North America,Standard,51.01
+CUST-12266,2026-02-06,Email Referral,North America,Standard,63.23
+CUST-12267,2026-03-30,Organic Search,North America,Plus,46.4
+CUST-12268,2025-07-28,Google Ads,Europe,Enterprise,32.63
+CUST-12269,2025-12-29,Paid Social,North America,Standard,38.84
+CUST-12270,2025-04-27,Organic Search,North America,Plus,66.24
+CUST-12271,2025-10-23,Paid Social,Middle East,Standard,55.92
+CUST-12272,2025-12-17,Organic Search,Europe,Standard,52.68
+CUST-12273,2026-03-07,Email Referral,North America,Standard,49.28
+CUST-12274,2026-07-12,Paid Social,North America,Plus,37.07
+CUST-12275,2026-02-11,Email Referral,Asia Pacific,Standard,42.59
+CUST-12276,2026-04-17,Organic Search,North America,Standard,44.06
+CUST-12277,2025-12-26,Paid Social,North America,Enterprise,51.59
+CUST-12278,2026-02-26,Organic Search,Asia Pacific,Standard,63.11
+CUST-12279,2025-04-02,Organic Search,Europe,Standard,58.42
+CUST-12280,2025-08-08,Organic Search,Europe,Standard,27.97
+CUST-12281,2025-10-10,Organic Search,North America,Standard,47.69
+CUST-12282,2025-12-09,Google Ads,North America,Standard,53.84
+CUST-12283,2025-03-12,Organic Search,Europe,Enterprise,52.43
+CUST-12284,2025-05-24,Paid Social,North America,Standard,37.45
+CUST-12285,2025-08-22,Paid Social,Europe,Plus,79.97
+CUST-12286,2026-07-20,Email Referral,Europe,Standard,29.67
+CUST-12287,2025-09-23,Direct / Word-of-Mouth,North America,Standard,32.0
+CUST-12288,2025-12-14,Paid Social,Latin America,Standard,47.8
+CUST-12289,2025-07-01,Paid Social,Asia Pacific,Standard,70.4
+CUST-12290,2026-02-15,Organic Search,Asia Pacific,Standard,34.97
+CUST-12291,2025-08-24,Direct / Word-of-Mouth,North America,Standard,41.81
+CUST-12292,2025-07-09,Organic Search,North America,Standard,57.93
+CUST-12293,2026-01-01,Organic Search,Europe,Standard,44.79
+CUST-12294,2025-02-05,Organic Search,North America,Standard,40.98
+CUST-12295,2025-02-07,Paid Social,Middle East,Standard,51.79
+CUST-12296,2025-07-16,Organic Search,North America,Enterprise,48.27
+CUST-12297,2025-03-05,Email Referral,Europe,Standard,57.37
+CUST-12298,2025-04-30,Organic Search,North America,Standard,60.5
+CUST-12299,2025-09-27,Google Ads,Europe,Enterprise,48.68
+CUST-12300,2026-05-12,Organic Search,North America,Plus,48.5
+CUST-12301,2026-01-28,Organic Search,North America,Standard,47.57
+CUST-12302,2025-12-30,Direct / Word-of-Mouth,North America,Standard,50.87
+CUST-12303,2025-09-01,Organic Search,Latin America,Standard,45.66
+CUST-12304,2026-07-05,Email Referral,North America,Standard,44.99
+CUST-12305,2025-10-30,Paid Social,Latin America,Plus,59.36
+CUST-12306,2025-04-14,Organic Search,Asia Pacific,Plus,63.19
+CUST-12307,2026-02-18,Direct / Word-of-Mouth,North America,Standard,26.91
+CUST-12308,2025-05-05,Organic Search,Asia Pacific,Enterprise,45.12
+CUST-12309,2025-10-01,Email Referral,North America,Standard,36.74
+CUST-12310,2025-12-27,Organic Search,Middle East,Standard,41.27
+CUST-12311,2026-06-11,Email Referral,Europe,Plus,49.83
+CUST-12312,2025-12-20,Organic Search,North America,Standard,53.03
+CUST-12313,2026-03-29,Paid Social,North America,Plus,43.65
+CUST-12314,2026-07-29,Email Referral,North America,Enterprise,22.04
+CUST-12315,2025-05-18,Direct / Word-of-Mouth,Middle East,Standard,33.42
+CUST-12316,2025-08-20,Direct / Word-of-Mouth,North America,Standard,55.76
+CUST-12317,2025-10-29,Email Referral,Europe,Standard,15.0
+CUST-12318,2025-11-12,Email Referral,North America,Standard,59.25
+CUST-12319,2025-11-07,Organic Search,Latin America,Standard,51.25
+CUST-12320,2026-06-25,Organic Search,North America,Standard,60.79
+CUST-12321,2026-04-04,Organic Search,Europe,Plus,42.62
+CUST-12322,2026-02-14,Paid Social,Europe,Standard,20.26
+CUST-12323,2025-09-10,Paid Social,Asia Pacific,Standard,50.16
+CUST-12324,2026-05-21,Paid Social,North America,Standard,60.3
+CUST-12325,2026-07-14,Organic Search,North America,Plus,56.1
+CUST-12326,2026-05-20,Google Ads,North America,Standard,37.05
+CUST-12327,2025-02-02,Organic Search,Asia Pacific,Standard,46.04
+CUST-12328,2026-02-27,Paid Social,North America,Plus,38.61
+CUST-12329,2025-03-17,Paid Social,Europe,Standard,35.17
+CUST-12330,2025-08-10,Email Referral,North America,Standard,56.46
+CUST-12331,2025-03-24,Google Ads,Asia Pacific,Plus,30.63
+CUST-12332,2026-02-12,Google Ads,Latin America,Standard,34.27
+CUST-12333,2026-03-22,Organic Search,Europe,Enterprise,31.75
+CUST-12334,2025-05-05,Paid Social,North America,Standard,27.12
+CUST-12335,2025-10-23,Organic Search,North America,Standard,46.76
+CUST-12336,2025-12-01,Paid Social,North America,Plus,58.94
+CUST-12337,2025-10-14,Paid Social,North America,Standard,42.78
+CUST-12338,2025-05-10,Organic Search,Europe,Plus,26.93
+CUST-12339,2025-11-11,Organic Search,Europe,Plus,55.08
+CUST-12340,2026-04-20,Direct / Word-of-Mouth,Latin America,Plus,65.23
+CUST-12341,2025-04-02,Direct / Word-of-Mouth,North America,Enterprise,37.25
+CUST-12342,2025-04-09,Paid Social,Europe,Standard,39.26
+CUST-12343,2025-10-06,Organic Search,Europe,Plus,51.19
+CUST-12344,2026-07-09,Organic Search,Europe,Standard,64.46
+CUST-12345,2026-03-14,Paid Social,North America,Standard,38.76
+CUST-12346,2026-03-19,Direct / Word-of-Mouth,Europe,Plus,29.01
+CUST-12347,2025-10-10,Organic Search,Europe,Standard,52.58
+CUST-12348,2026-02-07,Email Referral,Asia Pacific,Standard,54.59
+CUST-12349,2025-02-10,Organic Search,Latin America,Standard,45.07
+CUST-12350,2026-02-27,Direct / Word-of-Mouth,North America,Standard,38.3
+CUST-12351,2026-06-27,Paid Social,North America,Enterprise,56.93
+CUST-12352,2026-02-16,Email Referral,Europe,Standard,51.34
+CUST-12353,2026-06-11,Paid Social,Europe,Standard,35.78
+CUST-12354,2026-04-08,Google Ads,North America,Plus,45.59
+CUST-12355,2025-05-10,Organic Search,Asia Pacific,Standard,28.78
+CUST-12356,2026-06-23,Organic Search,Middle East,Standard,53.23
+CUST-12357,2025-03-29,Direct / Word-of-Mouth,Latin America,Standard,41.85
+CUST-12358,2026-01-09,Direct / Word-of-Mouth,North America,Standard,39.77
+CUST-12359,2025-05-25,Email Referral,Asia Pacific,Standard,44.61
+CUST-12360,2025-02-11,Google Ads,Asia Pacific,Plus,45.48
+CUST-12361,2025-11-13,Email Referral,Europe,Standard,55.74
+CUST-12362,2025-09-02,Organic Search,Europe,Enterprise,52.09
+CUST-12363,2025-12-16,Paid Social,Asia Pacific,Plus,43.12
+CUST-12364,2026-01-30,Paid Social,Europe,Standard,54.16
+CUST-12365,2025-03-11,Google Ads,North America,Standard,49.81
+CUST-12366,2025-05-11,Paid Social,Europe,Standard,39.88
+CUST-12367,2026-01-21,Organic Search,Europe,Standard,43.5
+CUST-12368,2025-09-30,Google Ads,North America,Plus,43.22
+CUST-12369,2026-04-10,Email Referral,Latin America,Standard,51.06
+CUST-12370,2026-03-07,Paid Social,Europe,Standard,40.6
+CUST-12371,2026-05-30,Organic Search,Europe,Standard,40.32
+CUST-12372,2026-03-25,Organic Search,North America,Standard,68.63
+CUST-12373,2025-11-17,Organic Search,Europe,Standard,56.28
+CUST-12374,2026-03-16,Organic Search,North America,Standard,35.87
+CUST-12375,2025-08-21,Google Ads,North America,Standard,51.85
+CUST-12376,2025-09-08,Google Ads,Europe,Standard,46.42
+CUST-12377,2026-05-06,Google Ads,North America,Standard,49.7
+CUST-12378,2025-11-25,Paid Social,Europe,Plus,46.65
+CUST-12379,2026-05-10,Email Referral,North America,Standard,59.28
+CUST-12380,2026-05-21,Organic Search,North America,Standard,49.15
+CUST-12381,2026-06-04,Paid Social,North America,Standard,44.25
+CUST-12382,2026-06-28,Email Referral,Middle East,Standard,57.51
+CUST-12383,2025-11-17,Organic Search,Europe,Enterprise,47.8
+CUST-12384,2025-09-16,Organic Search,Europe,Standard,46.46
+CUST-12385,2026-02-02,Email Referral,North America,Standard,48.77
+CUST-12386,2025-10-16,Paid Social,North America,Plus,43.88
+CUST-12387,2026-02-11,Google Ads,Middle East,Plus,45.11
+CUST-12388,2026-03-31,Organic Search,North America,Standard,37.96
+CUST-12389,2026-03-23,Google Ads,North America,Standard,35.99
+CUST-12390,2025-10-18,Paid Social,Europe,Plus,33.02
+CUST-12391,2025-06-12,Organic Search,North America,Standard,28.3
+CUST-12392,2025-11-17,Google Ads,Asia Pacific,Plus,34.44
+CUST-12393,2025-05-26,Organic Search,Europe,Plus,42.91
+CUST-12394,2026-06-18,Paid Social,North America,Plus,46.24
+CUST-12395,2025-10-01,Organic Search,North America,Standard,41.74
+CUST-12396,2025-06-03,Organic Search,North America,Plus,16.73
+CUST-12397,2025-02-23,Organic Search,Latin America,Standard,63.9
+CUST-12398,2026-03-04,Organic Search,Europe,Plus,58.04
+CUST-12399,2026-02-28,Direct / Word-of-Mouth,North America,Standard,50.35
+CUST-12400,2025-09-28,Organic Search,North America,Standard,67.89
+CUST-12401,2025-04-02,Paid Social,Europe,Standard,33.27
+CUST-12402,2025-11-06,Organic Search,Europe,Standard,67.65
+CUST-12403,2025-09-11,Paid Social,North America,Standard,33.42
+CUST-12404,2026-03-18,Direct / Word-of-Mouth,North America,Plus,47.86
+CUST-12405,2026-02-13,Organic Search,North America,Standard,29.71
+CUST-12406,2025-10-12,Direct / Word-of-Mouth,Europe,Plus,45.18
+CUST-12407,2025-07-16,Organic Search,Middle East,Standard,49.63
+CUST-12408,2026-07-27,Google Ads,North America,Standard,43.14
+CUST-12409,2025-11-29,Paid Social,Europe,Standard,53.57
+CUST-12410,2026-03-23,Email Referral,North America,Standard,46.19
+CUST-12411,2025-05-24,Google Ads,North America,Plus,38.73
+CUST-12412,2025-12-16,Paid Social,North America,Standard,38.2
+CUST-12413,2025-02-25,Organic Search,Asia Pacific,Standard,54.73
+CUST-12414,2025-12-26,Organic Search,Europe,Standard,37.16
+CUST-12415,2026-07-17,Direct / Word-of-Mouth,Europe,Enterprise,55.98
+CUST-12416,2025-10-23,Paid Social,North America,Standard,59.67
+CUST-12417,2025-03-07,Paid Social,North America,Standard,24.98
+CUST-12418,2025-02-28,Email Referral,North America,Standard,58.6
+CUST-12419,2025-10-25,Paid Social,Asia Pacific,Standard,69.73
+CUST-12420,2025-06-07,Direct / Word-of-Mouth,North America,Standard,48.02
+CUST-12421,2025-02-21,Google Ads,Europe,Plus,52.19
+CUST-12422,2026-04-22,Google Ads,North America,Standard,57.44
+CUST-12423,2025-12-02,Email Referral,North America,Standard,41.69
+CUST-12424,2025-08-29,Organic Search,Europe,Standard,47.19
+CUST-12425,2026-06-22,Organic Search,North America,Standard,29.23
+CUST-12426,2025-05-06,Paid Social,North America,Standard,46.66
+CUST-12427,2026-07-14,Organic Search,North America,Enterprise,50.98
+CUST-12428,2025-09-13,Google Ads,Europe,Plus,51.19
+CUST-12429,2026-06-17,Direct / Word-of-Mouth,Europe,Plus,57.79
+CUST-12430,2026-02-12,Paid Social,North America,Plus,35.7
+CUST-12431,2026-05-22,Paid Social,Europe,Standard,38.61
+CUST-12432,2026-07-25,Direct / Word-of-Mouth,North America,Standard,67.75
+CUST-12433,2025-08-29,Paid Social,North America,Standard,43.2
+CUST-12434,2026-07-16,Paid Social,North America,Standard,47.4
+CUST-12435,2025-10-26,Paid Social,Latin America,Standard,44.2
+CUST-12436,2025-10-24,Direct / Word-of-Mouth,North America,Standard,35.14
+CUST-12437,2025-09-28,Google Ads,North America,Standard,64.48
+CUST-12438,2026-01-13,Email Referral,North America,Plus,38.67
+CUST-12439,2025-06-03,Email Referral,North America,Plus,31.47
+CUST-12440,2026-01-19,Paid Social,Europe,Enterprise,39.59
+CUST-12441,2026-01-13,Paid Social,North America,Standard,20.98
+CUST-12442,2026-04-25,Email Referral,North America,Standard,37.18
+CUST-12443,2026-05-25,Paid Social,Europe,Standard,33.38
+CUST-12444,2025-11-22,Email Referral,North America,Standard,52.41
+CUST-12445,2025-09-06,Direct / Word-of-Mouth,Asia Pacific,Standard,36.92
+CUST-12446,2025-08-11,Google Ads,Europe,Standard,55.65
+CUST-12447,2025-06-30,Google Ads,North America,Standard,61.78
+CUST-12448,2025-03-22,Email Referral,Europe,Standard,54.37
+CUST-12449,2025-09-29,Email Referral,North America,Standard,42.42
+CUST-12450,2025-08-18,Paid Social,Europe,Standard,46.69
+CUST-12451,2026-07-18,Organic Search,North America,Standard,26.7
+CUST-12452,2026-01-21,Paid Social,North America,Standard,43.39
+CUST-12453,2025-10-02,Google Ads,Europe,Standard,34.67
+CUST-12454,2026-02-01,Paid Social,Asia Pacific,Standard,53.33
+CUST-12455,2025-05-23,Google Ads,Middle East,Standard,75.87
+CUST-12456,2025-11-24,Paid Social,Europe,Plus,51.0
+CUST-12457,2026-02-23,Google Ads,North America,Plus,21.11
+CUST-12458,2025-12-18,Organic Search,North America,Standard,40.67
+CUST-12459,2025-11-02,Google Ads,North America,Standard,46.47
+CUST-12460,2026-07-29,Paid Social,Europe,Standard,46.05
+CUST-12461,2026-06-14,Organic Search,North America,Standard,36.23
+CUST-12462,2026-02-21,Organic Search,Latin America,Standard,47.94
+CUST-12463,2026-01-27,Google Ads,North America,Standard,30.09
+CUST-12464,2026-02-20,Paid Social,North America,Standard,33.66
+CUST-12465,2025-07-05,Organic Search,North America,Standard,52.75
+CUST-12466,2025-10-29,Direct / Word-of-Mouth,Asia Pacific,Plus,32.81
+CUST-12467,2025-03-07,Google Ads,Europe,Standard,51.46
+CUST-12468,2025-12-11,Direct / Word-of-Mouth,Europe,Plus,28.57
+CUST-12469,2026-01-14,Paid Social,North America,Standard,66.18
+CUST-12470,2025-07-22,Paid Social,Asia Pacific,Standard,35.71
+CUST-12471,2026-07-17,Email Referral,North America,Enterprise,42.32
+CUST-12472,2026-06-26,Paid Social,Asia Pacific,Enterprise,48.97
+CUST-12473,2026-04-07,Google Ads,Europe,Standard,38.22
+CUST-12474,2026-01-09,Organic Search,North America,Standard,46.72
+CUST-12475,2026-06-09,Paid Social,Europe,Standard,51.9
+CUST-12476,2025-05-17,Organic Search,Europe,Standard,56.53
+CUST-12477,2026-05-07,Organic Search,North America,Plus,54.5
+CUST-12478,2025-05-13,Organic Search,Asia Pacific,Enterprise,42.94
+CUST-12479,2026-05-09,Organic Search,North America,Standard,43.24
+CUST-12480,2025-08-21,Direct / Word-of-Mouth,North America,Standard,73.19
+CUST-12481,2026-06-12,Organic Search,North America,Standard,56.4
+CUST-12482,2026-07-09,Google Ads,North America,Standard,33.94
+CUST-12483,2025-05-30,Email Referral,Europe,Plus,46.2
+CUST-12484,2025-12-04,Google Ads,North America,Plus,40.98
+CUST-12485,2026-07-24,Organic Search,Europe,Standard,43.38
+CUST-12486,2025-12-15,Google Ads,North America,Standard,30.25
+CUST-12487,2026-06-07,Google Ads,Middle East,Standard,40.06
+CUST-12488,2026-02-05,Google Ads,Europe,Standard,66.74
+CUST-12489,2025-10-18,Email Referral,Asia Pacific,Plus,51.95
+CUST-12490,2025-08-27,Direct / Word-of-Mouth,North America,Standard,15.11
+CUST-12491,2025-07-06,Google Ads,North America,Standard,59.6
+CUST-12492,2026-04-25,Paid Social,North America,Standard,58.08
+CUST-12493,2025-10-24,Google Ads,Europe,Plus,40.69
+CUST-12494,2025-12-29,Organic Search,Asia Pacific,Standard,53.61
+CUST-12495,2025-12-19,Email Referral,North America,Plus,34.69
+CUST-12496,2026-01-30,Organic Search,North America,Plus,39.36
+CUST-12497,2026-06-08,Paid Social,Asia Pacific,Enterprise,62.98
+CUST-12498,2026-07-24,Email Referral,North America,Standard,41.74
+CUST-12499,2025-11-05,Google Ads,Europe,Standard,22.56
