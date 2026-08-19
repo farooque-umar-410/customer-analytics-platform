@@ -371,4 +371,19 @@ class DashboardGenerator:
 </html>"""
 
         output_filepath.write_text(html_content, encoding="utf-8")
+        
+        # Also sync to deployment targets for Vercel, Netlify, and GitHub Pages
+        base_dir = output_filepath.parent.parent
+        targets = [
+            base_dir / "index.html",
+            base_dir / "public" / "index.html",
+            base_dir / "docs" / "index.html"
+        ]
+        for target in targets:
+            try:
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_text(html_content, encoding="utf-8")
+            except Exception:
+                pass
+
         print(f"[Dashboard] Executive HTML Dashboard successfully rendered to {output_filepath}")
