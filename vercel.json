@@ -1,13 +1,19 @@
 {
   "version": 2,
-  "rewrites": [
+  "builds": [
     {
-      "source": "/",
-      "destination": "/reports/executive_dashboard.html"
+      "src": "main.py",
+      "use": "@vercel/python"
     },
     {
-      "source": "/dashboard",
-      "destination": "/reports/executive_dashboard.html"
+      "src": "public/**/*",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/main.py"
     }
   ]
 }
